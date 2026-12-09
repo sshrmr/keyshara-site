@@ -139,7 +139,7 @@ em { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-we
   border: 1px solid rgba(255,255,255,.18);
 }
 .store svg { width: 26px; height: 26px; }
-.store span { display: flex; flex-direction: column; line-height: 1.15; }
+.store span { display: flex; flex-direction: column; align-items: flex-start; text-align: start; line-height: 1.15; }
 .store small { font-size: 11px; opacity: .75; }
 .store b { font-size: 17px; font-weight: 600; white-space: nowrap; }
 .store.soon small { color: var(--lav); opacity: 1; font-weight: 600; }
@@ -190,7 +190,7 @@ em { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-we
 .stats div { padding: 0 20px; border-left: 1px solid rgba(255,255,255,.18); }
 .stats div:first-child { border-left: 0; }
 .stats b { display: block; font-size: 30px; font-weight: 700; }
-.stats span { font-size: 14px; color: rgba(255,255,255,.72); }
+.stats span { display: block; font-size: 14px; line-height: 1.35; margin-top: 2px; color: rgba(255,255,255,.72); }
 
 /* Разделы */
 .section { max-width: 1080px; margin: 0 auto; padding: 96px 20px 0; }
@@ -320,6 +320,9 @@ em { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-we
   .footer { grid-template-columns: 1fr; }
 }
 @media (max-width: 520px) {
+  .section h2, .download h2 { font-size: clamp(24px, 6.6vw, 30px); }
+  /* Курсивная часть — своей строкой */
+  .section h2 em, .download h2 em { display: block; }
   .c1 { left: 8px; } .c2 { right: 8px; } .c3 { left: 8px; }
   .store { min-width: 0; flex: 1 1 150px; padding: 0 12px; gap: 8px; }
   .store b { font-size: 15px; }
@@ -344,3 +347,9 @@ em { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-we
 [data-theme="dark"] .price li::before { background-color: rgba(185,166,255,.2); }
 [data-theme="dark"] .pro-card li::before { background-color: rgba(255,255,255,.9); }
 .dl-in, .hero, .card, .steps li, body { transition: background-color .3s; }
+
+/* Без висящих слов: заголовки — ровными строками, абзацы — без одного слова в конце */
+h1, h2, h3, .sub, .tagline { text-wrap: balance; }
+p, li, .stats span { text-wrap: pretty; }
+/* Курсивная часть заголовка переносится целиком */
+@media (min-width: 521px) { .section h2 em, .download h2 em { display: inline-block; } }

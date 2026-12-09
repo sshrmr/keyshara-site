@@ -10,14 +10,11 @@ const RTL = new Set(['ar', 'he', 'fa', 'ur', 'ps', 'sd', 'yi', 'ug']);
 const FILES = 'https://github.com/sshrmr/keyshara-site/releases/latest/download/';
 const STORES = [
   { icon: 'i-apple', top: 'downloadOn', name: 'App Store', url: null },
-  { icon: 'i-gplay', top: 'getOn', name: 'Google Play', url: null },
   { icon: 'i-apple', top: 'downloadOn', name: 'Mac App Store', url: null },
-  { icon: 'i-windows', top: 'getOn', name: 'Microsoft Store', url: null },
 ];
 const DIRECT = [
   { icon: 'i-android', top: null, name: 'Android', sub: '.apk', url: null }, // FILES + 'Keyshara.apk'
   { icon: 'i-windows', top: null, name: 'Windows', sub: '.exe', url: null }, // FILES + 'Keyshara-Setup.exe'
-  { icon: 'i-apple', top: null, name: 'macOS', sub: '.dmg', url: null },     // FILES + 'Keyshara.dmg'
 ];
 
 let T = {};
@@ -55,12 +52,21 @@ function storeButton(b) {
   return a;
 }
 
+// Последнее слово не остаётся одно на строке: склеиваем его с предыдущим
+// неразрывным пробелом (для браузеров, где нет text-wrap: pretty).
+function noOrphan(s) {
+  const words = s.trim().split(' ');
+  if (words.length < 4) return s;
+  const i = s.lastIndexOf(' ');
+  return s.slice(0, i) + '\u00a0' + s.slice(i + 1);
+}
+
 function render() {
   document.documentElement.lang = lang;
   document.documentElement.dir = RTL.has(lang) ? 'rtl' : 'ltr';
   document.title = T.metaTitle;
   document.querySelector('meta[name=description]').content = T.metaDescription;
-  document.querySelectorAll('[data-t]').forEach((el) => { el.textContent = T[el.dataset.t] ?? ''; });
+  document.querySelectorAll('[data-t]').forEach((el) => { el.textContent = noOrphan(T[el.dataset.t] ?? ''); });
   document.querySelectorAll('[data-t-placeholder]').forEach((el) => { el.placeholder = T[el.dataset.tPlaceholder] ?? ''; });
   document.querySelectorAll('[data-stores]').forEach((box) => {
     box.replaceChildren(...STORES.map(storeButton));
