@@ -211,7 +211,7 @@ em { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-we
 .say, .found { margin-top: 18px; padding: 14px 16px; border-radius: 18px; font-size: 15px; }
 .say small, .found small { display: block; font-size: 12px; text-transform: uppercase; letter-spacing: .05em; opacity: .7; margin-bottom: 4px; }
 .found { background: var(--card); color: var(--fg); }
-.found mark { background: var(--pill); color: inherit; border-radius: 6px; padding: 1px 2px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.found mark { background: var(--pill); color: inherit; border-radius: 999px; padding: 1px 7px; line-height: 1.75; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 .badge-ic { display: inline-flex; padding: 10px; border-radius: 14px; background: rgba(124,92,224,.1); color: var(--accent); margin-bottom: 14px; }
 .fonts, .files { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 16px; }
 .fonts span, .files span { padding: 4px 10px; border-radius: 10px; background: var(--soft); font-size: 15px; }
