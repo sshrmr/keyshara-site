@@ -56,9 +56,10 @@ function storeButton(b) {
   const a = document.createElement(b.url ? 'a' : 'div');
   a.className = 'store' + (b.url ? '' : ' soon');
   if (b.url) a.href = b.url;
-  // Расширение файла (.apk, .exe) — под названием системы, «Скоро» — над ним.
-  const ext = b.url && !b.top;
-  a.innerHTML = `<svg><use href="#${b.icon}"/></svg><span>${ext ? '<b></b><small></small>' : '<small></small><b></b>'}</span>`;
+  // Подпись («Скоро», .apk, .exe) — под названием системы. Над ним — только
+  // «Загрузите в» у кнопок магазинов, когда появится ссылка.
+  const above = b.url && b.top;
+  a.innerHTML = `<svg><use href="#${b.icon}"/></svg><span>${above ? '<small></small><b></b>' : '<b></b><small></small>'}</span>`;
   // Пока ссылки нет — вместо «Загрузите в» пишем «Скоро».
   a.querySelector('small').textContent = !b.url ? T.soon : b.top ? T[b.top] : b.sub;
   a.querySelector('b').textContent = b.name;
