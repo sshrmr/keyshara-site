@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keyshara Pro</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="favicon.png">
+<script>
+  document.documentElement.dataset.theme = localStorage.getItem('theme') ||
+    (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+</script>
+<link rel="stylesheet" href="style.css?v=49">
+<style>
+  .buy { max-width: 520px; margin: 0 auto; padding: 130px 20px 60px; text-align: center; }
+  .buy h1 { font-size: 40px; margin: 0 0 10px; }
+  .buy .plan { font-size: 20px; margin: 0 0 6px; }
+  .buy .price { font-size: 34px; font-weight: 800; color: var(--accent); margin: 0 0 24px; }
+  .buy .msg { font-size: 17px; padding: 18px 20px; border-radius: 18px; margin: 0 0 22px; }
+  .buy .small { color: var(--muted); font-size: 14px; }
+  .buy .small a { color: var(--muted); }
+  [hidden] { display: none !important; }
+  html, body { background: var(--bg); }
+</style>
+</head>
+<body>
+<nav class="nav scrolled">
+  <div class="nav-in glass">
+    <a class="brand" href="./"><img src="favicon.png" alt=""> Keyshara</a>
+    <div class="links"></div>
+  </div>
+</nav>
+
+<main class="buy">
+  <h1>Keyshara Pro</h1>
+  <p class="plan" id="plan"></p>
+  <p class="price" id="price"></p>
+  <p class="msg glass-soft" id="msg"></p>
+  <p><button class="pill-btn" id="pay" type="button" hidden></button></p>
+  <p class="small"><a href="terms.html" data-l="terms"></a> · <a href="refund.html" data-l="refund"></a> · <a href="privacy.html" data-l="privacy"></a></p>
+</main>
+
+<script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
+<script>
+  // Оплата Pro для Windows и Android-файла с сайта. Приложение открывает
+  // buy.html?plan=monthly|yearly|lifetime&uid=ks_g_<SHA-256>. uid уходит в Paddle
+  // как custom data «app_user_id» — по нему RevenueCat привязывает покупку.
+  const SANDBOX = true; // тестовый режим Paddle; перед выпуском — false и боевой токен
+  const TOKEN = 'test_d94d1a6f05ca7edaecae27fb97e'; // публичный client-side token
+  const PLANS = {
+    monthly: { price: 'pri_01m9efpyg3jar8xp78kf30648b', amount: '$2.99' },
+    yearly: { price: 'pri_01m9efrvc5ae0p9zdgj2psec3q', amount: '$19.99' },
+    lifetime: { price: 'pri_01m9efspmf6jgr9psxhhcysc6x', amount: '$39.99' },
+  };
+  const TEXT = {
+    en: {
+      monthly: 'Monthly subscription', yearly: 'Yearly subscription', lifetime: 'Lifetime, one payment',
+      opening: 'Opening secure checkout…', pay: 'Pay',
+      done: 'Payment complete, thank you! Go back to Keyshara: Pro will turn on in a few seconds.',
+      closed: 'Payment was not completed. You can try again.',
+      bad: 'Open this page from the Keyshara app: Settings → Pro.',
+      failed: 'Could not open checkout. Check your connection and refresh the page.',
+      terms: 'Terms of Use', refund: 'Refund Policy', privacy: 'Privacy Policy',
+    },
+    ru: {
+      monthly: 'Подписка на месяц', yearly: 'Подписка на год', lifetime: 'Навсегда, один платеж',
+      opening: 'Открываем безопасную оплату…', pay: 'Оплатить',
+      done: 'Оплата прошла, спасибо! Вернитесь в Keyshara: Pro включится через несколько секунд.',
+      closed: 'Оплата не завершена. Можно попробовать еще раз.',
+      bad: 'Откройте эту страницу из приложения Keyshara: Настройки → Pro.',
+      failed: 'Не удалось открыть оплату. Проверьте интернет и обновите страницу.',
+      terms: 'Условия использования', refund: 'Возврат денег', privacy: 'Политика конфиденциальности',
+    },
+  };
+  // Языки, на которых Paddle показывает окно оплаты.
+  const PADDLE_LOCALES = { ar: 'ar', cs: 'cs', da: 'da', de: 'de', en: 'en', es: 'es', fr: 'fr', hu: 'hu', it: 'it',
+    ja: 'ja', ko: 'ko', nb: 'no', nl: 'nl', pl: 'pl', pt: 'pt', ro: 'ro', ru: 'ru', sv: 'sv', tr: 'tr', zh: 'zh-Hans' };
+
+  const site = localStorage.getItem('lang') || (navigator.language || 'en').slice(0, 2).toLowerCase();
+  const t = TEXT[site] || TEXT.en;
+  document.documentElement.lang = TEXT[site] ? site : 'en';
+  document.querySelectorAll('[data-l]').forEach((el) => { el.textContent = t[el.dataset.l]; });
+
+  const q = new URLSearchParams(location.search);
+  const kind = q.get('plan');
+  const uid = q.get('uid') || '';
+  const plan = PLANS[kind];
+  const msg = document.getElementById('msg');
+  const pay = document.getElementById('pay');
+  pay.textContent = t.pay;
+
+  let paid = false;
+  function open() {
+    msg.textContent = t.opening;
+    pay.hidden = true;
+    Paddle.Checkout.open({
+      items: [{ priceId: plan.price, quantity: 1 }],
+      customData: { app_user_id: uid },
+      settings: {
+        displayMode: 'overlay',
+        theme: document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light',
+        locale: PADDLE_LOCALES[site] || 'en',
+        allowLogout: false,
+      },
+    });
+  }
+
+  if (!plan || !/^ks_g_[0-9a-f]{64}$/.test(uid)) {
+    msg.textContent = t.bad;
+  } else {
+    document.getElementById('plan').textContent = t[kind];
+    document.getElementById('price').textContent = plan.amount;
+    try {
+      if (SANDBOX) Paddle.Environment.set('sandbox');
+      Paddle.Initialize({
+        token: TOKEN,
+        eventCallback: (e) => {
+          if (e.name === 'checkout.completed') { paid = true; msg.textContent = t.done; pay.hidden = true; }
+          if (e.name === 'checkout.closed' && !paid) { msg.textContent = t.closed; pay.hidden = false; }
+        },
+      });
+      pay.onclick = open;
+      open();
+    } catch (err) {
+      msg.textContent = t.failed;
+    }
+  }
+</script>
+</body>
+</html>
