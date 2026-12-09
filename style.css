@@ -332,6 +332,8 @@ em { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-we
   #langCode { display: none; }
   .nav-in { gap: 2px; }
   .c1 { left: 8px; } .c2 { right: 8px; } .c3 { left: 8px; }
+  /* Длинные плашки — в две строки, чтобы меньше закрывали телефон */
+  .c2, .c3 { white-space: normal; max-width: 178px; line-height: 1.25; padding: 9px 14px; }
   .store { min-width: 0; flex: 1 1 150px; padding: 0 12px; gap: 8px; }
   .store b { font-size: 15px; }
   .name .eq { display: none; }
