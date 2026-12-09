@@ -261,23 +261,34 @@
     <div class="dl-step">
       <span class="dl-n">1</span>
       <div><p data-t="dlStep1"></p>
-        <div class="mock mock-edge" aria-hidden="true">
-          <i class="ln w80"></i><i class="ln w60"></i>
-          <div class="mock-row"><i class="mbtn"></i><i class="mbtn dark">▾</i></div>
-          <div class="mock-menu"><i class="ln w40"></i><i class="ln w50 hit"></i></div>
+        <div class="mock mk-edge" aria-hidden="true">
+          <div class="mk-dl"><span class="mk-warn">!</span><span class="mk-txt" data-t="dlMockWarn"></span><span class="mk-dots hit">···<svg class="cur" viewBox="0 0 14 20"><path d="M1 1v15.5l4-3.6 2.9 6.4 2.6-1.1-2.9-6.3H13z"/></svg></span></div>
+          <div class="mk-menu"><span data-t="dlMockDelete"></span><span class="hit" data-t="dlMockKeep"></span></div>
         </div>
       </div>
     </div>
     <div class="dl-step">
       <span class="dl-n">2</span>
       <div><p data-t="dlStep2"></p>
-        <div class="mock mock-ss" aria-hidden="true">
-          <i class="ln w70 big"></i><i class="ln w90"></i><i class="ln w60"></i>
-          <i class="ln w30 link hit"></i>
-          <div class="mock-row end"><i class="mbtn hit"></i><i class="mbtn"></i></div>
+        <div class="mock mk-confirm" aria-hidden="true">
+          <i class="ln w80"></i><i class="ln w60"></i>
+          <div class="mk-btns"><span class="mk-b" data-t="dlMockCancel"></span><span class="mk-split"><span class="mk-del" data-t="dlMockDelete"></span><span class="mk-arrow hit">▾<svg class="cur" viewBox="0 0 14 20"><path d="M1 1v15.5l4-3.6 2.9 6.4 2.6-1.1-2.9-6.3H13z"/></svg></span></span></div>
+          <div class="mk-drop"><span class="hit" data-t="dlMockKeepAnyway"></span></div>
         </div>
       </div>
     </div>
+    <div class="dl-step">
+      <span class="dl-n">3</span>
+      <div><p data-t="dlStep3"></p>
+        <div class="mock mk-ss" aria-hidden="true">
+          <b class="mk-ss-title" data-t="dlMockSsTitle"></b>
+          <i class="ln w90"></i><i class="ln w60"></i>
+          <span class="mk-link hit"><span class="mk-num">1</span><span data-t="dlMockMore"></span></span>
+          <div class="mk-btns"><span class="mk-b hit"><span class="mk-num">2</span><span data-t="dlMockRun"></span><svg class="cur" viewBox="0 0 14 20"><path d="M1 1v15.5l4-3.6 2.9 6.4 2.6-1.1-2.9-6.3H13z"/></svg></span><span class="mk-b" data-t="dlMockDontRun"></span></div>
+        </div>
+      </div>
+    </div>
+    <p class="dl-note" data-t="dlNote"></p>
     <button class="pill-btn dl-ok" id="dlOk" type="button" data-t="dlOk"></button>
   </div>
 </div>
