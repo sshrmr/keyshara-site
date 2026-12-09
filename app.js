@@ -23,7 +23,7 @@ const STORES = [
 ];
 const DIRECT = [
   { icon: 'i-android', top: null, name: 'Android', sub: '.apk', url: FILES + 'Keyshara.apk' },
-  { icon: 'i-windows', top: null, name: 'Windows', sub: '.exe', url: null }, // FILES + 'Keyshara-Setup.exe'
+  { icon: 'i-windows', top: null, name: 'Windows', sub: '.exe', url: FILES + 'Keyshara-Setup.exe' },
 ];
 
 let T = {};
