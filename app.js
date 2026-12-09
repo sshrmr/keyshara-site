@@ -196,6 +196,7 @@ function tracker(box, { follow, step, wordsLimit }) {
       hl.className = 'hl';
       box.appendChild(hl);
       const words = [];
+      const marks = [];
       for (const p of Array.isArray(paragraphs) ? paragraphs : [paragraphs]) {
         const el = document.createElement('p');
         // Слова — через Intl.Segmenter: так и японский, тайский, китайский
@@ -203,7 +204,17 @@ function tracker(box, { follow, step, wordsLimit }) {
         const parts = segments(p);
         let count = 0;
         for (const { text: part, word } of parts) {
-          if (!word) { el.append(part); continue; }
+          if (!word) {
+            // Тире и открывающие кавычки тускнеют вместе со следующим словом.
+            if (!part.trim()) { el.append(part); continue; }
+            const m = document.createElement('span');
+            m.className = 'w';
+            m.textContent = part;
+            m.dataset.next = words.length;
+            el.appendChild(m);
+            marks.push(m);
+            continue;
+          }
           if (wordsLimit && count >= wordsLimit) break;
           const w = document.createElement('span');
           w.className = 'w';
@@ -222,6 +233,7 @@ function tracker(box, { follow, step, wordsLimit }) {
         }
         const w = words[i];
         words.forEach((x, k) => x.classList.toggle('said', k < i));
+        marks.forEach((x) => x.classList.toggle('said', +x.dataset.next < i));
         hl.style.left = `${w.offsetLeft - 6}px`;
         hl.style.top = `${w.offsetTop - 1}px`;
         hl.style.width = `${w.offsetWidth + 12}px`;
