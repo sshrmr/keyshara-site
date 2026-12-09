@@ -1,6 +1,15 @@
 // Keyshara — сайт. Тексты лежат в i18n/<код>.json, список языков — i18n/languages.json.
 // Новый язык: положить i18n/<код>.json и дописать код в AVAILABLE.
-const AVAILABLE = ['en', 'ru'];
+// В каждом файле "_sticky" — короткие предлоги/союзы этого языка (см. typo).
+const AVAILABLE = [
+  'en', 'ru', 'kk', 'uk', 'uz', 'es', 'de', 'fr', 'zh', 'ja', 'ko', 'pt', 'tr', 'pl',
+  'it', 'nl', 'ar', 'hi', 'id', 'vi', 'sv', 'fi', 'ca', 'he', 'el', 'ms', 'cs', 'ro',
+  'da', 'hu', 'ta', 'nb', 'th', 'ur', 'hr', 'bg', 'lt', 'ml', 'cy', 'sk', 'te', 'fa',
+  'lv', 'bn', 'sr', 'az', 'sl', 'kn', 'et', 'mk', 'eu', 'is', 'hy', 'ne', 'mn', 'bs',
+  'sq', 'sw', 'gl', 'mr', 'pa', 'si', 'km', 'sn', 'yo', 'so', 'af', 'ka', 'be', 'tg',
+  'sd', 'gu', 'am', 'lo', 'ht', 'ps', 'tk', 'my', 'fil', 'mg', 'as', 'tt', 'ln', 'ha',
+  'jv', 'su',
+];
 const TOP = ['en', 'ru', 'kk']; // первыми в списке языков
 const RTL = new Set(['ar', 'he', 'fa', 'ur', 'ps', 'sd', 'yi', 'ug']);
 
@@ -28,14 +37,16 @@ function pickLanguage() {
   const saved = localStorage.getItem('lang');
   const wanted = [url, saved, ...(navigator.languages || [navigator.language])].filter(Boolean);
   for (const w of wanted) {
-    const code = w.toLowerCase().split('-')[0];
+    let code = w.toLowerCase().split('-')[0];
+    code = { tl: 'fil', no: 'nb', nn: 'nb', iw: 'he', in: 'id', jw: 'jv' }[code] || code;
     if (AVAILABLE.includes(code)) return code;
   }
   return 'en';
 }
 
 async function load(code) {
-  const res = await fetch(`i18n/${code}.json`, { cache: 'no-cache' }); // всегда свежие тексты
+  let res = await fetch(`i18n/${code}.json`, { cache: 'no-cache' }); // всегда свежие тексты
+  if (!res.ok && code !== 'en') { code = 'en'; res = await fetch('i18n/en.json', { cache: 'no-cache' }); }
   T = await res.json();
   lang = code;
   render();
@@ -65,11 +76,12 @@ const STICKY = new Set([
   'an', 'to', 'of', 'in', 'on', 'at', 'by', 'or', 'if', 'is', 'it', 'the', 'and', 'for',
 ]);
 function typo(s) {
+  const sticky = new Set(T._sticky || []);
   let out = s.replace(/ (—|–)/g, ' $1');
   // дважды — для цепочек вроде «и в», «и на»
   for (let k = 0; k < 2; k++) {
-    out = out.replace(/(^|[\s («“"])([\p{L}]{1,3}) /gu, (m, pre, w) =>
-      w.length === 1 || STICKY.has(w.toLowerCase()) ? `${pre}${w} ` : m);
+    out = out.replace(/(^|[\s («“"])([\p{L}\p{M}]{1,3}) /gu, (m, pre, w) =>
+      w.length === 1 || STICKY.has(w.toLowerCase()) || sticky.has(w.toLowerCase()) ? `${pre}${w} ` : m);
   }
   // Последнее слово — не одно на строке. Если оно уже склеено с предлогом
   // («на устройстве»), больше ничего не клеим, иначе получится длинный
