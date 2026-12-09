@@ -61,6 +61,17 @@ function noOrphan(s) {
   return s.slice(0, i) + '\u00a0' + s.slice(i + 1);
 }
 
+// Заголовок раздела: если не влез в одну строку — курсивная часть уходит
+// на свою строку целиком («Три шага» / «к уверенному выступлению»).
+function splitHeadings() {
+  document.querySelectorAll('.section h2, .download h2').forEach((h) => {
+    h.classList.remove('split');
+    const line = parseFloat(getComputedStyle(h).lineHeight) || 40;
+    if (h.getBoundingClientRect().height > line * 1.5) h.classList.add('split');
+  });
+}
+addEventListener('resize', () => splitHeadings());
+
 function render() {
   document.documentElement.lang = lang;
   document.documentElement.dir = RTL.has(lang) ? 'rtl' : 'ltr';
@@ -78,6 +89,7 @@ function render() {
   $('#langName').textContent = me ? me[1] : lang;
   const paragraphs = T.demoBody.split('\n\n');
   $('#foundText').textContent = paragraphs[2] || paragraphs[0];
+  splitHeadings();
   demo.start(paragraphs);
   mini.start(paragraphs[1] || paragraphs[0]);
 }
