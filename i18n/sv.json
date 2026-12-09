@@ -78,6 +78,8 @@
   "demoTitle": "Välkommen till Keyshara",
   "demoBody": "Keyshara är din prompter för tal. Namnet kombinerar engelskans ”key” (nyckel) och kazakiskans ”ishara” – ett tecken, en ledtråd.\n\nLägg telefonen framför dig, slå på mikrofonen och börja läsa den här texten högt. Appen lyssnar och markerar var du är just nu. Du kan säga det med egna ord och hoppa över fraser – markeringen hittar dig ändå.\n\nGlömt vad som kommer sedan? Titta bara på skärmen.\n\nAllt fungerar offline: din röst lämnar aldrig telefonen.",
   "footerPrivacy": "Integritetspolicy",
+  "footerTerms": "Användarvillkor",
+  "footerRefund": "Återbetalningspolicy",
   "nameKeyMean": "eng. nyckel",
   "nameIshara": "ishara",
   "nameIsharaMean": "kazakiska: tecken, ledtråd",

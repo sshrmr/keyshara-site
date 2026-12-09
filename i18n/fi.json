@@ -78,6 +78,8 @@
   "demoTitle": "Tervetuloa Keysharaan",
   "demoBody": "Keyshara on puheidesi kuiskaaja. Nimi yhdistää englannin sanan ”key” (avain) ja kazakin sanan ”ishara” – merkki, vihje.\n\nAseta puhelin eteesi, laita mikrofoni päälle ja ala lukea tätä tekstiä ääneen. Sovellus kuuntelee sinua ja korostaa kohdan, jossa olet juuri nyt. Voit puhua omin sanoin ja hypätä lauseiden yli – korostus löytää sinut silti.\n\nUnohtuiko, mitä seuraavaksi? Vilkaise vain näyttöä.\n\nKaikki toimii ilman verkkoa: äänesi ei koskaan lähde puhelimesta.",
   "footerPrivacy": "Tietosuojakäytäntö",
+  "footerTerms": "Käyttöehdot",
+  "footerRefund": "Palautuskäytäntö",
   "nameKeyMean": "engl. avain",
   "nameIshara": "ishara",
   "nameIsharaMean": "kaz. merkki, vihje",

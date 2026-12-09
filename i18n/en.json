@@ -78,6 +78,8 @@
   "demoTitle": "Welcome to Keyshara",
   "demoBody": "Keyshara is your prompter for speeches. The name combines the English word “key” and the Kazakh word “ishara” — a sign, a hint.\n\nPut your phone in front of you, turn on the microphone and start reading this text aloud. The app listens to you and highlights where you are right now. You can say it in your own words and skip phrases — the highlight will still find you.\n\nForgot what comes next? Just glance at the screen.\n\nEverything works offline: your voice never leaves the phone.",
   "footerPrivacy": "Privacy Policy",
+  "footerTerms": "Terms of Use",
+  "footerRefund": "Refund Policy",
   "nameKeyMean": "English: key",
   "nameIshara": "ishara",
   "nameIsharaMean": "Kazakh: a sign, a hint",

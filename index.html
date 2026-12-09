@@ -17,7 +17,7 @@
   document.documentElement.dataset.theme = localStorage.getItem('theme') ||
     (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
 </script>
-<link rel="stylesheet" href="style.css?v=48">
+<link rel="stylesheet" href="style.css?v=49">
 </head>
 <body>
 <!-- Значки (как в приложении — Material Icons). -->
@@ -235,6 +235,8 @@
   <div class="copy">
     <span>© <span id="year"></span> Keyshara. <span data-t="rights"></span></span>
     <span class="f-links">
+      <a href="terms.html"><svg><use href="#o-file"/></svg><span data-t="footerTerms"></span></a>
+      <a href="refund.html"><svg><use href="#o-file"/></svg><span data-t="footerRefund"></span></a>
       <a href="privacy.html"><svg><use href="#o-lock"/></svg><span data-t="footerPrivacy"></span></a>
       <button class="link-btn" id="langBtn2" type="button"><svg><use href="#i-globe"/></svg><span id="langName"></span></button>
     </span>
@@ -280,6 +282,6 @@
   </div>
 </div>
 
-<script src="app.js?v=48"></script>
+<script src="app.js?v=49"></script>
 </body>
 </html>
