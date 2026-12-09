@@ -250,7 +250,7 @@ em { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-we
 .amount span { color: var(--muted); }
 .price ul { list-style: none; padding: 0; margin: 18px 0 0; display: grid; gap: 10px; }
 .price li { position: relative; padding-left: 28px; font-size: 15.5px; }
-.price li::before { content: ""; position: absolute; left: 0; top: 4px; width: 18px; height: 18px; border-radius: 50%; background: rgba(124,92,224,.14) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%237c5ce0' d='M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z'/%3E%3C/svg%3E") center/12px no-repeat; }
+.price li::before { content: ""; position: absolute; left: 0; top: 4px; width: 18px; height: 18px; border-radius: 50%; background: rgba(124,92,224,.14) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5.5 12.5l4.2 4.2L18.5 8' fill='none' stroke='%237c5ce0' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat; }
 .pro-card { background: linear-gradient(165deg, var(--deep), #6c50d6); color: #fff; border: 0; }
 .pro-card .amount span, .pro-card .alt { color: rgba(255,255,255,.75); }
 .pro-card .alt { margin: 0; font-size: 14px; }
@@ -307,9 +307,7 @@ em { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-we
   .links { display: none; }
   .icon-btn#langBtn { margin-left: auto; }
   .hero-in, .how { grid-template-columns: 1fr; }
-  .hero-copy { text-align: center; }
-  .sub { margin-left: auto; margin-right: auto; }
-  .hero .stores { justify-content: center; }
+  .hero-copy { text-align: left; }
   .stats { grid-template-columns: 1fr 1fr; row-gap: 18px; }
   .stats div:nth-child(3) { border-left: 0; }
   .bento { grid-template-columns: 1fr; }
@@ -321,8 +319,8 @@ em { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-we
 }
 @media (max-width: 520px) {
   .section h2, .download h2 { font-size: clamp(24px, 6.6vw, 30px); }
-  /* Курсивная часть — своей строкой */
-  .section h2 em, .download h2 em { display: block; }
+  #langCode { display: none; }
+  .nav-in { gap: 2px; }
   .c1 { left: 8px; } .c2 { right: 8px; } .c3 { left: 8px; }
   .store { min-width: 0; flex: 1 1 150px; padding: 0 12px; gap: 8px; }
   .store b { font-size: 15px; }
@@ -352,9 +350,12 @@ em { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-we
 h1, h2, h3, .sub, .tagline { text-wrap: balance; }
 p, li, .stats span { text-wrap: pretty; }
 /* Курсивная часть заголовка переносится целиком */
-@media (min-width: 521px) { .section h2 em, .download h2 em { display: inline-block; } }
+.section h2 em, .download h2 em { display: inline-block; } /* курсивная часть переносится целиком */
+.section h2.split em, .download h2.split em { display: block; }
 /* Первый экран: четыре кнопки одинаковой ширины, по две в ряд */
 .hero .stores, .dl-in .stores { display: grid; grid-template-columns: repeat(2, minmax(0, 210px)); }
-@media (max-width: 900px) { .hero .stores { justify-content: center; } }
+
 .dl-in .stores { justify-content: center; }
 @media (max-width: 520px) { .hero .stores, .dl-in .stores { grid-template-columns: 1fr 1fr; } }
+[data-theme="dark"] .price:not(.pro-card) li::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5.5 12.5l4.2 4.2L18.5 8' fill='none' stroke='%23b9a6ff' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); }
+[data-theme="dark"] .pro-card li::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5.5 12.5l4.2 4.2L18.5 8' fill='none' stroke='%234a3398' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); }
