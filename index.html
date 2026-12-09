@@ -3,151 +3,234 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Keyshara — offline speech prompter</title>
+<title>Keyshara — the prompter that follows your voice</title>
 <meta name="description" content="Keyshara listens to your speech and highlights where you are in the text — even when you say it in your own words. Works offline.">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:title" content="Keyshara">
-<meta property="og:description" content="An offline prompter that follows your speech.">
+<meta property="og:description" content="The prompter that follows your voice. Works offline.">
 <meta property="og:image" content="https://keyshara.com/assets/icon.png">
-<style>
-  :root {
-    --bg: #faf9ff; --fg: #1c1b20; --muted: #5f5b6e; --card: #efecf8;
-    --accent: #7c5ce0; --on-accent: #fff; --soft: #e6e0fa;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg: #131217; --fg: #ece9f4; --muted: #a29db3; --card: #1f1d26;
-      --accent: #b9a6ff; --on-accent: #1d1238; --soft: #2a2540; }
-  }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--fg);
-    font: 17px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-  main { max-width: 860px; margin: 0 auto; padding: 24px 20px 64px; }
-  .top { display: flex; justify-content: flex-end; }
-  .lang { background: var(--card); color: var(--fg); border: 0; border-radius: 999px;
-    padding: 8px 16px; font: inherit; font-size: 15px; cursor: pointer; }
-  .lang:hover { background: var(--soft); }
-  header { text-align: center; padding: 32px 0 8px; }
-  header img { width: 112px; height: 112px; }
-  h1 { font-size: 44px; margin: 16px 0 4px; letter-spacing: 0; }
-  .tagline { font-size: 21px; color: var(--muted); margin: 0 auto; max-width: 560px; }
-  .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 12px; margin: 40px 0; }
-  .feature { background: var(--card); border-radius: 16px; padding: 18px 20px; }
-  .feature b { display: block; margin-bottom: 4px; }
-  .feature span { color: var(--muted); font-size: 15px; }
-  h2 { font-size: 24px; margin: 40px 0 12px; text-align: center; }
-  .buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
-  .btn { display: inline-flex; flex-direction: column; align-items: center; min-width: 180px;
-    padding: 12px 22px; border-radius: 999px; background: var(--accent); color: var(--on-accent);
-    text-decoration: none; font-weight: 600; }
-  .btn:hover { filter: brightness(1.08); }
-  .btn small { font-weight: 400; font-size: 13px; opacity: .85; }
-  .btn.soon { background: var(--card); color: var(--muted); pointer-events: none; }
-  .note { text-align: center; color: var(--muted); font-size: 14px; margin-top: 12px; }
-  footer { text-align: center; color: var(--muted); font-size: 14px; margin-top: 56px; }
-</style>
+<meta name="theme-color" content="#2b1d63">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main>
-  <div class="top"><button class="lang" id="lang" type="button"></button></div>
-  <header>
-    <img src="assets/icon.png" alt="Keyshara">
-    <h1>Keyshara</h1>
-    <p class="tagline" data-t="tagline"></p>
-  </header>
+<!-- Значки (как в приложении — Material Icons). -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24"><path d="M12 14c1.66 0 3-1.34 3-3V5c0-1.66-1.34-3-3-3S9 3.34 9 5v6c0 1.66 1.34 3 3 3zm5.3-3c0 3-2.54 5.1-5.3 5.1S6.7 14 6.7 11H5c0 3.41 2.72 6.23 6 6.72V21h2v-3.28c3.28-.48 6-3.3 6-6.72h-1.7z"/></symbol>
+  <symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0 0 18c.83 0 1.5-.67 1.5-1.5 0-.39-.15-.74-.39-1.01-.23-.26-.38-.61-.38-.99 0-.83.67-1.5 1.5-1.5H16c2.76 0 5-2.24 5-5 0-4.42-4.03-8-9-8zm-5.5 9a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm3-4a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm5 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm3 4a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3z"/></symbol>
+  <symbol id="i-edit" viewBox="0 0 24 24"><path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04a1 1 0 0 0 0-1.41l-2.34-2.34a1 1 0 0 0-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M19 13H5v-2h14v2z"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.93 6h-2.95a15.65 15.65 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.93 8zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14a8.2 8.2 0 0 1 0-4h3.38a16.5 16.5 0 0 0 0 4H4.26zm.82 2h2.95c.32 1.25.78 2.45 1.38 3.56A7.99 7.99 0 0 1 5.08 16zm2.95-8H5.08a7.99 7.99 0 0 1 4.33-3.56A15.65 15.65 0 0 0 8.03 8zM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96zM14.34 14H9.66a14.7 14.7 0 0 1 0-4h4.68a14.7 14.7 0 0 1 0 4zm.25 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56zM16.36 14a16.5 16.5 0 0 0 0-4h3.38a8.2 8.2 0 0 1 0 4h-3.38z"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1s3.1 1.39 3.1 3.1v2z"/></symbol>
+  <symbol id="i-plane" viewBox="0 0 24 24"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></symbol>
+  <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M19.35 10.04A7.49 7.49 0 0 0 12 4C9.11 4 6.6 5.64 5.35 8.04A5.994 5.994 0 0 0 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM10 17l-3.5-3.5 1.41-1.41L10 14.17l5.18-5.18 1.41 1.41L10 17z"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></symbol>
+  <symbol id="i-insta" viewBox="0 0 24 24"><path d="M7.8 2h8.4A5.8 5.8 0 0 1 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8A5.8 5.8 0 0 1 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8A3.6 3.6 0 0 0 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6A3.6 3.6 0 0 0 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></symbol>
+  <symbol id="i-apple" viewBox="0 0 24 24"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.45-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-2.99-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.89 1.15 9.14.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.39-.92-2.41-3.67zM14.1 5.85c.63-.77 1.06-1.83.94-2.89-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.28z"/></symbol>
+  <symbol id="i-gplay" viewBox="0 0 24 24"><path d="M3.6 2.2c-.2.2-.3.6-.3 1v17.6c0 .4.1.8.3 1l.1.1 9.9-9.9v-.2L3.7 2.1l-.1.1zm13.3 13.2-3.3-3.3v-.2l3.3-3.3.1.1 3.9 2.2c1.1.6 1.1 1.7 0 2.3l-3.9 2.2h-.1zm.1-.1L13.6 12 3.6 22c.4.4 1 .4 1.7.1L17 15.3m0-6.6L5.3 2C4.6 1.6 4 1.7 3.6 2.1l10 9.9L17 8.7z"/></symbol>
+  <symbol id="i-windows" viewBox="0 0 24 24"><path d="M3 5.5 10.4 4.5v7H3v-6zm0 13 7.4 1v-7H3v6zm8.4 1.15L21 21V12.5h-9.6v7.15zm0-15.3v7.15H21V3l-9.6 1.35z"/></symbol>
+  <symbol id="i-android" viewBox="0 0 24 24"><path d="M17.6 9.48 19.44 6.3a.38.38 0 0 0-.66-.38L16.9 9.15A11.4 11.4 0 0 0 12 8.09c-1.77 0-3.43.38-4.9 1.06L5.22 5.92a.38.38 0 0 0-.66.38L6.4 9.48A10.78 10.78 0 0 0 1 18h22a10.78 10.78 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></symbol>
+</svg>
 
-  <section class="features">
-    <div class="feature"><b data-t="f1"></b><span data-t="f1d"></span></div>
-    <div class="feature"><b data-t="f2"></b><span data-t="f2d"></span></div>
-    <div class="feature"><b data-t="f3"></b><span data-t="f3d"></span></div>
-    <div class="feature"><b data-t="f4"></b><span data-t="f4d"></span></div>
-  </section>
+<!-- Шапка -->
+<nav class="nav">
+  <div class="nav-in glass">
+    <a class="brand" href="#top"><img src="favicon.png" alt=""> Keyshara</a>
+    <div class="links">
+      <a href="#features" data-t="navFeatures"></a>
+      <a href="#how" data-t="navHow"></a>
+      <a href="#pricing" data-t="navPricing"></a>
+    </div>
+    <button class="icon-btn" id="langBtn" type="button" aria-label="Language"><svg><use href="#i-globe"/></svg><span id="langCode"></span></button>
+    <a class="pill-btn" href="#download" data-t="navDownload"></a>
+  </div>
+</nav>
 
-  <h2 data-t="stores"></h2>
-  <div class="buttons" id="stores"></div>
+<!-- Первый экран -->
+<header class="hero" id="top">
+  <div class="glow g1"></div><div class="glow g2"></div>
+  <div class="hero-in">
+    <div class="hero-copy">
+      <span class="eyebrow glass" data-t="eyebrow"></span>
+      <h1><span data-t="heroTitle"></span><br><em data-t="heroAccent"></em></h1>
+      <p class="sub" data-t="heroSub"></p>
+      <div class="stores" data-stores></div>
+      <p class="platforms" data-t="platforms"></p>
+    </div>
+    <div class="hero-phone">
+      <div class="phone">
+        <div class="island"></div>
+        <div class="screen">
+          <div class="appbar">
+            <svg class="ic"><use href="#i-back"/></svg>
+            <span class="ab-title" data-t="demoTitle"></span>
+            <span class="ab-icons">
+              <span class="mic-on"><svg class="ic"><use href="#i-mic"/></svg></span>
+              <svg class="ic"><use href="#i-palette"/></svg>
+              <svg class="ic"><use href="#i-edit"/></svg>
+            </span>
+          </div>
+          <div class="stage"><div class="stage-text" id="demo"></div></div>
+          <div class="controls">
+            <div class="cgroup glass-light"><b>A−</b><b>A+</b></div>
+            <div class="cgroup glass-light"><svg class="ic"><use href="#i-minus"/></svg><span class="play"><svg><use href="#i-pause"/></svg></span><svg class="ic"><use href="#i-plus"/></svg></div>
+          </div>
+        </div>
+      </div>
+      <div class="chip glass c1"><span class="dot"></span><span data-t="chipListening"></span></div>
+      <div class="chip glass c2"><svg><use href="#i-plane"/></svg><span data-t="chipOffline"></span></div>
+      <div class="chip glass c3"><svg><use href="#i-check"/></svg><span data-t="chipOwnWords"></span></div>
+    </div>
+  </div>
+  <div class="stats glass">
+    <div><b data-t="stat1Value"></b><span data-t="stat1"></span></div>
+    <div><b data-t="stat2Value"></b><span data-t="stat2"></span></div>
+    <div><b data-t="stat3Value"></b><span data-t="stat3"></span></div>
+    <div><b data-t="stat4Value"></b><span data-t="stat4"></span></div>
+  </div>
+</header>
 
-  <h2 data-t="files"></h2>
-  <div class="buttons" id="files"></div>
-  <p class="note" data-t="filesNote"></p>
+<!-- Возможности -->
+<section class="section" id="features">
+  <h2><span data-t="featTitle"></span> <em data-t="featAccent"></em></h2>
+  <div class="bento">
+    <article class="card wide">
+      <div class="card-copy">
+        <h3 data-t="f1Title"></h3>
+        <p data-t="f1Text"></p>
+      </div>
+      <div class="mini-text" id="mini"></div>
+    </article>
+    <article class="card tall accent">
+      <h3 data-t="f2Title"></h3>
+      <p data-t="f2Text"></p>
+      <div class="say glass">
+        <small data-t="f2Say"></small>
+        <span data-t="f2Said"></span>
+      </div>
+      <div class="found">
+        <small data-t="f2Found"></small>
+        <span><mark id="foundText"></mark></span>
+      </div>
+    </article>
+    <article class="card">
+      <span class="badge-ic"><svg><use href="#i-lock"/></svg></span>
+      <h3 data-t="f3Title"></h3>
+      <p data-t="f3Text"></p>
+    </article>
+    <article class="card">
+      <span class="badge-ic"><svg><use href="#i-palette"/></svg></span>
+      <h3><span data-t="f4Title"></span> <i class="pro" data-t="proBadge"></i></h3>
+      <p data-t="f4Text"></p>
+      <div class="fonts"><span style="font-family:Georgia,serif">Aa</span><span style="font-family:'Courier New',monospace">Aa</span><span style="font-weight:800">Aa</span><span style="font-style:italic">Aa</span><i style="background:#7c5ce0"></i><i style="background:#e0567c"></i><i style="background:#2fa37a"></i></div>
+    </article>
+    <article class="card">
+      <span class="badge-ic"><svg><use href="#i-cloud"/></svg></span>
+      <h3 data-t="f5Title"></h3>
+      <p data-t="f5Text"></p>
+    </article>
+    <article class="card">
+      <span class="badge-ic"><svg><use href="#i-file"/></svg></span>
+      <h3><span data-t="f6Title"></span> <i class="pro" data-t="proBadge"></i></h3>
+      <p data-t="f6Text"></p>
+      <div class="files"><span>Docs</span><span>DOCX</span><span>PDF</span><span>TXT</span></div>
+    </article>
+  </div>
+</section>
 
-  <footer>© <span id="year"></span> Keyshara</footer>
-</main>
-<script>
-  // Ссылки на скачивание. Пока ссылки нет (null) — кнопка серая с подписью «Скоро».
-  // Файлы лежат в выпусках GitHub: ссылка …/releases/latest/download/<файл>
-  // всегда отдаёт последнюю версию и сразу начинает скачивание.
-  const files = 'https://github.com/sshrmr/keyshara-site/releases/latest/download/';
-  const stores = [
-    { name: 'App Store', sub: 'iPhone · iPad', url: null },
-    { name: 'Google Play', sub: 'Android', url: null },
-    { name: 'Mac App Store', sub: 'macOS', url: null },
-    { name: 'Microsoft Store', sub: 'Windows', url: null },
-  ];
-  const direct = [
-    { name: 'Android', sub: '.apk', url: null }, // files + 'Keyshara.apk'
-    { name: 'Windows', sub: '.exe', url: null }, // files + 'Keyshara-Setup.exe'
-    { name: 'macOS', sub: '.dmg', url: null },   // files + 'Keyshara.dmg'
-  ];
+<!-- Как это работает -->
+<section class="section how" id="how">
+  <div class="how-phone">
+    <div class="phone small">
+      <div class="island"></div>
+      <div class="screen home">
+        <div class="home-bar"><b>Keyshara</b><span class="gear"></span></div>
+        <div class="search"><svg class="ic"><use href="#i-search"/></svg></div>
+        <div class="hcard"><b data-t="demoTitle"></b><span class="line"></span><span class="line short"></span><small>· ~2 min</small></div>
+        <div class="hcard ghost"><span class="line t"></span><span class="line"></span><span class="line short"></span></div>
+        <div class="hcard ghost"><span class="line t"></span><span class="line"></span><span class="line short"></span></div>
+        <span class="fab"><svg><use href="#i-plus"/></svg></span>
+      </div>
+    </div>
+  </div>
+  <div class="how-copy">
+    <h2><span data-t="howTitle"></span> <em data-t="howAccent"></em></h2>
+    <ol class="steps">
+      <li><span class="num">1</span><div><h3 data-t="s1Title"></h3><p data-t="s1Text"></p></div></li>
+      <li><span class="num">2</span><div><h3 data-t="s2Title"></h3><p data-t="s2Text"></p></div></li>
+      <li><span class="num">3</span><div><h3 data-t="s3Title"></h3><p data-t="s3Text"></p></div></li>
+    </ol>
+  </div>
+</section>
 
-  const T = {
-    en: {
-      switch: 'Русский',
-      tagline: 'An offline prompter that listens to your speech and highlights where you are in the text — even when you say it in your own words.',
-      f1: 'Follows your speech', f1d: 'The current place is highlighted as you talk. Forgot what comes next? Just glance at the screen.',
-      f2: 'Understands meaning', f2d: 'Retell it your own way — Keyshara still finds the right spot.',
-      f3: 'Fully offline', f3d: 'Speech is recognized on your device. Nothing is sent anywhere.',
-      f4: 'Almost 100 languages', f4d: 'English is built in, other languages are a single download.',
-      stores: 'Download', files: 'Direct download',
-      filesNote: 'Purchases inside the app work only in the store versions.',
-      soon: 'Coming soon',
-    },
-    ru: {
-      switch: 'English',
-      tagline: 'Офлайн-суфлёр, который слушает вашу речь и подсвечивает, где вы сейчас в тексте, — даже если вы говорите своими словами.',
-      f1: 'Следит за речью', f1d: 'Текущее место подсвечивается, пока вы говорите. Забыли, что дальше, — взгляните на экран.',
-      f2: 'Понимает смысл', f2d: 'Пересказывайте по-своему — Keyshara всё равно найдёт нужное место.',
-      f3: 'Полностью офлайн', f3d: 'Речь распознаётся на устройстве. Ничего никуда не отправляется.',
-      f4: 'Почти 100 языков', f4d: 'Английский встроен, остальные языки — одно скачивание.',
-      stores: 'Скачать', files: 'Скачать файлом',
-      filesNote: 'Покупки внутри приложения работают только в версиях из магазинов.',
-      soon: 'Скоро',
-    },
-  };
+<!-- Цены -->
+<section class="section" id="pricing">
+  <h2><span data-t="priceTitle"></span> <em data-t="priceAccent"></em></h2>
+  <div class="prices">
+    <article class="price card">
+      <h3 data-t="freeTitle"></h3>
+      <div class="amount"><b data-t="freePrice"></b><span data-t="freeNote"></span></div>
+      <ul><li data-t="free1"></li><li data-t="free2"></li><li data-t="free3"></li><li data-t="free4"></li></ul>
+    </article>
+    <article class="price card pro-card">
+      <h3 data-t="proTitle"></h3>
+      <div class="amount"><b data-t="proPrice"></b><span data-t="proNote"></span></div>
+      <p class="alt" data-t="proAlt"></p>
+      <ul><li data-t="pro1"></li><li data-t="pro2"></li><li data-t="pro3"></li><li data-t="pro4"></li></ul>
+    </article>
+  </div>
+  <p class="trial glass-soft" data-t="trial"></p>
+</section>
 
-  let lang = localStorage.getItem('lang') ||
-    (/^(ru|kk|uk|be)/i.test(navigator.language || '') ? 'ru' : 'en');
+<!-- Скачать -->
+<section class="download" id="download">
+  <div class="dl-in">
+    <div class="glow g3"></div>
+    <img class="dl-icon" src="assets/icon.png" alt="">
+    <h2><span data-t="dlTitle"></span> <em data-t="dlAccent"></em></h2>
+    <p data-t="dlSub"></p>
+    <div class="stores center" data-stores></div>
+    <h3 data-t="dlFiles"></h3>
+    <div class="stores center" id="files"></div>
+    <p class="note" data-t="dlNote"></p>
+  </div>
+</section>
 
-  function buttons(id, list, t) {
-    const box = document.getElementById(id);
-    box.innerHTML = '';
-    for (const b of list) {
-      const a = document.createElement('a');
-      a.className = 'btn' + (b.url ? '' : ' soon');
-      if (b.url) a.href = b.url;
-      a.innerHTML = '<span></span><small></small>';
-      a.children[0].textContent = b.name;
-      a.children[1].textContent = b.url ? b.sub : t.soon;
-      box.appendChild(a);
-    }
-  }
+<footer class="footer">
+  <div class="f-brand">
+    <a class="brand" href="#top"><img src="favicon.png" alt=""> Keyshara</a>
+    <p data-t="footerTagline"></p>
+  </div>
+  <div class="f-col">
+    <h4 data-t="footerDev"></h4>
+    <p>Sasha Reimer</p>
+    <a href="https://instagram.com/sashareimer" target="_blank" rel="noopener"><svg><use href="#i-insta"/></svg>sashareimer</a>
+  </div>
+  <div class="f-col">
+    <h4 data-t="footerContact"></h4>
+    <a href="mailto:app@keyshara.com"><svg><use href="#i-mail"/></svg>app@keyshara.com</a>
+    <button class="link-btn" id="langBtn2" type="button"><svg><use href="#i-globe"/></svg><span id="langName"></span></button>
+  </div>
+  <p class="copy">© <span id="year"></span> Keyshara. <span data-t="rights"></span></p>
+</footer>
 
-  function render() {
-    const t = T[lang];
-    document.documentElement.lang = lang;
-    document.querySelectorAll('[data-t]').forEach(el => { el.textContent = t[el.dataset.t]; });
-    document.getElementById('lang').textContent = t.switch;
-    buttons('stores', stores, t);
-    buttons('files', direct, t);
-  }
+<!-- Выбор языка -->
+<div class="modal" id="langModal" hidden>
+  <div class="sheet glass-strong" role="dialog" aria-modal="true">
+    <div class="sheet-head"><b data-t="langTitle"></b><button class="icon-btn" id="langClose" type="button" aria-label="Close"><svg><use href="#i-close"/></svg></button></div>
+    <label class="lang-search"><svg><use href="#i-search"/></svg><input id="langSearch" type="search" autocomplete="off" data-t-placeholder="langSearch"></label>
+    <div class="lang-list" id="langList"></div>
+  </div>
+</div>
 
-  document.getElementById('lang').onclick = () => {
-    lang = lang === 'ru' ? 'en' : 'ru';
-    localStorage.setItem('lang', lang);
-    render();
-  };
-  document.getElementById('year').textContent = new Date().getFullYear();
-  render();
-</script>
+<script src="app.js"></script>
 </body>
 </html>

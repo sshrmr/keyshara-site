@@ -1,0 +1,200 @@
+// Keyshara — сайт. Тексты лежат в i18n/<код>.json, список языков — i18n/languages.json.
+// Новый язык: положить i18n/<код>.json и дописать код в AVAILABLE.
+const AVAILABLE = ['en', 'ru'];
+const TOP = ['en', 'ru', 'kk']; // первыми в списке языков
+const RTL = new Set(['ar', 'he', 'fa', 'ur', 'ps', 'sd', 'yi', 'ug']);
+
+// Ссылки на скачивание. Пока ссылки нет (null) — кнопка с пометкой «Скоро».
+// Прямые файлы — в выпусках GitHub: …/releases/latest/download/<файл>
+// всегда отдаёт последнюю версию и сразу начинает скачивание.
+const FILES = 'https://github.com/sshrmr/keyshara-site/releases/latest/download/';
+const STORES = [
+  { icon: 'i-apple', top: 'downloadOn', name: 'App Store', url: null },
+  { icon: 'i-gplay', top: 'getOn', name: 'Google Play', url: null },
+  { icon: 'i-apple', top: 'downloadOn', name: 'Mac App Store', url: null },
+  { icon: 'i-windows', top: 'getOn', name: 'Microsoft Store', url: null },
+];
+const DIRECT = [
+  { icon: 'i-android', top: null, name: 'Android', sub: '.apk', url: null }, // FILES + 'Keyshara.apk'
+  { icon: 'i-windows', top: null, name: 'Windows', sub: '.exe', url: null }, // FILES + 'Keyshara-Setup.exe'
+  { icon: 'i-apple', top: null, name: 'macOS', sub: '.dmg', url: null },     // FILES + 'Keyshara.dmg'
+];
+
+let T = {};
+let languages = [];
+let lang = 'en';
+
+const $ = (s) => document.querySelector(s);
+
+function pickLanguage() {
+  const url = new URLSearchParams(location.search).get('lang');
+  const saved = localStorage.getItem('lang');
+  const wanted = [url, saved, ...(navigator.languages || [navigator.language])].filter(Boolean);
+  for (const w of wanted) {
+    const code = w.toLowerCase().split('-')[0];
+    if (AVAILABLE.includes(code)) return code;
+  }
+  return 'en';
+}
+
+async function load(code) {
+  const res = await fetch(`i18n/${code}.json`);
+  T = await res.json();
+  lang = code;
+  render();
+}
+
+function storeButton(b) {
+  const a = document.createElement(b.url ? 'a' : 'div');
+  a.className = 'store' + (b.url ? '' : ' soon');
+  if (b.url) a.href = b.url;
+  a.innerHTML = `<svg><use href="#${b.icon}"/></svg><span><small></small><b></b></span>`;
+  // Пока ссылки нет — вместо «Загрузите в» пишем «Скоро».
+  a.querySelector('small').textContent = !b.url ? T.soon : b.top ? T[b.top] : b.sub;
+  a.querySelector('b').textContent = b.name;
+  return a;
+}
+
+function render() {
+  document.documentElement.lang = lang;
+  document.documentElement.dir = RTL.has(lang) ? 'rtl' : 'ltr';
+  document.title = T.metaTitle;
+  document.querySelector('meta[name=description]').content = T.metaDescription;
+  document.querySelectorAll('[data-t]').forEach((el) => { el.textContent = T[el.dataset.t] ?? ''; });
+  document.querySelectorAll('[data-t-placeholder]').forEach((el) => { el.placeholder = T[el.dataset.tPlaceholder] ?? ''; });
+  document.querySelectorAll('[data-stores]').forEach((box) => {
+    box.replaceChildren(...STORES.map(storeButton));
+  });
+  $('#files').replaceChildren(...DIRECT.map(storeButton));
+  const me = languages.find((l) => l[0] === lang);
+  $('#langCode').textContent = lang.toUpperCase();
+  $('#langName').textContent = me ? me[1] : lang;
+  const paragraphs = T.demoBody.split('\n\n');
+  $('#foundText').textContent = paragraphs[2] || paragraphs[0];
+  demo.start(paragraphs);
+  mini.start(paragraphs[1] || paragraphs[0]);
+}
+
+// Текст, по которому «идёт» подсветка — как на экране выступления.
+function tracker(box, { follow, step, wordsLimit }) {
+  let timer = null;
+  return {
+    start(paragraphs) {
+      clearTimeout(timer);
+      box.replaceChildren();
+      box.style.transform = '';
+      const hl = document.createElement('span');
+      hl.className = 'hl';
+      box.appendChild(hl);
+      const words = [];
+      for (const p of Array.isArray(paragraphs) ? paragraphs : [paragraphs]) {
+        const el = document.createElement('p');
+        const parts = p.split(/(\s+)/);
+        let count = 0;
+        for (const part of parts) {
+          if (!part.trim()) { el.append(part); continue; }
+          if (wordsLimit && count >= wordsLimit) break;
+          const w = document.createElement('span');
+          w.className = 'w';
+          w.textContent = part;
+          el.appendChild(w);
+          words.push(w);
+          count++;
+        }
+        box.appendChild(el);
+      }
+      let i = 0;
+      const tick = () => {
+        if (i >= words.length) {
+          timer = setTimeout(() => this.start(paragraphs), 2200);
+          return;
+        }
+        const w = words[i];
+        words.forEach((x, k) => x.classList.toggle('said', k < i));
+        hl.style.left = `${w.offsetLeft - 6}px`;
+        hl.style.top = `${w.offsetTop - 1}px`;
+        hl.style.width = `${w.offsetWidth + 12}px`;
+        hl.style.height = `${w.offsetHeight + 2}px`;
+        if (follow) {
+          // Текущее слово держится на трети высоты экрана.
+          const shift = Math.max(0, w.offsetTop - box.parentElement.clientHeight / 3);
+          box.style.transform = `translateY(${-shift}px)`;
+        }
+        i++;
+        // Длинные слова говорятся дольше.
+        timer = setTimeout(tick, step + w.textContent.length * 18);
+      };
+      timer = setTimeout(tick, 600);
+    },
+  };
+}
+
+const demo = tracker($('#demo'), { follow: true, step: 210 });
+const mini = tracker($('#mini'), { follow: false, step: 260, wordsLimit: 26 });
+
+// Окно выбора языка: поиск, сверху English, Русский, Қазақша, черта, остальные по алфавиту.
+function openLanguages() {
+  $('#langModal').hidden = false;
+  $('#langSearch').value = '';
+  fillLanguages('');
+  setTimeout(() => $('#langSearch').focus(), 30);
+}
+function closeLanguages() { $('#langModal').hidden = true; }
+
+function fillLanguages(query) {
+  const q = query.trim().toLowerCase();
+  const list = $('#langList');
+  list.replaceChildren();
+  const ready = languages.filter((l) => AVAILABLE.includes(l[0]));
+  const match = (l) => !q || l.some((x) => x.toLowerCase().includes(q));
+  const top = TOP.map((c) => ready.find((l) => l[0] === c)).filter(Boolean).filter(match);
+  const rest = ready.filter((l) => !TOP.includes(l[0]) && match(l))
+    .sort((a, b) => a[1].localeCompare(b[1]));
+  const item = (l) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'lang-item' + (l[0] === lang ? ' on' : '');
+    b.innerHTML = '<span></span><small></small>';
+    b.firstChild.textContent = l[1];
+    b.lastChild.textContent = l[2] === l[1] ? '' : l[2];
+    b.onclick = () => {
+      localStorage.setItem('lang', l[0]);
+      closeLanguages();
+      load(l[0]);
+    };
+    return b;
+  };
+  top.forEach((l) => list.appendChild(item(l)));
+  if (top.length && rest.length) {
+    const sep = document.createElement('div');
+    sep.className = 'lang-sep';
+    list.appendChild(sep);
+  }
+  rest.forEach((l) => list.appendChild(item(l)));
+  if (!top.length && !rest.length) {
+    const none = document.createElement('div');
+    none.className = 'lang-none';
+    none.textContent = T.langNone;
+    list.appendChild(none);
+  }
+}
+
+$('#langBtn').onclick = openLanguages;
+$('#langBtn2').onclick = openLanguages;
+$('#langClose').onclick = closeLanguages;
+$('#langModal').onclick = (e) => { if (e.target.id === 'langModal') closeLanguages(); };
+$('#langSearch').oninput = (e) => fillLanguages(e.target.value);
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeLanguages(); });
+
+// Шапка становится светлой, когда уехали с фиолетового экрана.
+const nav = $('.nav');
+const onScroll = () => nav.classList.toggle('scrolled', scrollY > $('.hero').offsetHeight - 80);
+addEventListener('scroll', onScroll, { passive: true });
+onScroll();
+
+$('#year').textContent = new Date().getFullYear();
+
+fetch('i18n/languages.json')
+  .then((r) => r.json())
+  .then((list) => { languages = list; })
+  .finally(() => load(pickLanguage()));
