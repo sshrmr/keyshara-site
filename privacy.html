@@ -9,7 +9,7 @@
   document.documentElement.dataset.theme = localStorage.getItem('theme') ||
     (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
 </script>
-<link rel="stylesheet" href="style.css?v=48">
+<link rel="stylesheet" href="style.css?v=49">
 <style>
   .doc { max-width: 760px; margin: 0 auto; padding: 110px 20px 40px; }
   .doc h1 { font-size: 40px; margin: 0 0 6px; }
@@ -66,8 +66,9 @@
 
 <h2>4. Pro and purchases</h2>
 <ul>
-  <li>Purchases are processed by the App Store or Google Play. We never see your payment details.</li>
+  <li>Purchases in the app on iPhone, iPad, Mac or from Google Play are processed by the App Store or Google Play. Purchases on our website and in the Windows app are processed by <a href="https://www.paddle.com/legal/privacy" target="_blank" rel="noopener">Paddle.com</a>, our Merchant of Record; Paddle receives your email, country and payment details to process the order and taxes. We never see your full payment details.</li>
   <li>To check whether Pro is active and to count the free trial, the app uses <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat</a>. The app identifies itself to RevenueCat with an anonymous ID derived from the device (a SHA-256 hash, not your name or email). RevenueCat receives this ID, your purchase history and basic technical data such as the app version.</li>
+  <li>If you sign in with Google, the app uses an anonymous ID derived from your Google account (a SHA-256 hash, not your name or email) so that Pro works on all your devices. This ID is sent to RevenueCat and, when you buy on the website or in the Windows app, to Paddle with your order.</li>
 </ul>
 
 <h2>5. Downloads from the internet</h2>
@@ -133,8 +134,9 @@
 
 <h2>4. Pro и покупки</h2>
 <ul>
-  <li>Покупки проводят App Store или Google Play. Мы не видим ваши платежные данные.</li>
+  <li>Покупки в приложении на iPhone, iPad, Mac или из Google Play проводят App Store или Google Play. Покупки на сайте и в приложении для Windows проводит <a href="https://www.paddle.com/legal/privacy" target="_blank" rel="noopener">Paddle.com</a>, продавец (Merchant of Record) по ним; Paddle получает вашу почту, страну и платежные данные, чтобы провести заказ и посчитать налоги. Ваши полные платежные данные мы не видим.</li>
   <li>Чтобы проверить, включен ли Pro, и посчитать пробный период, приложение использует <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat</a>. Приложение представляется RevenueCat анонимным номером, полученным из устройства (хеш SHA-256, а не ваше имя или почта). RevenueCat получает этот номер, историю покупок и основные технические данные, например версию приложения.</li>
+  <li>Если вы вошли через Google, приложение использует анонимный номер, полученный из вашего аккаунта Google (хеш SHA-256, а не имя или почта), чтобы Pro работал на всех ваших устройствах. Этот номер получает RevenueCat, а при покупке на сайте или в приложении для Windows — и Paddle вместе с заказом.</li>
 </ul>
 
 <h2>5. Загрузки из интернета</h2>
@@ -172,19 +174,21 @@
 </main>
 
 <footer class="footer">
-  <p class="copy">© <span id="year"></span> Keyshara · <a href="mailto:app@keyshara.com">app@keyshara.com</a></p>
+  <p class="copy"><span>© <span id="year"></span> Keyshara · <a href="mailto:app@keyshara.com">app@keyshara.com</a></span>
+    <span class="f-links"><a href="terms.html" data-l="terms"></a><a href="refund.html" data-l="refund"></a><a href="privacy.html" data-l="privacy"></a></span></p>
 </footer>
 
 <script>
   // Язык — как выбран на сайте; политика пока на английском и русском, иначе английская.
   const saved = localStorage.getItem('lang') || (navigator.language || 'en').slice(0, 2);
   let lang = saved === 'ru' ? 'ru' : 'en';
-  const ui = { en: { sw: 'Русский', home: 'Home' }, ru: { sw: 'English', home: 'На главную' } };
+  const ui = { en: { sw: 'Русский', home: 'Home', terms: 'Terms of Use', refund: 'Refund Policy', privacy: 'Privacy Policy' }, ru: { sw: 'English', home: 'На главную', terms: 'Условия использования', refund: 'Возврат денег', privacy: 'Политика конфиденциальности' } };
   function apply() {
     document.documentElement.lang = lang;
     document.title = lang === 'ru' ? 'Политика конфиденциальности — Keyshara' : 'Privacy Policy — Keyshara';
     document.getElementById('switch').textContent = ui[lang].sw;
     document.getElementById('home').textContent = ui[lang].home;
+    document.querySelectorAll('[data-l]').forEach((el) => { el.textContent = ui[lang][el.dataset.l]; });
   }
   document.getElementById('switch').onclick = () => { lang = lang === 'ru' ? 'en' : 'ru'; apply(); };
   document.getElementById('year').textContent = new Date().getFullYear();

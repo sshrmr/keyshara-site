@@ -78,6 +78,8 @@
   "demoTitle": "欢迎使用 Keyshara",
   "demoBody": "Keyshara 是你的演讲提词器。这个名字由英语单词“key”（钥匙）和哈萨克语单词“ishara”（标志、提示）组合而成。\n\n把手机放在面前，打开麦克风，开始朗读这段文字。应用会听你说话，并高亮显示你此刻读到的位置。你可以用自己的话说，也可以跳过句子，高亮依然能找到你。\n\n忘了接下来要说什么？看一眼屏幕就行。\n\n一切都可离线运行：你的声音不会离开手机。",
   "footerPrivacy": "隐私政策",
+  "footerTerms": "使用条款",
+  "footerRefund": "退款政策",
   "nameKeyMean": "英语：钥匙",
   "nameIshara": "伊沙拉",
   "nameIsharaMean": "哈萨克语：标志、提示",
