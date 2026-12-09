@@ -306,7 +306,7 @@ em { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-we
 /* Узкие экраны */
 @media (max-width: 900px) {
   .links { display: none; }
-  .icon-btn#langBtn { margin-left: auto; }
+  #themeBtn { margin-left: auto; }
   .hero-in, .how { grid-template-columns: 1fr; }
   .hero-copy { text-align: left; }
   .stats { grid-template-columns: 1fr 1fr; row-gap: 18px; }
@@ -330,7 +330,7 @@ em { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-we
   .name { margin-bottom: 20px; }
   .hero h1 em { font-size: 1em; }
   #langCode { display: none; }
-  .nav-in { gap: 2px; }
+  .nav-in { gap: 6px; }
   .c1 { left: 8px; } .c2 { right: 8px; } .c3 { left: 8px; }
   /* Длинные плашки — в две строки, чтобы меньше закрывали телефон */
   .c2, .c3 { white-space: normal; max-width: 178px; line-height: 1.25; padding: 9px 14px; }
