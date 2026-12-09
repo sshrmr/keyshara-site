@@ -208,7 +208,7 @@ em { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-we
 .mini-text .hl { background: var(--pill); }
 .accent { background: linear-gradient(165deg, var(--deep), #6c50d6); color: #fff; border: 0; }
 .accent p { color: rgba(255,255,255,.8); }
-.say, .found { margin-top: 18px; padding: 14px 16px; border-radius: 18px; font-size: 15px; }
+.say, .found { width: fit-content; max-width: 100%; margin-top: 18px; padding: 14px 16px; border-radius: 18px; font-size: 15px; } /* по ширине текста */
 .say small, .found small { display: block; font-size: 12px; text-transform: uppercase; letter-spacing: .05em; opacity: .7; margin-bottom: 4px; }
 .found { background: var(--card); color: var(--fg); }
 .found mark { background: var(--pill); color: inherit; border-radius: 999px; padding: 1px 7px; line-height: 1.75; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
