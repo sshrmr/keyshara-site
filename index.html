@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keyshara — offline speech prompter</title>
+<meta name="description" content="Keyshara listens to your speech and highlights where you are in the text — even when you say it in your own words. Works offline.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:title" content="Keyshara">
+<meta property="og:description" content="An offline prompter that follows your speech.">
+<meta property="og:image" content="https://keyshara.com/assets/icon.png">
+<style>
+  :root {
+    --bg: #faf9ff; --fg: #1c1b20; --muted: #5f5b6e; --card: #efecf8;
+    --accent: #7c5ce0; --on-accent: #fff; --soft: #e6e0fa;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #131217; --fg: #ece9f4; --muted: #a29db3; --card: #1f1d26;
+      --accent: #b9a6ff; --on-accent: #1d1238; --soft: #2a2540; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+    font: 17px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 860px; margin: 0 auto; padding: 24px 20px 64px; }
+  .top { display: flex; justify-content: flex-end; }
+  .lang { background: var(--card); color: var(--fg); border: 0; border-radius: 999px;
+    padding: 8px 16px; font: inherit; font-size: 15px; cursor: pointer; }
+  .lang:hover { background: var(--soft); }
+  header { text-align: center; padding: 32px 0 8px; }
+  header img { width: 112px; height: 112px; }
+  h1 { font-size: 44px; margin: 16px 0 4px; letter-spacing: 0; }
+  .tagline { font-size: 21px; color: var(--muted); margin: 0 auto; max-width: 560px; }
+  .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 12px; margin: 40px 0; }
+  .feature { background: var(--card); border-radius: 16px; padding: 18px 20px; }
+  .feature b { display: block; margin-bottom: 4px; }
+  .feature span { color: var(--muted); font-size: 15px; }
+  h2 { font-size: 24px; margin: 40px 0 12px; text-align: center; }
+  .buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+  .btn { display: inline-flex; flex-direction: column; align-items: center; min-width: 180px;
+    padding: 12px 22px; border-radius: 999px; background: var(--accent); color: var(--on-accent);
+    text-decoration: none; font-weight: 600; }
+  .btn:hover { filter: brightness(1.08); }
+  .btn small { font-weight: 400; font-size: 13px; opacity: .85; }
+  .btn.soon { background: var(--card); color: var(--muted); pointer-events: none; }
+  .note { text-align: center; color: var(--muted); font-size: 14px; margin-top: 12px; }
+  footer { text-align: center; color: var(--muted); font-size: 14px; margin-top: 56px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="top"><button class="lang" id="lang" type="button"></button></div>
+  <header>
+    <img src="assets/icon.png" alt="Keyshara">
+    <h1>Keyshara</h1>
+    <p class="tagline" data-t="tagline"></p>
+  </header>
+
+  <section class="features">
+    <div class="feature"><b data-t="f1"></b><span data-t="f1d"></span></div>
+    <div class="feature"><b data-t="f2"></b><span data-t="f2d"></span></div>
+    <div class="feature"><b data-t="f3"></b><span data-t="f3d"></span></div>
+    <div class="feature"><b data-t="f4"></b><span data-t="f4d"></span></div>
+  </section>
+
+  <h2 data-t="stores"></h2>
+  <div class="buttons" id="stores"></div>
+
+  <h2 data-t="files"></h2>
+  <div class="buttons" id="files"></div>
+  <p class="note" data-t="filesNote"></p>
+
+  <footer>© <span id="year"></span> Keyshara</footer>
+</main>
+<script>
+  // Ссылки на скачивание. Пока ссылки нет (null) — кнопка серая с подписью «Скоро».
+  // Файлы лежат в выпусках GitHub: ссылка …/releases/latest/download/<файл>
+  // всегда отдаёт последнюю версию и сразу начинает скачивание.
+  const files = 'https://github.com/sshrmr/keyshara-site/releases/latest/download/';
+  const stores = [
+    { name: 'App Store', sub: 'iPhone · iPad', url: null },
+    { name: 'Google Play', sub: 'Android', url: null },
+    { name: 'Mac App Store', sub: 'macOS', url: null },
+    { name: 'Microsoft Store', sub: 'Windows', url: null },
+  ];
+  const direct = [
+    { name: 'Android', sub: '.apk', url: null }, // files + 'Keyshara.apk'
+    { name: 'Windows', sub: '.exe', url: null }, // files + 'Keyshara-Setup.exe'
+    { name: 'macOS', sub: '.dmg', url: null },   // files + 'Keyshara.dmg'
+  ];
+
+  const T = {
+    en: {
+      switch: 'Русский',
+      tagline: 'An offline prompter that listens to your speech and highlights where you are in the text — even when you say it in your own words.',
+      f1: 'Follows your speech', f1d: 'The current place is highlighted as you talk. Forgot what comes next? Just glance at the screen.',
+      f2: 'Understands meaning', f2d: 'Retell it your own way — Keyshara still finds the right spot.',
+      f3: 'Fully offline', f3d: 'Speech is recognized on your device. Nothing is sent anywhere.',
+      f4: 'Almost 100 languages', f4d: 'English is built in, other languages are a single download.',
+      stores: 'Download', files: 'Direct download',
+      filesNote: 'Purchases inside the app work only in the store versions.',
+      soon: 'Coming soon',
+    },
+    ru: {
+      switch: 'English',
+      tagline: 'Офлайн-суфлёр, который слушает вашу речь и подсвечивает, где вы сейчас в тексте, — даже если вы говорите своими словами.',
+      f1: 'Следит за речью', f1d: 'Текущее место подсвечивается, пока вы говорите. Забыли, что дальше, — взгляните на экран.',
+      f2: 'Понимает смысл', f2d: 'Пересказывайте по-своему — Keyshara всё равно найдёт нужное место.',
+      f3: 'Полностью офлайн', f3d: 'Речь распознаётся на устройстве. Ничего никуда не отправляется.',
+      f4: 'Почти 100 языков', f4d: 'Английский встроен, остальные языки — одно скачивание.',
+      stores: 'Скачать', files: 'Скачать файлом',
+      filesNote: 'Покупки внутри приложения работают только в версиях из магазинов.',
+      soon: 'Скоро',
+    },
+  };
+
+  let lang = localStorage.getItem('lang') ||
+    (/^(ru|kk|uk|be)/i.test(navigator.language || '') ? 'ru' : 'en');
+
+  function buttons(id, list, t) {
+    const box = document.getElementById(id);
+    box.innerHTML = '';
+    for (const b of list) {
+      const a = document.createElement('a');
+      a.className = 'btn' + (b.url ? '' : ' soon');
+      if (b.url) a.href = b.url;
+      a.innerHTML = '<span></span><small></small>';
+      a.children[0].textContent = b.name;
+      a.children[1].textContent = b.url ? b.sub : t.soon;
+      box.appendChild(a);
+    }
+  }
+
+  function render() {
+    const t = T[lang];
+    document.documentElement.lang = lang;
+    document.querySelectorAll('[data-t]').forEach(el => { el.textContent = t[el.dataset.t]; });
+    document.getElementById('lang').textContent = t.switch;
+    buttons('stores', stores, t);
+    buttons('files', direct, t);
+  }
+
+  document.getElementById('lang').onclick = () => {
+    lang = lang === 'ru' ? 'en' : 'ru';
+    localStorage.setItem('lang', lang);
+    render();
+  };
+  document.getElementById('year').textContent = new Date().getFullYear();
+  render();
+</script>
+</body>
+</html>
