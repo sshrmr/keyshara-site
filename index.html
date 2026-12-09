@@ -17,7 +17,7 @@
   document.documentElement.dataset.theme = localStorage.getItem('theme') ||
     (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
 </script>
-<link rel="stylesheet" href="style.css?v=37">
+<link rel="stylesheet" href="style.css?v=38">
 </head>
 <body>
 <!-- Значки (как в приложении — Material Icons). -->
@@ -239,6 +239,7 @@
       <button class="link-btn" id="langBtn2" type="button"><svg><use href="#i-globe"/></svg><span id="langName"></span></button>
     </span>
   </div>
+  <p class="ai-note" data-t="aiNote"></p>
 </footer>
 
 <!-- Выбор языка -->
@@ -250,6 +251,6 @@
   </div>
 </div>
 
-<script src="app.js?v=37"></script>
+<script src="app.js?v=38"></script>
 </body>
 </html>
