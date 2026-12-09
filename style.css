@@ -175,7 +175,7 @@ em { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-we
 .play { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; background: var(--accent); color: var(--on-accent); }
 .play svg { width: 22px; height: 22px; }
 
-.chip { background: rgba(43, 29, 99, .55); color: #fff; box-shadow: 0 10px 30px rgba(16,8,48,.25); position: absolute; display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 16px; font-size: 14px; font-weight: 500; white-space: nowrap; animation: float 6s ease-in-out infinite; }
+.chip { box-sizing: border-box; background: rgba(43, 29, 99, .55); color: #fff; box-shadow: 0 10px 30px rgba(16,8,48,.25); position: absolute; display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 16px; font-size: 14px; font-weight: 500; white-space: nowrap; animation: float 6s ease-in-out infinite; }
 .chip svg { width: 18px; height: 18px; color: var(--lav); }
 .c1 { top: 150px; left: -6px; }
 .c2 { top: 290px; right: -18px; animation-delay: -2s; }
