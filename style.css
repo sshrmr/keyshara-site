@@ -191,7 +191,7 @@ em { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-we
 .stats div { padding: 0 20px; border-left: 1px solid rgba(255,255,255,.18); }
 .stats div:first-child { border-left: 0; }
 .stats b { display: block; font-size: 30px; font-weight: 700; }
-.stats span { display: block; font-size: 14px; line-height: 1.35; margin-top: 2px; color: rgba(255,255,255,.72); }
+.stats span { overflow-wrap: break-word; display: block; font-size: 14px; line-height: 1.35; margin-top: 2px; color: rgba(255,255,255,.72); }
 
 /* Разделы */
 .section { max-width: 1080px; margin: 0 auto; padding: 96px 20px 0; }
