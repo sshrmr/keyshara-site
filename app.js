@@ -319,7 +319,11 @@ document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { closeLan
 
 // Шапка становится светлой, когда уехали с фиолетового экрана.
 const nav = $('.nav');
-const onScroll = () => nav.classList.toggle('scrolled', scrollY > $('.hero').offsetHeight - 80);
+const onScroll = () => {
+  const scrolled = scrollY > $('.hero').offsetHeight - 80;
+  nav.classList.toggle('scrolled', scrolled);
+  document.body.classList.toggle('top', !scrolled); // цвет полосы сверху на iPhone (см. style.css)
+};
 addEventListener('scroll', onScroll, { passive: true });
 onScroll();
 

@@ -416,3 +416,11 @@ h1, h2, h3, p, .stats span, .stats b { overflow-wrap: break-word; }
 .mock .hit { outline: 2.5px solid var(--accent-2); outline-offset: 3px; }
 .mock-ss .hit { outline-color: #c9b8ff; }
 .dl-ok { align-self: center; margin-top: 4px; height: 44px; padding: 0 30px; background: var(--accent); color: var(--on-accent); }
+
+/* iPhone (Safari 26+): полосу со временем и батареей Safari красит цветом фона
+   body (theme-color больше не учитывает). Пока видна обложка — body фиолетовый
+   (класс .top ставит app.js), дальше — обычный. Разделы сами закрашены светлым
+   фоном во всю ширину, поэтому цвет body виден только в этой полосе. */
+body.top { background: #2b1d63; }
+[data-theme="dark"] body.top { background: #150f30; }
+.section, .download, .footer { background: var(--bg); box-shadow: 0 0 0 100vmax var(--bg); clip-path: inset(0 -100vmax); }
