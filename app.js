@@ -96,20 +96,24 @@ addEventListener('resize', () => { splitHeadings(); hugBoxes(); });
 // текста, чтобы справа не оставалось пустого места (CSS так не умеет, когда
 // текст переносится).
 function hugBoxes() {
-  document.querySelectorAll('.say, .found').forEach((box) => {
+  // Плашки с текстом, который может переноситься: ширина — по самой длинной
+  // строке, справа отступ как слева.
+  document.querySelectorAll('.say, .found, .chip').forEach((box) => {
     box.style.width = '';
-    const text = box.querySelector('small + *');
-    if (!text) return;
-    // Правый край самой длинной строки (и подписи, и текста).
+    const parts = box.classList.contains('chip')
+      ? [box.querySelector('span:last-child')]
+      : [box.querySelector('small'), box.querySelector('small + *')];
     let right = 0;
-    for (const el of [box.querySelector('small'), text]) {
+    for (const el of parts) {
+      if (!el) continue;
       const range = document.createRange();
       range.selectNodeContents(el);
       for (const r of range.getClientRects()) right = Math.max(right, r.right);
     }
+    if (!right) return;
     const pad = parseFloat(getComputedStyle(box).paddingRight);
-    const width = Math.ceil(right - box.getBoundingClientRect().left + pad) + 2; // +2 — запас на округление
-    if (width > 0) box.style.width = `${width}px`;
+    const border = parseFloat(getComputedStyle(box).borderRightWidth) || 0;
+    box.style.width = `${Math.ceil(right - box.getBoundingClientRect().left + pad + border) + 2}px`;
   });
 }
 
