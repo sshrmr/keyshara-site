@@ -102,7 +102,19 @@ function splitHeadings() {
     if (h.getBoundingClientRect().height > line * 1.5) h.classList.add('split');
   });
 }
-addEventListener('resize', () => { splitHeadings(); hugBoxes(); });
+// «Говорите свободно.» держим в одну строку, но если на этом языке
+// не помещается — разрешаем перенос.
+function fitHero() {
+  const span = $('.hero h1 > span');
+  span.classList.remove('wrap');
+  if (span.getBoundingClientRect().width > span.parentElement.clientWidth + 1) span.classList.add('wrap');
+}
+function fitNav() {
+  const nav = $('.nav'), inner = $('.nav-in');
+  nav.classList.remove('tight');
+  if (inner.scrollWidth > inner.clientWidth + 1) nav.classList.add('tight');
+}
+addEventListener('resize', () => { splitHeadings(); hugBoxes(); fitNav(); fitHero(); });
 
 // Плашки «Вы говорите» / «Keyshara находит»: ширина — по самой длинной строке
 // текста, чтобы справа не оставалось пустого места (CSS так не умеет, когда
@@ -144,12 +156,30 @@ function render() {
   const me = languages.find((l) => l[0] === lang);
   $('#langCode').textContent = lang.toUpperCase();
   $('#langName').textContent = me ? me[1] : lang;
+  const min = new Intl.NumberFormat(lang, { style: 'unit', unit: 'minute', unitDisplay: 'short' });
+  $('#readTime').textContent = `· ~${min.format(2)}`;
   const paragraphs = T.demoBody.split('\n\n');
   $('#foundText').textContent = typo(paragraphs[2] || paragraphs[0]);
   splitHeadings();
+  fitNav();
+  fitHero();
   requestAnimationFrame(hugBoxes);
   demo.start(paragraphs);
   mini.start(paragraphs[1] || paragraphs[0]);
+}
+
+function segments(p) {
+  if (typeof Intl.Segmenter !== 'function') {
+    return p.split(/(\s+)/).map((t) => ({ text: t, word: !!t.trim() }));
+  }
+  const out = [];
+  for (const s of new Intl.Segmenter(lang, { granularity: 'word' }).segment(p)) {
+    // Знаки препинания приклеиваем к предыдущему слову, как в приложении.
+    const last = out[out.length - 1];
+    if (!s.isWordLike && s.segment.trim() && last && last.word) last.text += s.segment;
+    else out.push({ text: s.segment, word: !!s.isWordLike });
+  }
+  return out;
 }
 
 // Текст, по которому «идёт» подсветка — как на экране выступления.
@@ -166,10 +196,12 @@ function tracker(box, { follow, step, wordsLimit }) {
       const words = [];
       for (const p of Array.isArray(paragraphs) ? paragraphs : [paragraphs]) {
         const el = document.createElement('p');
-        const parts = p.split(/(\s+)/);
+        // Слова — через Intl.Segmenter: так и японский, тайский, китайский
+        // (без пробелов) подсвечиваются по словам, а не целыми фразами.
+        const parts = segments(p);
         let count = 0;
-        for (const part of parts) {
-          if (!part.trim()) { el.append(part); continue; }
+        for (const { text: part, word } of parts) {
+          if (!word) { el.append(part); continue; }
           if (wordsLimit && count >= wordsLimit) break;
           const w = document.createElement('span');
           w.className = 'w';
