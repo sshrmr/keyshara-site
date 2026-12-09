@@ -87,7 +87,13 @@ em { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-we
 .eyebrow { display: inline-block; padding: 6px 14px; border-radius: 999px; font-size: 13px; letter-spacing: .04em; text-transform: uppercase; }
 .hero h1 { font-size: clamp(40px, 5.6vw, 66px); line-height: 1.04; margin: 20px 0 18px; font-weight: 700; }
 .hero h1 em { color: var(--lav); }
-.sub { font-size: 19px; color: rgba(255,255,255,.82); max-width: 520px; margin: 0 0 28px; }
+.sub { font-size: 19px; color: rgba(255,255,255,.82); max-width: 520px; margin: 0 0 20px; }
+/* Откуда название: Key (англ. ключ) + ишара (каз. знак, подсказка) */
+.name { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 6px 12px; padding: 10px 18px; border-radius: 18px; margin: 0 0 26px; }
+.name .nm { display: inline-flex; flex-direction: column; line-height: 1.2; white-space: nowrap; }
+.name b { font-size: 17px; }
+.name small { font-size: 12px; color: rgba(255,255,255,.7); }
+.name i { font-style: normal; font-size: 18px; color: var(--lav); }
 .platforms { font-size: 14px; color: rgba(255,255,255,.6); margin: 18px 0 0; }
 
 /* Кнопки магазинов */
@@ -136,9 +142,9 @@ em { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-we
 
 .chip { background: rgba(43, 29, 99, .55); color: #fff; box-shadow: 0 10px 30px rgba(16,8,48,.25); position: absolute; display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 16px; font-size: 14px; font-weight: 500; white-space: nowrap; animation: float 6s ease-in-out infinite; }
 .chip svg { width: 18px; height: 18px; color: var(--lav); }
-.c1 { top: 70px; left: -6px; }
-.c2 { top: 260px; right: -18px; animation-delay: -2s; }
-.c3 { bottom: 90px; left: -24px; animation-delay: -4s; }
+.c1 { top: 120px; left: calc(50% - 205px); }
+.c2 { top: 290px; right: calc(50% - 215px); animation-delay: -2s; }
+.c3 { bottom: 165px; left: calc(50% - 215px); animation-delay: -4s; }
 .dot { width: 9px; height: 9px; border-radius: 50%; background: #ff6b8b; box-shadow: 0 0 0 4px rgba(255,107,139,.25); animation: pulse 1.4s infinite; }
 @keyframes float { 50% { transform: translateY(-8px); } }
 @keyframes pulse { 50% { box-shadow: 0 0 0 8px rgba(255,107,139,0); } }
@@ -276,9 +282,11 @@ em { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-we
   .footer { grid-template-columns: 1fr; }
 }
 @media (max-width: 520px) {
-  .c1 { left: 0; } .c2 { right: 0; } .c3 { left: 0; }
+  .c1 { left: 8px; } .c2 { right: 8px; } .c3 { left: 8px; }
   .store { min-width: 0; flex: 1 1 150px; padding: 0 12px; gap: 8px; }
   .store b { font-size: 15px; }
+  .name .eq { display: none; }
+  .name { flex-wrap: nowrap; text-align: center; }
   .store svg { width: 22px; height: 22px; }
 }
 [dir="rtl"] .stats div { border-left: 0; border-right: 1px solid rgba(255,255,255,.18); }
