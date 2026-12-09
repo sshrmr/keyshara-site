@@ -320,6 +320,9 @@ em { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-we
 }
 @media (max-width: 520px) {
   .section h2, .download h2 { font-size: clamp(24px, 6.6vw, 30px); }
+  /* Заголовок обложки — по ширине экрана: «Говорите свободно.» ровно в строку */
+  .hero h1 { font-size: calc((100vw - 40px) / 10.4); }
+  .hero h1 em { font-size: 1em; }
   #langCode { display: none; }
   .nav-in { gap: 2px; }
   .c1 { left: 8px; } .c2 { right: 8px; } .c3 { left: 8px; }
