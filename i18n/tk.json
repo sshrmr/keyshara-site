@@ -100,5 +100,10 @@
     "hiç",
     "şol",
     "ne"
-  ]
+  ],
+  "dlLead": "Bu Keyshara-nyň täze wersiýasy, şonuň üçin Windows duýduryş görkezip biler. Bu her täze wersiýa köp gezek ýüklenýänçä bolýar.",
+  "dlStep1": "Brauzeriň ýüklemelerinde: “Poz ▾” → “Sakla”.",
+  "dlStep2": "Işe girizeniňizde: “Goşmaça maglumat” → “Her niçigem bolsa işlet”.",
+  "dlOk": "Düşnükli",
+  "dlSheetTitle": "Ýükläp almak başlandy"
 }

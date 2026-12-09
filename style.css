@@ -388,3 +388,31 @@ h1, h2, h3, p, .stats span, .stats b { overflow-wrap: break-word; }
 }
 .ai-note { grid-column: 1 / -1; margin: 10px 0 0; font-size: 12px; color: var(--muted); opacity: .75; }
 .ai-note:empty { display: none; }
+
+/* Windows: подсказка после нажатия «Скачать». Картинки — схемы окон без слов
+   (у людей Windows на разных языках), обведено, куда нажать. */
+.dl { max-width: 460px; gap: 12px; padding: 14px 18px 18px; overflow-y: auto; }
+.dl .sheet-head { padding: 4px 0 0 2px; }
+.dl-lead { margin: 0 2px; color: var(--muted); font-size: 15.5px; }
+.dl-step { display: flex; gap: 12px; align-items: flex-start; }
+.dl-step p { margin: 3px 0 10px; font-size: 15.5px; }
+.dl-step > div { flex: 1; min-width: 0; }
+.dl-n { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; background: rgba(124,92,224,.12); color: var(--accent); font-weight: 700; font-size: 14px; }
+.mock { position: relative; display: flex; flex-direction: column; gap: 7px; padding: 14px; border-radius: 14px; background: #fff; border: 1px solid rgba(29,20,64,.1); }
+.mock .ln { display: block; height: 7px; border-radius: 4px; background: #d9d6e3; }
+.mock .big { height: 11px; background: #fff; opacity: .95; }
+.mock .w30 { width: 30%; } .mock .w40 { width: 40%; } .mock .w50 { width: 50%; } .mock .w60 { width: 60%; }
+.mock .w70 { width: 70%; } .mock .w80 { width: 80%; } .mock .w90 { width: 90%; }
+.mock-row { display: flex; gap: 8px; margin-top: 6px; }
+.mock-row.end { justify-content: flex-end; }
+.mbtn { display: inline-flex; align-items: center; justify-content: center; width: 70px; height: 24px; border-radius: 6px; border: 1px solid #d9d6e3; background: #fff; font-style: normal; font-size: 11px; }
+.mbtn.dark { background: #2b2b2b; border-color: #2b2b2b; color: #fff; }
+.mock-edge { padding-bottom: 54px; }
+.mock-menu { position: absolute; left: 92px; bottom: 10px; display: flex; flex-direction: column; gap: 8px; width: 110px; padding: 9px 10px; border-radius: 8px; background: #fff; box-shadow: 0 6px 18px rgba(29,20,64,.18); }
+.mock-ss { background: #0f5ea8; border: none; }
+.mock-ss .ln { background: rgba(255,255,255,.55); }
+.mock-ss .link { background: rgba(255,255,255,.95); height: 6px; margin-top: 4px; }
+.mock-ss .mbtn { background: rgba(255,255,255,.15); border-color: rgba(255,255,255,.6); }
+.mock .hit { outline: 2.5px solid var(--accent-2); outline-offset: 3px; }
+.mock-ss .hit { outline-color: #c9b8ff; }
+.dl-ok { align-self: center; margin-top: 4px; height: 44px; padding: 0 30px; background: var(--accent); color: var(--on-accent); }

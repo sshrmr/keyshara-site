@@ -98,5 +98,10 @@
     "pa",
     "ito",
     "iyo"
-  ]
+  ],
+  "dlLead": "Ito ay bagong bersyon ng Keyshara, kaya maaaring magpakita ang Windows ng babala. Nangyayari ito sa bawat bagong bersyon hanggang ma-download ito nang maraming beses.",
+  "dlStep1": "Sa mga download ng browser mo: “Delete ▾” → “Keep”.",
+  "dlStep2": "Kapag pinatakbo mo: “More info” → “Run anyway”.",
+  "dlOk": "Sige",
+  "dlSheetTitle": "Nagsimula na ang pag-download"
 }

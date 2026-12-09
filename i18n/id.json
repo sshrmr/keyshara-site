@@ -93,5 +93,10 @@
     "tak",
     "per",
     "ala"
-  ]
+  ],
+  "dlLead": "Ini adalah versi baru Keyshara, jadi Windows mungkin menampilkan peringatan. Ini terjadi pada setiap versi baru hingga sudah diunduh berkali-kali.",
+  "dlStep1": "Di unduhan browser Anda: “Hapus ▾” → “Simpan”.",
+  "dlStep2": "Saat menjalankannya: “Info selengkapnya” → “Tetap jalankan”.",
+  "dlOk": "Mengerti",
+  "dlSheetTitle": "Unduhan dimulai"
 }

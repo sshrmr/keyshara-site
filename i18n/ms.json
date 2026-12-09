@@ -104,5 +104,10 @@
     "pun",
     "ini",
     "se"
-  ]
+  ],
+  "dlLead": "Ini ialah versi baharu Keyshara, jadi Windows mungkin memaparkan amaran. Ini berlaku pada setiap versi baharu sehingga ia dimuat turun berkali-kali.",
+  "dlStep1": "Dalam muat turun pelayar anda: “Padam ▾” → “Simpan”.",
+  "dlStep2": "Semasa menjalankannya: “Maklumat lanjut” → “Jalankan juga”.",
+  "dlOk": "Faham",
+  "dlSheetTitle": "Muat turun bermula"
 }

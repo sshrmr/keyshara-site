@@ -112,5 +112,10 @@
     "tu",
     "il",
     "on"
-  ]
+  ],
+  "dlLead": "Il s’agit d’une nouvelle version de Keyshara, Windows peut donc afficher un avertissement. Cela arrive avec chaque nouvelle version tant qu’elle n’a pas été téléchargée de nombreuses fois.",
+  "dlStep1": "Dans les téléchargements du navigateur : « Supprimer ▾ » → « Conserver ».",
+  "dlStep2": "Au lancement : « Informations complémentaires » → « Exécuter quand même ».",
+  "dlOk": "Compris",
+  "dlSheetTitle": "Téléchargement lancé"
 }

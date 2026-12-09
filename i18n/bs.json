@@ -113,5 +113,10 @@
     "šta",
     "kao",
     "te"
-  ]
+  ],
+  "dlLead": "Ovo je nova verzija aplikacije Keyshara, pa Windows može prikazati upozorenje. To se dešava sa svakom novom verzijom dok ne bude preuzeta mnogo puta.",
+  "dlStep1": "U preuzimanjima preglednika: „Izbriši ▾” → „Zadrži”.",
+  "dlStep2": "Pri pokretanju: „Više informacija” → „Ipak pokreni”.",
+  "dlOk": "Razumijem",
+  "dlSheetTitle": "Preuzimanje je počelo"
 }

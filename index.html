@@ -17,7 +17,7 @@
   document.documentElement.dataset.theme = localStorage.getItem('theme') ||
     (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
 </script>
-<link rel="stylesheet" href="style.css?v=43">
+<link rel="stylesheet" href="style.css?v=44">
 </head>
 <body>
 <!-- Значки (как в приложении — Material Icons). -->
@@ -251,6 +251,35 @@
   </div>
 </div>
 
-<script src="app.js?v=43"></script>
+<!-- Windows: файл начал скачиваться — подсказка про предупреждение Windows. -->
+<div class="modal" id="dlModal" hidden>
+  <div class="sheet glass-strong dl" role="dialog" aria-modal="true">
+    <div class="sheet-head"><b data-t="dlSheetTitle"></b><button class="icon-btn" id="dlClose" type="button" aria-label="Close"><svg><use href="#i-close"/></svg></button></div>
+    <p class="dl-lead" data-t="dlLead"></p>
+    <div class="dl-step">
+      <span class="dl-n">1</span>
+      <div><p data-t="dlStep1"></p>
+        <div class="mock mock-edge" aria-hidden="true">
+          <i class="ln w80"></i><i class="ln w60"></i>
+          <div class="mock-row"><i class="mbtn"></i><i class="mbtn dark">▾</i></div>
+          <div class="mock-menu"><i class="ln w40"></i><i class="ln w50 hit"></i></div>
+        </div>
+      </div>
+    </div>
+    <div class="dl-step">
+      <span class="dl-n">2</span>
+      <div><p data-t="dlStep2"></p>
+        <div class="mock mock-ss" aria-hidden="true">
+          <i class="ln w70 big"></i><i class="ln w90"></i><i class="ln w60"></i>
+          <i class="ln w30 link hit"></i>
+          <div class="mock-row end"><i class="mbtn hit"></i><i class="mbtn"></i></div>
+        </div>
+      </div>
+    </div>
+    <button class="pill-btn dl-ok" id="dlOk" type="button" data-t="dlOk"></button>
+  </div>
+</div>
+
+<script src="app.js?v=44"></script>
 </body>
 </html>

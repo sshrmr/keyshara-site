@@ -103,5 +103,10 @@
     "të",
     "te",
     "tek"
-  ]
+  ],
+  "dlLead": "Ky është një version i ri i Keyshara, prandaj Windows mund të shfaqë një paralajmërim. Kjo ndodh me çdo version të ri derisa të shkarkohet shumë herë.",
+  "dlStep1": "Te shkarkimet e shfletuesit: “Fshi ▾” → “Mbaje”.",
+  "dlStep2": "Kur e ekzekuton: “Më shumë informacion” → “Ekzekuto gjithsesi”.",
+  "dlOk": "E kuptova",
+  "dlSheetTitle": "Shkarkimi filloi"
 }

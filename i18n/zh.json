@@ -82,5 +82,10 @@
   "nameIshara": "伊沙拉",
   "nameIsharaMean": "哈萨克语：标志、提示",
   "aiNote": "本网站的翻译由人工智能辅助完成。",
-  "_sticky": []
+  "_sticky": [],
+  "dlLead": "这是 Keyshara 的新版本，因此 Windows 可能会显示警告。每个新版本在下载次数足够多之前都会出现这种情况。",
+  "dlStep1": "在浏览器的下载列表中：“删除 ▾”→“保留”。",
+  "dlStep2": "运行时：“更多信息”→“仍要运行”。",
+  "dlOk": "知道了",
+  "dlSheetTitle": "已开始下载"
 }

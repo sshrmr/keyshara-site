@@ -107,5 +107,10 @@
     "y",
     "yr",
     "yn"
-  ]
+  ],
+  "dlLead": "Dyma fersiwn newydd o Keyshara, felly gall Windows ddangos rhybudd. Mae hyn yn digwydd gyda phob fersiwn newydd nes iddi gael ei lawrlwytho lawer o weithiau.",
+  "dlStep1": "Yn lawrlwythiadau’r porwr: “Dileu ▾” → “Cadw”.",
+  "dlStep2": "Wrth ei redeg: “Rhagor o wybodaeth” → “Rhedeg beth bynnag”.",
+  "dlOk": "Iawn",
+  "dlSheetTitle": "Mae’r lawrlwytho wedi dechrau"
 }

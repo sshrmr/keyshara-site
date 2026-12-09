@@ -103,5 +103,10 @@
     "haddii",
     "laakiin",
     "ah"
-  ]
+  ],
+  "dlLead": "Kani waa nooc cusub oo Keyshara ah, sidaa darteed Windows waxa laga yaabaa inuu muujiyo digniin. Tani waxay ku dhacdaa nooc kasta oo cusub ilaa marar badan la soo dejiyo.",
+  "dlStep1": "Soo dejinta biraawsarkaaga: “Tirtir ▾” → “Hayso”.",
+  "dlStep2": "Marka aad furayso: “Macluumaad dheeraad ah” → “Si kasta ha u shaqeeyo”.",
+  "dlOk": "Waan fahmay",
+  "dlSheetTitle": "Soo dejintu way bilaabatay"
 }

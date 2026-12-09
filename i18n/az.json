@@ -98,5 +98,10 @@
     "ən",
     "çox",
     "az"
-  ]
+  ],
+  "dlLead": "Bu, Keyshara-nın yeni versiyasıdır, ona görə Windows xəbərdarlıq göstərə bilər. Bu, hər təzə versiya çox dəfə yüklənənə qədər olur.",
+  "dlStep1": "Brauzerin yükləmələrində: “Sil ▾” → “Saxla”.",
+  "dlStep2": "İşə salanda: “Ətraflı məlumat” → “Hər halda işə sal”.",
+  "dlOk": "Aydındır",
+  "dlSheetTitle": "Yükləmə başladı"
 }
