@@ -107,8 +107,19 @@
     "is"
   ],
   "dlLead": "Dit is ’n nuwe weergawe van Keyshara, so Windows kan ’n waarskuwing wys. Dit gebeur met elke vars weergawe totdat dit baie keer afgelaai is.",
-  "dlStep1": "In jou blaaier se aflaaie: “Skrap ▾” → “Hou”.",
-  "dlStep2": "Wanneer jy dit oopmaak: “Meer inligting” → “Hardloop in elk geval”.",
+  "dlStep1": "Jou blaaier sê dalk dat die lêer nie gereeld afgelaai word nie. Klik “···” → “Hou”.",
+  "dlStep2": "Klik op die ▾-pyltjie op die “Skrap”-knoppie → “Hou in elk geval”. Moenie op die woord “Skrap” self klik nie: dit skrap die lêer.",
+  "dlStep3": "Maak die lêer oop. As ’n blou venster verskyn: “Meer inligting” → “Hardloop in elk geval”.",
+  "dlNote": "So lyk dit in Microsoft Edge. In ander blaaiers kan stappe 1 en 2 anders lyk of glad nie verskyn nie.",
+  "dlMockWarn": "Keyshara-Setup.exe word nie gereeld afgelaai nie",
+  "dlMockDelete": "Skrap",
+  "dlMockKeep": "Hou",
+  "dlMockCancel": "Kanselleer",
+  "dlMockKeepAnyway": "Hou in elk geval",
+  "dlMockSsTitle": "Windows het jou rekenaar beskerm",
+  "dlMockMore": "Meer inligting",
+  "dlMockRun": "Hardloop in elk geval",
+  "dlMockDontRun": "Moenie hardloop nie",
   "dlOk": "Reg so",
   "dlSheetTitle": "Aflaai het begin"
 }

@@ -107,8 +107,19 @@
     "se"
   ],
   "dlLead": "Iyi ishanduro itsva yeKeyshara, saka Windows ingaratidza yambiro. Izvi zvinoitika kune yega yega shanduro itsva kusvikira yadhawunirodhwa kakawanda.",
-  "dlStep1": "Mumadhawunirodhi ebrowser yako: “Dzima ▾” → “Chengeta”.",
-  "dlStep2": "Paunoivhura: “Rumwe ruzivo” → “Ivhura zvakadaro”.",
+  "dlStep1": "Browser yako ingati faira iri haiwanzodhawunirodhwa. Dzvanya “···” → “Chengeta”.",
+  "dlStep2": "Dzvanya museve ▾ pabhatani “Dzima” → “Chengeta zvakadaro”. Usadzvanya izwi “Dzima” pacharo: rinodzima faira.",
+  "dlStep3": "Vhura faira. Kana hwindo rebhuruu raonekwa: “Rumwe ruzivo” → “Ivhura zvakadaro”.",
+  "dlNote": "Izvi ndizvo zvazvinoita muMicrosoft Edge. Mune mamwe mabrowser, nhanho 1 ne2 dzinogona kuoneka zvakasiyana kana kusaonekwa zvachose.",
+  "dlMockWarn": "Keyshara-Setup.exe haiwanzodhawunirodhwa",
+  "dlMockDelete": "Dzima",
+  "dlMockKeep": "Chengeta",
+  "dlMockCancel": "Kanzura",
+  "dlMockKeepAnyway": "Chengeta zvakadaro",
+  "dlMockSsTitle": "Windows yadzivirira PC yako",
+  "dlMockMore": "Rumwe ruzivo",
+  "dlMockRun": "Ivhura zvakadaro",
+  "dlMockDontRun": "Usaivhure",
   "dlOk": "Ndanzwisisa",
   "dlSheetTitle": "Kudhawunirodha kwatanga"
 }

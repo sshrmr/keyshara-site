@@ -111,8 +111,19 @@
     "da"
   ],
   "dlLead": "Ieu versi anyar Keyshara, janten Windows tiasa nembongkeun peringatan. Ieu kajantenan dina unggal versi anyar dugi ka parantos diundeur sababaraha kali.",
-  "dlStep1": "Dina undeuran browser anjeun: “Hapus ▾” → “Simpen”.",
-  "dlStep2": "Nalika dijalankeun: “Inpo salengkepna” → “Tetep jalankeun”.",
+  "dlStep1": "Browser tiasa nyebatkeun yén file ieu jarang diundeur. Klik “···” → “Simpen”.",
+  "dlStep2": "Klik panah ▾ dina tombol “Hapus” → “Tetep simpen”. Ulah ngaklik kecap “Hapus” na nyalira: file bakal kahapus.",
+  "dlStep3": "Buka file-na. Upami muncul jandéla biru: “Inpo salengkepna” → “Tetep jalankeun”.",
+  "dlNote": "Kieu tampilanana dina Microsoft Edge. Dina browser séjén, léngkah 1 jeung 2 tiasa katingal béda atanapi henteu muncul pisan.",
+  "dlMockWarn": "Keyshara-Setup.exe jarang diundeur",
+  "dlMockDelete": "Hapus",
+  "dlMockKeep": "Simpen",
+  "dlMockCancel": "Bolay",
+  "dlMockKeepAnyway": "Tetep simpen",
+  "dlMockSsTitle": "Windows ngajagi PC anjeun",
+  "dlMockMore": "Inpo salengkepna",
+  "dlMockRun": "Tetep jalankeun",
+  "dlMockDontRun": "Ulah dijalankeun",
   "dlOk": "Ngartos",
   "dlSheetTitle": "Undeuran parantos dimimitian"
 }

@@ -111,8 +111,19 @@
     "ét"
   ],
   "dlLead": "Dette er en ny version af Keyshara, så Windows viser måske en advarsel. Det sker med hver ny version, indtil den er downloadet mange gange.",
-  "dlStep1": "I browserens overførsler: “Slet ▾” → “Behold”.",
-  "dlStep2": "Når du kører den: “Flere oplysninger” → “Kør alligevel”.",
+  "dlStep1": "Din browser siger måske, at filen ikke downloades ofte. Klik på “···” → “Behold”.",
+  "dlStep2": "Klik på pilen ▾ på knappen “Slet” → “Behold alligevel”. Klik ikke på selve ordet “Slet”: så slettes filen.",
+  "dlStep3": "Åbn filen. Hvis der vises et blåt vindue: “Flere oplysninger” → “Kør alligevel”.",
+  "dlNote": "Sådan ser det ud i Microsoft Edge. I andre browsere ser trin 1 og 2 måske anderledes ud eller vises slet ikke.",
+  "dlMockWarn": "Keyshara-Setup.exe downloades ikke ofte",
+  "dlMockDelete": "Slet",
+  "dlMockKeep": "Behold",
+  "dlMockCancel": "Annuller",
+  "dlMockKeepAnyway": "Behold alligevel",
+  "dlMockSsTitle": "Windows beskyttede din pc",
+  "dlMockMore": "Flere oplysninger",
+  "dlMockRun": "Kør alligevel",
+  "dlMockDontRun": "Kør ikke",
   "dlOk": "Forstået",
   "dlSheetTitle": "Downloaden er startet"
 }

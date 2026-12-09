@@ -107,8 +107,19 @@
     "ireo"
   ],
   "dlLead": "Dikan-teny vaovao an’i Keyshara ity, ka mety hampiseho fampitandremana ny Windows. Mitranga izany amin’ny dikan-teny vaovao rehetra mandra-pahazoana azy imbetsaka.",
-  "dlStep1": "Ao amin’ny fakana ao amin’ny mpitety: “Fafana ▾” → “Tazomina”.",
-  "dlStep2": "Rehefa sokafana: “Fanazavana fanampiny” → “Alefa ihany”.",
+  "dlStep1": "Mety hilaza ny mpitety fa tsy dia alaina matetika ity rakitra ity. Tsindrio “···” → “Tazomina”.",
+  "dlStep2": "Tsindrio ny zana-tsipìka ▾ eo amin’ny bokotra “Fafana” → “Tazomina ihany”. Aza tsindriana ny teny “Fafana” mihitsy: hamafa ny rakitra izany.",
+  "dlStep3": "Sokafy ny rakitra. Raha misy varavarankely manga miseho: “Fanazavana fanampiny” → “Alefa ihany”.",
+  "dlNote": "Toy izao no endriny ao amin’ny Microsoft Edge. Amin’ny mpitety hafa, mety ho hafa na tsy hiseho mihitsy ny dingana 1 sy 2.",
+  "dlMockWarn": "Tsy dia alaina matetika ny Keyshara-Setup.exe",
+  "dlMockDelete": "Fafana",
+  "dlMockKeep": "Tazomina",
+  "dlMockCancel": "Foanana",
+  "dlMockKeepAnyway": "Tazomina ihany",
+  "dlMockSsTitle": "Narovan’ny Windows ny solosainanao",
+  "dlMockMore": "Fanazavana fanampiny",
+  "dlMockRun": "Alefa ihany",
+  "dlMockDontRun": "Aza alefa",
   "dlOk": "Azoko",
   "dlSheetTitle": "Nanomboka ny fakana"
 }

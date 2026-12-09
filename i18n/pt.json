@@ -115,8 +115,19 @@
     "pra"
   ],
   "dlLead": "Esta é uma versão nova do Keyshara, então o Windows pode mostrar um aviso. Isso acontece com toda versão nova até que ela seja baixada muitas vezes.",
-  "dlStep1": "Nos downloads do navegador: “Excluir ▾” → “Manter”.",
-  "dlStep2": "Ao executar: “Mais informações” → “Executar assim mesmo”.",
+  "dlStep1": "O navegador pode avisar que o arquivo não é baixado com frequência. Clique em “···” → “Manter”.",
+  "dlStep2": "Clique na seta ▾ do botão “Excluir” → “Manter assim mesmo”. Não clique na palavra “Excluir” em si: isso exclui o arquivo.",
+  "dlStep3": "Abra o arquivo. Se aparecer uma janela azul: “Mais informações” → “Executar assim mesmo”.",
+  "dlNote": "É assim no Microsoft Edge. Em outros navegadores, as etapas 1 e 2 podem ser diferentes ou nem aparecer.",
+  "dlMockWarn": "Keyshara-Setup.exe não é baixado com frequência",
+  "dlMockDelete": "Excluir",
+  "dlMockKeep": "Manter",
+  "dlMockCancel": "Cancelar",
+  "dlMockKeepAnyway": "Manter assim mesmo",
+  "dlMockSsTitle": "O Windows protegeu o computador",
+  "dlMockMore": "Mais informações",
+  "dlMockRun": "Executar assim mesmo",
+  "dlMockDontRun": "Não executar",
   "dlOk": "Entendi",
   "dlSheetTitle": "O download começou"
 }

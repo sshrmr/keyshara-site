@@ -97,8 +97,19 @@
     "ala"
   ],
   "dlLead": "Ini adalah versi baru Keyshara, jadi Windows mungkin menampilkan peringatan. Ini terjadi pada setiap versi baru hingga sudah diunduh berkali-kali.",
-  "dlStep1": "Di unduhan browser Anda: “Hapus ▾” → “Simpan”.",
-  "dlStep2": "Saat menjalankannya: “Info selengkapnya” → “Tetap jalankan”.",
+  "dlStep1": "Browser mungkin menyebutkan bahwa file ini tidak umum diunduh. Klik “···” → “Simpan”.",
+  "dlStep2": "Klik panah ▾ pada tombol “Hapus” → “Tetap simpan”. Jangan klik kata “Hapus” itu sendiri: itu akan menghapus file.",
+  "dlStep3": "Buka file. Jika muncul jendela biru: “Info selengkapnya” → “Tetap jalankan”.",
+  "dlNote": "Beginilah tampilannya di Microsoft Edge. Di browser lain, langkah 1 dan 2 mungkin terlihat berbeda atau tidak muncul sama sekali.",
+  "dlMockWarn": "Keyshara-Setup.exe tidak umum diunduh",
+  "dlMockDelete": "Hapus",
+  "dlMockKeep": "Simpan",
+  "dlMockCancel": "Batal",
+  "dlMockKeepAnyway": "Tetap simpan",
+  "dlMockSsTitle": "Windows melindungi PC Anda",
+  "dlMockMore": "Info selengkapnya",
+  "dlMockRun": "Tetap jalankan",
+  "dlMockDontRun": "Jangan jalankan",
   "dlOk": "Mengerti",
   "dlSheetTitle": "Unduhan dimulai"
 }

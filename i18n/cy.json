@@ -111,8 +111,19 @@
     "yn"
   ],
   "dlLead": "Dyma fersiwn newydd o Keyshara, felly gall Windows ddangos rhybudd. Mae hyn yn digwydd gyda phob fersiwn newydd nes iddi gael ei lawrlwytho lawer o weithiau.",
-  "dlStep1": "Yn lawrlwythiadau’r porwr: “Dileu ▾” → “Cadw”.",
-  "dlStep2": "Wrth ei redeg: “Rhagor o wybodaeth” → “Rhedeg beth bynnag”.",
+  "dlStep1": "Efallai y bydd eich porwr yn dweud nad yw’r ffeil yn cael ei lawrlwytho’n aml. Cliciwch “···” → “Cadw”.",
+  "dlStep2": "Cliciwch y saeth ▾ ar y botwm “Dileu” → “Cadw beth bynnag”. Peidiwch â chlicio’r gair “Dileu” ei hun: mae hynny’n dileu’r ffeil.",
+  "dlStep3": "Agorwch y ffeil. Os bydd ffenestr las yn ymddangos: “Rhagor o wybodaeth” → “Rhedeg beth bynnag”.",
+  "dlNote": "Dyma sut mae’n edrych yn Microsoft Edge. Mewn porwyr eraill gall camau 1 a 2 edrych yn wahanol neu beidio ag ymddangos o gwbl.",
+  "dlMockWarn": "Nid yw Keyshara-Setup.exe yn cael ei lawrlwytho’n aml",
+  "dlMockDelete": "Dileu",
+  "dlMockKeep": "Cadw",
+  "dlMockCancel": "Canslo",
+  "dlMockKeepAnyway": "Cadw beth bynnag",
+  "dlMockSsTitle": "Mae Windows wedi diogelu eich PC",
+  "dlMockMore": "Rhagor o wybodaeth",
+  "dlMockRun": "Rhedeg beth bynnag",
+  "dlMockDontRun": "Peidio â rhedeg",
   "dlOk": "Iawn",
   "dlSheetTitle": "Mae’r lawrlwytho wedi dechrau"
 }

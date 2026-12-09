@@ -107,8 +107,19 @@
     "tik"
   ],
   "dlLead": "Šī ir jauna Keyshara versija, tāpēc Windows var parādīt brīdinājumu. Tā notiek ar katru jaunu versiju, līdz tā ir lejupielādēta daudzas reizes.",
-  "dlStep1": "Pārlūkprogrammas lejupielādēs: “Dzēst ▾” → “Paturēt”.",
-  "dlStep2": "Palaižot: “Papildinformācija” → “Tomēr palaist”.",
+  "dlStep1": "Pārlūkprogramma var paziņot, ka fails netiek bieži lejupielādēts. Noklikšķiniet uz “···” → “Paturēt”.",
+  "dlStep2": "Noklikšķiniet uz bultiņas ▾ pogā “Dzēst” → “Tomēr paturēt”. Neklikšķiniet uz paša vārda “Dzēst”: tas izdzēsīs failu.",
+  "dlStep3": "Atveriet failu. Ja parādās zils logs: “Papildinformācija” → “Tomēr palaist”.",
+  "dlNote": "Tā tas izskatās Microsoft Edge. Citās pārlūkprogrammās 1. un 2. darbība var izskatīties citādi vai neparādīties vispār.",
+  "dlMockWarn": "Keyshara-Setup.exe netiek bieži lejupielādēts",
+  "dlMockDelete": "Dzēst",
+  "dlMockKeep": "Paturēt",
+  "dlMockCancel": "Atcelt",
+  "dlMockKeepAnyway": "Tomēr paturēt",
+  "dlMockSsTitle": "Windows aizsargāja jūsu datoru",
+  "dlMockMore": "Papildinformācija",
+  "dlMockRun": "Tomēr palaist",
+  "dlMockDontRun": "Nepalaist",
   "dlOk": "Skaidrs",
   "dlSheetTitle": "Lejupielāde sākta"
 }

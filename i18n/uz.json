@@ -103,8 +103,19 @@
     "ul"
   ],
   "dlLead": "Bu Keyshara’ning yangi versiyasi, shuning uchun Windows ogohlantirish koʻrsatishi mumkin. Bu har bir yangi versiya koʻp marta yuklab olinmaguncha boʻladi.",
-  "dlStep1": "Brauzerning yuklanmalarida: “Oʻchirish ▾” → “Saqlash”.",
-  "dlStep2": "Ishga tushirganda: “Batafsil maʼlumot” → “Baribir ishga tushirish”.",
+  "dlStep1": "Brauzer fayl kam yuklab olinishini aytishi mumkin. “···” → “Saqlash” tugmasini bosing.",
+  "dlStep2": "“Oʻchirish” tugmasidagi ▾ strelkani bosing → “Baribir saqlash”. “Oʻchirish” soʻzining oʻzini bosmang: fayl oʻchib ketadi.",
+  "dlStep3": "Faylni oching. Koʻk oyna chiqsa: “Batafsil maʼlumot” → “Baribir ishga tushirish”.",
+  "dlNote": "Microsoft Edge’da shunday koʻrinadi. Boshqa brauzerlarda 1 va 2-qadamlar boshqacha koʻrinishi yoki umuman chiqmasligi mumkin.",
+  "dlMockWarn": "Keyshara-Setup.exe kam yuklab olinadi",
+  "dlMockDelete": "Oʻchirish",
+  "dlMockKeep": "Saqlash",
+  "dlMockCancel": "Bekor qilish",
+  "dlMockKeepAnyway": "Baribir saqlash",
+  "dlMockSsTitle": "Windows kompyuteringizni himoya qildi",
+  "dlMockMore": "Batafsil maʼlumot",
+  "dlMockRun": "Baribir ishga tushirish",
+  "dlMockDontRun": "Ishga tushirmaslik",
   "dlOk": "Tushunarli",
   "dlSheetTitle": "Yuklab olish boshlandi"
 }

@@ -112,8 +112,19 @@
     "dan"
   ],
   "dlLead": "Dit is een nieuwe versie van Keyshara, dus Windows kan een waarschuwing tonen. Dat gebeurt bij elke nieuwe versie totdat die vaak is gedownload.",
-  "dlStep1": "In de downloads van je browser: ‘Verwijderen ▾’ → ‘Behouden’.",
-  "dlStep2": "Bij het starten: ‘Meer informatie’ → ‘Toch uitvoeren’.",
+  "dlStep1": "Je browser kan melden dat het bestand niet vaak wordt gedownload. Klik op ‘···’ → ‘Behouden’.",
+  "dlStep2": "Klik op het pijltje ▾ van de knop ‘Verwijderen’ → ‘Toch behouden’. Klik niet op het woord ‘Verwijderen’ zelf: dan wordt het bestand verwijderd.",
+  "dlStep3": "Open het bestand. Verschijnt er een blauw venster: ‘Meer informatie’ → ‘Toch uitvoeren’.",
+  "dlNote": "Zo ziet het eruit in Microsoft Edge. In andere browsers kunnen stap 1 en 2 er anders uitzien of helemaal niet verschijnen.",
+  "dlMockWarn": "Keyshara-Setup.exe wordt niet vaak gedownload",
+  "dlMockDelete": "Verwijderen",
+  "dlMockKeep": "Behouden",
+  "dlMockCancel": "Annuleren",
+  "dlMockKeepAnyway": "Toch behouden",
+  "dlMockSsTitle": "Windows heeft uw pc beschermd",
+  "dlMockMore": "Meer informatie",
+  "dlMockRun": "Toch uitvoeren",
+  "dlMockDontRun": "Niet uitvoeren",
   "dlOk": "Begrepen",
   "dlSheetTitle": "Download gestart"
 }

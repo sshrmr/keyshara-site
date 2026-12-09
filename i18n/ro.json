@@ -111,8 +111,19 @@
     "îți"
   ],
   "dlLead": "Aceasta este o versiune nouă de Keyshara, așa că Windows poate afișa un avertisment. Se întâmplă cu fiecare versiune nouă până când este descărcată de multe ori.",
-  "dlStep1": "În descărcările browserului: „Ștergeți ▾” → „Păstrați”.",
-  "dlStep2": "La rulare: „Mai multe informații” → „Rulați oricum”.",
+  "dlStep1": "Browserul poate spune că fișierul nu este descărcat în mod obișnuit. Fă clic pe „···” → „Păstrați”.",
+  "dlStep2": "Fă clic pe săgeata ▾ de pe butonul „Ștergeți” → „Păstrați oricum”. Nu face clic pe cuvântul „Ștergeți” în sine: așa fișierul se șterge.",
+  "dlStep3": "Deschide fișierul. Dacă apare o fereastră albastră: „Mai multe informații” → „Rulați oricum”.",
+  "dlNote": "Așa arată în Microsoft Edge. În alte browsere, pașii 1 și 2 pot arăta altfel sau pot lipsi complet.",
+  "dlMockWarn": "Keyshara-Setup.exe nu este descărcat în mod obișnuit",
+  "dlMockDelete": "Ștergeți",
+  "dlMockKeep": "Păstrați",
+  "dlMockCancel": "Anulare",
+  "dlMockKeepAnyway": "Păstrați oricum",
+  "dlMockSsTitle": "Windows v-a protejat PC-ul",
+  "dlMockMore": "Mai multe informații",
+  "dlMockRun": "Rulați oricum",
+  "dlMockDontRun": "Nu rulați",
   "dlOk": "Am înțeles",
   "dlSheetTitle": "Descărcarea a început"
 }

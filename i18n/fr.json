@@ -116,8 +116,19 @@
     "on"
   ],
   "dlLead": "Il s’agit d’une nouvelle version de Keyshara, Windows peut donc afficher un avertissement. Cela arrive avec chaque nouvelle version tant qu’elle n’a pas été téléchargée de nombreuses fois.",
-  "dlStep1": "Dans les téléchargements du navigateur : « Supprimer ▾ » → « Conserver ».",
-  "dlStep2": "Au lancement : « Informations complémentaires » → « Exécuter quand même ».",
+  "dlStep1": "Votre navigateur peut indiquer que le fichier n’est pas couramment téléchargé. Cliquez sur « ··· » → « Conserver ».",
+  "dlStep2": "Cliquez sur la flèche ▾ du bouton « Supprimer » → « Conserver quand même ». Ne cliquez pas sur le mot « Supprimer » lui-même : cela supprime le fichier.",
+  "dlStep3": "Ouvrez le fichier. Si une fenêtre bleue apparaît : « Informations complémentaires » → « Exécuter quand même ».",
+  "dlNote": "Voici à quoi cela ressemble dans Microsoft Edge. Dans d’autres navigateurs, les étapes 1 et 2 peuvent être différentes ou ne pas apparaître du tout.",
+  "dlMockWarn": "Keyshara-Setup.exe n’est pas couramment téléchargé",
+  "dlMockDelete": "Supprimer",
+  "dlMockKeep": "Conserver",
+  "dlMockCancel": "Annuler",
+  "dlMockKeepAnyway": "Conserver quand même",
+  "dlMockSsTitle": "Windows a protégé votre ordinateur",
+  "dlMockMore": "Informations complémentaires",
+  "dlMockRun": "Exécuter quand même",
+  "dlMockDontRun": "Ne pas exécuter",
   "dlOk": "Compris",
   "dlSheetTitle": "Téléchargement lancé"
 }

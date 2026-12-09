@@ -106,8 +106,19 @@
     "he"
   ],
   "dlLead": "Tämä on Keysharan uusi versio, joten Windows saattaa näyttää varoituksen. Näin käy jokaiselle uudelle versiolle, kunnes se on ladattu monta kertaa.",
-  "dlStep1": "Selaimen latauksissa: ”Poista ▾” → ”Säilytä”.",
-  "dlStep2": "Käynnistettäessä: ”Lisätietoja” → ”Suorita silti”.",
+  "dlStep1": "Selain saattaa ilmoittaa, että tiedostoa ladataan harvoin. Valitse ”···” → ”Säilytä”.",
+  "dlStep2": "Napsauta ”Poista”-painikkeen nuolta ▾ → ”Säilytä silti”. Älä napsauta itse sanaa ”Poista”: se poistaa tiedoston.",
+  "dlStep3": "Avaa tiedosto. Jos näkyviin tulee sininen ikkuna: ”Lisätietoja” → ”Suorita silti”.",
+  "dlNote": "Tältä se näyttää Microsoft Edgessä. Muissa selaimissa vaiheet 1 ja 2 voivat näyttää erilaisilta tai puuttua kokonaan.",
+  "dlMockWarn": "Keyshara-Setup.exe-tiedostoa ladataan harvoin",
+  "dlMockDelete": "Poista",
+  "dlMockKeep": "Säilytä",
+  "dlMockCancel": "Peruuta",
+  "dlMockKeepAnyway": "Säilytä silti",
+  "dlMockSsTitle": "Windows suojasi tietokonettasi",
+  "dlMockMore": "Lisätietoja",
+  "dlMockRun": "Suorita silti",
+  "dlMockDontRun": "Älä suorita",
   "dlOk": "Selvä",
   "dlSheetTitle": "Lataus alkoi"
 }

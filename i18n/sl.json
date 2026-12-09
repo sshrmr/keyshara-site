@@ -112,8 +112,19 @@
     "če"
   ],
   "dlLead": "To je nova različica aplikacije Keyshara, zato lahko Windows prikaže opozorilo. To se zgodi pri vsaki novi različici, dokler ni prenesena velikokrat.",
-  "dlStep1": "Med prenosi v brskalniku: »Izbriši ▾« → »Obdrži«.",
-  "dlStep2": "Ob zagonu: »Več informacij« → »Vseeno zaženi«.",
+  "dlStep1": "Brskalnik lahko sporoči, da datoteka ni pogosto prenesena. Kliknite »···« → »Obdrži«.",
+  "dlStep2": "Kliknite puščico ▾ na gumbu »Izbriši« → »Vseeno obdrži«. Ne kliknite same besede »Izbriši«: s tem izbrišete datoteko.",
+  "dlStep3": "Odprite datoteko. Če se prikaže modro okno: »Več informacij« → »Vseeno zaženi«.",
+  "dlNote": "Tako je videti v brskalniku Microsoft Edge. V drugih brskalnikih sta lahko koraka 1 in 2 drugačna ali pa ju sploh ni.",
+  "dlMockWarn": "Keyshara-Setup.exe ni pogosto prenesena",
+  "dlMockDelete": "Izbriši",
+  "dlMockKeep": "Obdrži",
+  "dlMockCancel": "Prekliči",
+  "dlMockKeepAnyway": "Vseeno obdrži",
+  "dlMockSsTitle": "Windows je zaščitil vaš računalnik",
+  "dlMockMore": "Več informacij",
+  "dlMockRun": "Vseeno zaženi",
+  "dlMockDontRun": "Ne zaženi",
   "dlOk": "Razumem",
   "dlSheetTitle": "Prenos se je začel"
 }

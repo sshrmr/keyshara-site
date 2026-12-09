@@ -116,8 +116,19 @@
     "ani"
   ],
   "dlLead": "Toto je nová verzia aplikácie Keyshara, preto môže Windows zobraziť upozornenie. Stáva sa to pri každej novej verzii, kým ju nestiahne veľa ľudí.",
-  "dlStep1": "V stiahnutých súboroch prehliadača: „Odstrániť ▾“ → „Ponechať“.",
-  "dlStep2": "Pri spustení: „Ďalšie informácie“ → „Spustiť aj tak“.",
+  "dlStep1": "Prehliadač môže upozorniť, že sa súbor bežne nesťahuje. Kliknite na „···“ → „Ponechať“.",
+  "dlStep2": "Kliknite na šípku ▾ pri tlačidle „Odstrániť“ → „Napriek tomu ponechať“. Neklikajte na samotné slovo „Odstrániť“: tým sa súbor odstráni.",
+  "dlStep3": "Otvorte súbor. Ak sa zobrazí modré okno: „Ďalšie informácie“ → „Spustiť aj tak“.",
+  "dlNote": "Takto to vyzerá v Microsoft Edge. V iných prehliadačoch môžu kroky 1 a 2 vyzerať inak alebo sa vôbec nezobraziť.",
+  "dlMockWarn": "Keyshara-Setup.exe sa bežne nesťahuje",
+  "dlMockDelete": "Odstrániť",
+  "dlMockKeep": "Ponechať",
+  "dlMockCancel": "Zrušiť",
+  "dlMockKeepAnyway": "Napriek tomu ponechať",
+  "dlMockSsTitle": "Systém Windows ochránil váš počítač",
+  "dlMockMore": "Ďalšie informácie",
+  "dlMockRun": "Spustiť aj tak",
+  "dlMockDontRun": "Nespustiť",
   "dlOk": "Rozumiem",
   "dlSheetTitle": "Sťahovanie sa začalo"
 }

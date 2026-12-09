@@ -113,8 +113,19 @@
     "no"
   ],
   "dlLead": "Esta es una versión nueva de Keyshara, así que Windows puede mostrar una advertencia. Ocurre con cada versión nueva hasta que se ha descargado muchas veces.",
-  "dlStep1": "En las descargas del navegador: «Eliminar ▾» → «Conservar».",
-  "dlStep2": "Al ejecutarla: «Más información» → «Ejecutar de todas formas».",
+  "dlStep1": "Es posible que el navegador indique que el archivo no se descarga con frecuencia. Haz clic en «···» → «Conservar».",
+  "dlStep2": "Haz clic en la flecha ▾ del botón «Eliminar» → «Conservar de todas formas». No hagas clic en la palabra «Eliminar»: eso elimina el archivo.",
+  "dlStep3": "Abre el archivo. Si aparece una ventana azul: «Más información» → «Ejecutar de todas formas».",
+  "dlNote": "Así se ve en Microsoft Edge. En otros navegadores, los pasos 1 y 2 pueden verse diferentes o no aparecer.",
+  "dlMockWarn": "Keyshara-Setup.exe no se descarga con frecuencia",
+  "dlMockDelete": "Eliminar",
+  "dlMockKeep": "Conservar",
+  "dlMockCancel": "Cancelar",
+  "dlMockKeepAnyway": "Conservar de todas formas",
+  "dlMockSsTitle": "Windows protegió su PC",
+  "dlMockMore": "Más información",
+  "dlMockRun": "Ejecutar de todas formas",
+  "dlMockDontRun": "No ejecutar",
   "dlOk": "Entendido",
   "dlSheetTitle": "La descarga ha comenzado"
 }

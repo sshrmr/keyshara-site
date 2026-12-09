@@ -115,8 +115,19 @@
     "či"
   ],
   "dlLead": "Toto je nová verze aplikace Keyshara, takže Windows může zobrazit upozornění. Stává se to u každé nové verze, dokud nebude stažena mnohokrát.",
-  "dlStep1": "Ve stažených souborech prohlížeče: „Odstranit ▾“ → „Zachovat“.",
-  "dlStep2": "Při spuštění: „Další informace“ → „Přesto spustit“.",
+  "dlStep1": "Prohlížeč může upozornit, že se soubor běžně nestahuje. Klikněte na „···“ → „Zachovat“.",
+  "dlStep2": "Klikněte na šipku ▾ u tlačítka „Odstranit“ → „Přesto zachovat“. Neklikejte na samotné slovo „Odstranit“: tím se soubor odstraní.",
+  "dlStep3": "Otevřete soubor. Pokud se zobrazí modré okno: „Další informace“ → „Přesto spustit“.",
+  "dlNote": "Takhle to vypadá v Microsoft Edge. V jiných prohlížečích mohou kroky 1 a 2 vypadat jinak nebo se vůbec nezobrazit.",
+  "dlMockWarn": "Keyshara-Setup.exe se běžně nestahuje",
+  "dlMockDelete": "Odstranit",
+  "dlMockKeep": "Zachovat",
+  "dlMockCancel": "Zrušit",
+  "dlMockKeepAnyway": "Přesto zachovat",
+  "dlMockSsTitle": "Systém Windows ochránil váš počítač",
+  "dlMockMore": "Další informace",
+  "dlMockRun": "Přesto spustit",
+  "dlMockDontRun": "Nespouštět",
   "dlOk": "Rozumím",
   "dlSheetTitle": "Stahování začalo"
 }

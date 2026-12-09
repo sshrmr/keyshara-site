@@ -105,8 +105,19 @@
     "kan"
   ],
   "dlLead": "Ẹ̀yà tuntun Keyshara nìyí, nítorí náà Windows lè fi ìkìlọ̀ hàn. Èyí máa ń ṣẹlẹ̀ sí ẹ̀yà tuntun kọ̀ọ̀kan títí wọn yóò fi gbà á sílẹ̀ ní ọ̀pọ̀ ìgbà.",
-  "dlStep1": "Nínú ìgbàsílẹ̀ aṣàwákiri rẹ: “Paarẹ́ ▾” → “Pa mọ́”.",
-  "dlStep2": "Nígbà tí o bá ń ṣí i: “Ìsọfúnni síi” → “Ṣí i bákan náà”.",
+  "dlStep1": "Aṣàwákiri rẹ lè sọ pé a kì í sábà gba fáìlì yìí sílẹ̀. Tẹ “···” → “Pa mọ́”.",
+  "dlStep2": "Tẹ ọfà ▾ lórí bọ́tìnì “Paarẹ́” → “Pa mọ́ bákan náà”. Má ṣe tẹ ọ̀rọ̀ “Paarẹ́” fúnra rẹ̀: ìyẹn yóò pa fáìlì rẹ́.",
+  "dlStep3": "Ṣí fáìlì náà. Bí fèrèsé aláwọ̀ búlúù bá yọ: “Ìsọfúnni síi” → “Ṣí i bákan náà”.",
+  "dlNote": "Báyìí ni ó ṣe rí nínú Microsoft Edge. Nínú àwọn aṣàwákiri míì, ìgbésẹ̀ 1 àti 2 lè yàtọ̀ tàbí kí wọn má yọ rárá.",
+  "dlMockWarn": "A kì í sábà gba Keyshara-Setup.exe sílẹ̀",
+  "dlMockDelete": "Paarẹ́",
+  "dlMockKeep": "Pa mọ́",
+  "dlMockCancel": "Fagilé",
+  "dlMockKeepAnyway": "Pa mọ́ bákan náà",
+  "dlMockSsTitle": "Windows ti dáàbò bo kọ̀ǹpútà rẹ",
+  "dlMockMore": "Ìsọfúnni síi",
+  "dlMockRun": "Ṣí i bákan náà",
+  "dlMockDontRun": "Má ṣe ṣí i",
   "dlOk": "Ó yé mi",
   "dlSheetTitle": "Ìgbàsílẹ̀ ti bẹ̀rẹ̀"
 }

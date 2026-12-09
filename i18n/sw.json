@@ -103,8 +103,19 @@
     "hii"
   ],
   "dlLead": "Hili ni toleo jipya la Keyshara, kwa hivyo Windows inaweza kuonyesha onyo. Hii hutokea kwa kila toleo jipya hadi limepakuliwa mara nyingi.",
-  "dlStep1": "Kwenye vipakuliwa vya kivinjari chako: “Futa ▾” → “Weka”.",
-  "dlStep2": "Unapoiendesha: “Maelezo zaidi” → “Endesha hata hivyo”.",
+  "dlStep1": "Kivinjari chako kinaweza kusema kuwa faili hili halipakuliwi mara kwa mara. Bofya “···” → “Weka”.",
+  "dlStep2": "Bofya kishale ▾ kwenye kitufe cha “Futa” → “Weka hata hivyo”. Usibofye neno “Futa” lenyewe: hilo linafuta faili.",
+  "dlStep3": "Fungua faili. Dirisha la buluu likitokea: “Maelezo zaidi” → “Endesha hata hivyo”.",
+  "dlNote": "Hivi ndivyo inavyoonekana kwenye Microsoft Edge. Katika vivinjari vingine, hatua ya 1 na 2 zinaweza kuonekana tofauti au kutotokea kabisa.",
+  "dlMockWarn": "Keyshara-Setup.exe haipakuliwi mara kwa mara",
+  "dlMockDelete": "Futa",
+  "dlMockKeep": "Weka",
+  "dlMockCancel": "Ghairi",
+  "dlMockKeepAnyway": "Weka hata hivyo",
+  "dlMockSsTitle": "Windows imelinda Kompyuta yako",
+  "dlMockMore": "Maelezo zaidi",
+  "dlMockRun": "Endesha hata hivyo",
+  "dlMockDontRun": "Usiendeshe",
   "dlOk": "Nimeelewa",
   "dlSheetTitle": "Upakuaji umeanza"
 }

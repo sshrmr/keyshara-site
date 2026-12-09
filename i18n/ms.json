@@ -108,8 +108,19 @@
     "se"
   ],
   "dlLead": "Ini ialah versi baharu Keyshara, jadi Windows mungkin memaparkan amaran. Ini berlaku pada setiap versi baharu sehingga ia dimuat turun berkali-kali.",
-  "dlStep1": "Dalam muat turun pelayar anda: “Padam ▾” → “Simpan”.",
-  "dlStep2": "Semasa menjalankannya: “Maklumat lanjut” → “Jalankan juga”.",
+  "dlStep1": "Pelayar mungkin menyatakan bahawa fail ini tidak biasa dimuat turun. Klik “···” → “Simpan”.",
+  "dlStep2": "Klik anak panah ▾ pada butang “Padam” → “Simpan juga”. Jangan klik perkataan “Padam” itu sendiri: fail akan dipadam.",
+  "dlStep3": "Buka fail. Jika tetingkap biru muncul: “Maklumat lanjut” → “Jalankan juga”.",
+  "dlNote": "Beginilah rupanya dalam Microsoft Edge. Dalam pelayar lain, langkah 1 dan 2 mungkin kelihatan berbeza atau tidak muncul langsung.",
+  "dlMockWarn": "Keyshara-Setup.exe tidak biasa dimuat turun",
+  "dlMockDelete": "Padam",
+  "dlMockKeep": "Simpan",
+  "dlMockCancel": "Batal",
+  "dlMockKeepAnyway": "Simpan juga",
+  "dlMockSsTitle": "Windows melindungi PC anda",
+  "dlMockMore": "Maklumat lanjut",
+  "dlMockRun": "Jalankan juga",
+  "dlMockDontRun": "Jangan jalankan",
   "dlOk": "Faham",
   "dlSheetTitle": "Muat turun bermula"
 }

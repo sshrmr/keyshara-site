@@ -107,8 +107,19 @@
     "tek"
   ],
   "dlLead": "Ky është një version i ri i Keyshara, prandaj Windows mund të shfaqë një paralajmërim. Kjo ndodh me çdo version të ri derisa të shkarkohet shumë herë.",
-  "dlStep1": "Te shkarkimet e shfletuesit: “Fshi ▾” → “Mbaje”.",
-  "dlStep2": "Kur e ekzekuton: “Më shumë informacion” → “Ekzekuto gjithsesi”.",
+  "dlStep1": "Shfletuesi mund të thotë se skedari nuk shkarkohet shpesh. Klikoni “···” → “Mbaje”.",
+  "dlStep2": "Klikoni shigjetën ▾ te butoni “Fshi” → “Mbaje gjithsesi”. Mos klikoni vetë fjalën “Fshi”: kjo e fshin skedarin.",
+  "dlStep3": "Hapni skedarin. Nëse shfaqet një dritare blu: “Më shumë informacion” → “Ekzekuto gjithsesi”.",
+  "dlNote": "Kështu duket në Microsoft Edge. Në shfletues të tjerë hapat 1 dhe 2 mund të duken ndryshe ose të mos shfaqen fare.",
+  "dlMockWarn": "Keyshara-Setup.exe nuk shkarkohet shpesh",
+  "dlMockDelete": "Fshi",
+  "dlMockKeep": "Mbaje",
+  "dlMockCancel": "Anulo",
+  "dlMockKeepAnyway": "Mbaje gjithsesi",
+  "dlMockSsTitle": "Windows e mbrojti kompjuterin tuaj",
+  "dlMockMore": "Më shumë informacion",
+  "dlMockRun": "Ekzekuto gjithsesi",
+  "dlMockDontRun": "Mos e ekzekuto",
   "dlOk": "E kuptova",
   "dlSheetTitle": "Shkarkimi filloi"
 }

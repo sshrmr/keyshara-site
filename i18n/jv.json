@@ -97,8 +97,19 @@
     "sa"
   ],
   "dlLead": "Iki versi anyar Keyshara, mula Windows bisa nuduhake pènget. Iki kedadeyan ing saben versi anyar nganti wis diunduh kaping-kaping.",
-  "dlStep1": "Ing unduhan browser panjenengan: “Busak ▾” → “Simpen”.",
-  "dlStep2": "Nalika dibukak: “Info luwih akèh” → “Tetep jalanaké”.",
+  "dlStep1": "Browser bisa uga ngandhani yèn file iki arang diunduh. Klik “···” → “Simpen”.",
+  "dlStep2": "Klik panah ▾ ing tombol “Busak” → “Tetep simpen”. Aja ngeklik tembung “Busak” dhéwé: file bakal kabusak.",
+  "dlStep3": "Bukak file-é. Yèn ana jendhéla biru: “Info luwih akèh” → “Tetep jalanaké”.",
+  "dlNote": "Kaya mangkéné tampilané ing Microsoft Edge. Ing browser liya, langkah 1 lan 2 bisa béda utawa ora metu babar pisan.",
+  "dlMockWarn": "Keyshara-Setup.exe arang diunduh",
+  "dlMockDelete": "Busak",
+  "dlMockKeep": "Simpen",
+  "dlMockCancel": "Batal",
+  "dlMockKeepAnyway": "Tetep simpen",
+  "dlMockSsTitle": "Windows nglindhungi PC panjenengan",
+  "dlMockMore": "Info luwih akèh",
+  "dlMockRun": "Tetep jalanaké",
+  "dlMockDontRun": "Aja dijalanaké",
   "dlOk": "Ngerti",
   "dlSheetTitle": "Unduhan wis diwiwiti"
 }

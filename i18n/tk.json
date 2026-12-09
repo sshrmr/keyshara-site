@@ -104,8 +104,19 @@
     "ne"
   ],
   "dlLead": "Bu Keyshara-nyň täze wersiýasy, şonuň üçin Windows duýduryş görkezip biler. Bu her täze wersiýa köp gezek ýüklenýänçä bolýar.",
-  "dlStep1": "Brauzeriň ýüklemelerinde: “Poz ▾” → “Sakla”.",
-  "dlStep2": "Işe girizeniňizde: “Goşmaça maglumat” → “Her niçigem bolsa işlet”.",
+  "dlStep1": "Brauzer faýlyň seýrek ýüklenýändigini aýdyp biler. “···” → “Sakla” basyň.",
+  "dlStep2": "“Poz” düwmesindäki ▾ peýkamy basyň → “Her niçigem bolsa sakla”. “Poz” sözüniň özüne basmaň: faýl pozular.",
+  "dlStep3": "Faýly açyň. Gök penjire çyksa: “Goşmaça maglumat” → “Her niçigem bolsa işlet”.",
+  "dlNote": "Microsoft Edge-de şeýle görünýär. Beýleki brauzerlerde 1-nji we 2-nji ädimler başgaça görünip ýa-da asla çykmazlygy mümkin.",
+  "dlMockWarn": "Keyshara-Setup.exe seýrek ýüklenýär",
+  "dlMockDelete": "Poz",
+  "dlMockKeep": "Sakla",
+  "dlMockCancel": "Ýatyr",
+  "dlMockKeepAnyway": "Her niçigem bolsa sakla",
+  "dlMockSsTitle": "Windows kompýuteriňizi gorady",
+  "dlMockMore": "Goşmaça maglumat",
+  "dlMockRun": "Her niçigem bolsa işlet",
+  "dlMockDontRun": "Işletme",
   "dlOk": "Düşnükli",
   "dlSheetTitle": "Ýükläp almak başlandy"
 }

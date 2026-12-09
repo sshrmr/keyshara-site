@@ -113,8 +113,19 @@
     "vào"
   ],
   "dlLead": "Đây là phiên bản mới của Keyshara nên Windows có thể hiển thị cảnh báo. Điều này xảy ra với mọi phiên bản mới cho đến khi được tải xuống nhiều lần.",
-  "dlStep1": "Trong mục tải xuống của trình duyệt: “Xóa ▾” → “Giữ lại”.",
-  "dlStep2": "Khi chạy: “Thông tin thêm” → “Vẫn chạy”.",
+  "dlStep1": "Trình duyệt có thể báo rằng tệp này không thường được tải xuống. Nhấp “···” → “Giữ lại”.",
+  "dlStep2": "Nhấp vào mũi tên ▾ trên nút “Xóa” → “Vẫn giữ lại”. Đừng nhấp vào chính chữ “Xóa”: thao tác đó sẽ xóa tệp.",
+  "dlStep3": "Mở tệp. Nếu xuất hiện cửa sổ màu xanh lam: “Thông tin thêm” → “Vẫn chạy”.",
+  "dlNote": "Đây là giao diện trong Microsoft Edge. Ở trình duyệt khác, bước 1 và 2 có thể trông khác hoặc hoàn toàn không xuất hiện.",
+  "dlMockWarn": "Keyshara-Setup.exe không thường được tải xuống",
+  "dlMockDelete": "Xóa",
+  "dlMockKeep": "Giữ lại",
+  "dlMockCancel": "Hủy",
+  "dlMockKeepAnyway": "Vẫn giữ lại",
+  "dlMockSsTitle": "Windows đã bảo vệ PC của bạn",
+  "dlMockMore": "Thông tin thêm",
+  "dlMockRun": "Vẫn chạy",
+  "dlMockDontRun": "Không chạy",
   "dlOk": "Đã hiểu",
   "dlSheetTitle": "Đã bắt đầu tải xuống"
 }

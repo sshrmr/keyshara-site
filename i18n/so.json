@@ -107,8 +107,19 @@
     "ah"
   ],
   "dlLead": "Kani waa nooc cusub oo Keyshara ah, sidaa darteed Windows waxa laga yaabaa inuu muujiyo digniin. Tani waxay ku dhacdaa nooc kasta oo cusub ilaa marar badan la soo dejiyo.",
-  "dlStep1": "Soo dejinta biraawsarkaaga: “Tirtir ▾” → “Hayso”.",
-  "dlStep2": "Marka aad furayso: “Macluumaad dheeraad ah” → “Si kasta ha u shaqeeyo”.",
+  "dlStep1": "Biraawsarku wuxuu sheegi karaa in faylkan inta badan aan la soo dejin. Guji “···” → “Hayso”.",
+  "dlStep2": "Guji falaarta ▾ ee badhanka “Tirtir” → “Hayso si kasta”. Ha gujin erayga “Tirtir” laftiisa: wuxuu tirtiraa faylka.",
+  "dlStep3": "Fur faylka. Haddii daaqad buluug ah soo baxdo: “Macluumaad dheeraad ah” → “Si kasta ha u shaqeeyo”.",
+  "dlNote": "Sidan ayuu uga muuqdaa Microsoft Edge. Biraawsarrada kale, tallaabooyinka 1 iyo 2 way ka duwanaan karaan ama gabi ahaanba ma soo bixi karaan.",
+  "dlMockWarn": "Keyshara-Setup.exe inta badan lama soo dejiyo",
+  "dlMockDelete": "Tirtir",
+  "dlMockKeep": "Hayso",
+  "dlMockCancel": "Jooji",
+  "dlMockKeepAnyway": "Hayso si kasta",
+  "dlMockSsTitle": "Windows wuu ilaaliyay kombiyuutarkaaga",
+  "dlMockMore": "Macluumaad dheeraad ah",
+  "dlMockRun": "Si kasta ha u shaqeeyo",
+  "dlMockDontRun": "Ha shaqeyn",
   "dlOk": "Waan fahmay",
   "dlSheetTitle": "Soo dejintu way bilaabatay"
 }
