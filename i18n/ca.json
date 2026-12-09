@@ -106,5 +106,10 @@
     "no",
     "ni",
     "si"
-  ]
+  ],
+  "dlLead": "Aquesta és una versió nova de Keyshara, així que Windows pot mostrar un avís. Passa amb cada versió nova fins que s’ha baixat moltes vegades.",
+  "dlStep1": "A les baixades del navegador: «Suprimeix ▾» → «Conserva».",
+  "dlStep2": "En executar-la: «Més informació» → «Executa igualment».",
+  "dlOk": "Entesos",
+  "dlSheetTitle": "La baixada ha començat"
 }

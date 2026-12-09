@@ -81,5 +81,10 @@
   "nameKeyMean": "English: key",
   "nameIshara": "ishara",
   "nameIsharaMean": "Kazakh: a sign, a hint",
-  "aiNote": ""
+  "aiNote": "",
+  "dlLead": "This is a new version of Keyshara, so Windows may show a warning. This happens with every fresh version until it has been downloaded many times.",
+  "dlStep1": "In your browser's downloads: “Delete ▾” → “Keep”.",
+  "dlStep2": "When you run it: “More info” → “Run anyway”.",
+  "dlOk": "Got it",
+  "dlSheetTitle": "Download started"
 }

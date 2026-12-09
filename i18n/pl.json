@@ -109,5 +109,10 @@
     "aż",
     "co",
     "to"
-  ]
+  ],
+  "dlLead": "To nowa wersja Keyshara, więc Windows może wyświetlić ostrzeżenie. Dzieje się tak z każdą świeżą wersją, dopóki nie zostanie pobrana wiele razy.",
+  "dlStep1": "W pobranych plikach przeglądarki: „Usuń ▾” → „Zachowaj”.",
+  "dlStep2": "Przy uruchamianiu: „Więcej informacji” → „Uruchom mimo to”.",
+  "dlOk": "Rozumiem",
+  "dlSheetTitle": "Pobieranie rozpoczęte"
 }

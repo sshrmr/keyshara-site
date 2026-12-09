@@ -108,5 +108,10 @@
     "ki",
     "ko",
     "če"
-  ]
+  ],
+  "dlLead": "To je nova različica aplikacije Keyshara, zato lahko Windows prikaže opozorilo. To se zgodi pri vsaki novi različici, dokler ni prenesena velikokrat.",
+  "dlStep1": "Med prenosi v brskalniku: »Izbriši ▾« → »Obdrži«.",
+  "dlStep2": "Ob zagonu: »Več informacij« → »Vseeno zaženi«.",
+  "dlOk": "Razumem",
+  "dlSheetTitle": "Prenos se je začel"
 }

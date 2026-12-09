@@ -111,5 +111,10 @@
     "seu",
     "sua",
     "pra"
-  ]
+  ],
+  "dlLead": "Esta é uma versão nova do Keyshara, então o Windows pode mostrar um aviso. Isso acontece com toda versão nova até que ela seja baixada muitas vezes.",
+  "dlStep1": "Nos downloads do navegador: “Excluir ▾” → “Manter”.",
+  "dlStep2": "Ao executar: “Mais informações” → “Executar assim mesmo”.",
+  "dlOk": "Entendi",
+  "dlSheetTitle": "O download começou"
 }

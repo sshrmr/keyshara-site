@@ -111,5 +111,10 @@
     "sen",
     "non",
     "nin"
-  ]
+  ],
+  "dlLead": "Esta é unha versión nova de Keyshara, así que Windows pode amosar un aviso. Pasa con cada versión nova ata que se descarga moitas veces.",
+  "dlStep1": "Nas descargas do navegador: «Eliminar ▾» → «Conservar».",
+  "dlStep2": "Ao executala: «Máis información» → «Executar de todos os xeitos».",
+  "dlOk": "Entendido",
+  "dlSheetTitle": "A descarga comezou"
 }

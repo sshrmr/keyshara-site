@@ -97,5 +97,10 @@
     "ze",
     "zer",
     "zu"
-  ]
+  ],
+  "dlLead": "Keyshara-ren bertsio berria da hau; beraz, Windows-ek abisu bat erakuts dezake. Bertsio berri guztiekin gertatzen da, askotan deskargatu arte.",
+  "dlStep1": "Arakatzailearen deskargetan: «Ezabatu ▾» → «Mantendu».",
+  "dlStep2": "Exekutatzean: «Informazio gehiago» → «Exekutatu hala ere».",
+  "dlOk": "Ulertuta",
+  "dlSheetTitle": "Deskarga hasi da"
 }

@@ -23,7 +23,8 @@ const STORES = [
 ];
 const DIRECT = [
   { icon: 'i-android', top: null, name: 'Android', sub: '.apk', url: FILES + 'Keyshara.apk' },
-  { icon: 'i-windows', top: null, name: 'Windows', sub: '.exe', url: FILES + 'Keyshara-Setup.exe' },
+  // hint — после нажатия показать подсказку про предупреждение Windows (#dlModal).
+  { icon: 'i-windows', top: null, name: 'Windows', sub: '.exe', url: FILES + 'Keyshara-Setup.exe', hint: true },
 ];
 
 let T = {};
@@ -63,6 +64,8 @@ function storeButton(b) {
   // Пока ссылки нет — вместо «Загрузите в» пишем «Скоро».
   a.querySelector('small').textContent = !b.url ? T.soon : b.top ? T[b.top] : b.sub;
   a.querySelector('b').textContent = b.name;
+  // Файл скачивается как обычно, а поверх страницы — подсказка.
+  if (b.url && b.hint) a.addEventListener('click', () => setTimeout(() => { $('#dlModal').hidden = false; }, 400));
   return a;
 }
 
@@ -308,7 +311,11 @@ $('#langBtn2').onclick = openLanguages;
 $('#langClose').onclick = closeLanguages;
 $('#langModal').onclick = (e) => { if (e.target.id === 'langModal') closeLanguages(); };
 $('#langSearch').oninput = (e) => fillLanguages(e.target.value);
-document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeLanguages(); });
+const closeDl = () => { $('#dlModal').hidden = true; };
+$('#dlClose').onclick = closeDl;
+$('#dlOk').onclick = closeDl;
+$('#dlModal').onclick = (e) => { if (e.target.id === 'dlModal') closeDl(); };
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { closeLanguages(); closeDl(); } });
 
 // Шапка становится светлой, когда уехали с фиолетового экрана.
 const nav = $('.nav');

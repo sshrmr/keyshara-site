@@ -102,5 +102,10 @@
     "þú",
     "hjá",
     "af"
-  ]
+  ],
+  "dlLead": "Þetta er ný útgáfa af Keyshara, svo Windows gæti birt viðvörun. Þetta gerist með hverja nýja útgáfu þar til hún hefur verið sótt oft.",
+  "dlStep1": "Í niðurhali vafrans: „Eyða ▾“ → „Halda“.",
+  "dlStep2": "Þegar þú keyrir það: „Frekari upplýsingar“ → „Keyra samt“.",
+  "dlOk": "Skilið",
+  "dlSheetTitle": "Niðurhal hafið"
 }

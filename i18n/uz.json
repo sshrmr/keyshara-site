@@ -99,5 +99,10 @@
     "na",
     "yo",
     "ul"
-  ]
+  ],
+  "dlLead": "Bu Keyshara’ning yangi versiyasi, shuning uchun Windows ogohlantirish koʻrsatishi mumkin. Bu har bir yangi versiya koʻp marta yuklab olinmaguncha boʻladi.",
+  "dlStep1": "Brauzerning yuklanmalarida: “Oʻchirish ▾” → “Saqlash”.",
+  "dlStep2": "Ishga tushirganda: “Batafsil maʼlumot” → “Baribir ishga tushirish”.",
+  "dlOk": "Tushunarli",
+  "dlSheetTitle": "Yuklab olish boshlandi"
 }

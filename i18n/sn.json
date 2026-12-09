@@ -103,5 +103,10 @@
     "hwa",
     "ka",
     "se"
-  ]
+  ],
+  "dlLead": "Iyi ishanduro itsva yeKeyshara, saka Windows ingaratidza yambiro. Izvi zvinoitika kune yega yega shanduro itsva kusvikira yadhawunirodhwa kakawanda.",
+  "dlStep1": "Mumadhawunirodhi ebrowser yako: “Dzima ▾” → “Chengeta”.",
+  "dlStep2": "Paunoivhura: “Rumwe ruzivo” → “Ivhura zvakadaro”.",
+  "dlOk": "Ndanzwisisa",
+  "dlSheetTitle": "Kudhawunirodha kwatanga"
 }

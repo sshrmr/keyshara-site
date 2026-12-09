@@ -103,5 +103,10 @@
     "vid",
     "än",
     "ej"
-  ]
+  ],
+  "dlLead": "Det här är en ny version av Keyshara, så Windows kan visa en varning. Det händer med varje ny version tills den har laddats ned många gånger.",
+  "dlStep1": "I webbläsarens hämtade filer: ”Ta bort ▾” → ”Behåll”.",
+  "dlStep2": "När du kör den: ”Mer information” → ”Kör ändå”.",
+  "dlOk": "Uppfattat",
+  "dlSheetTitle": "Nedladdningen har startat"
 }

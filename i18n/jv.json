@@ -93,5 +93,10 @@
     "sak",
     "yen",
     "sa"
-  ]
+  ],
+  "dlLead": "Iki versi anyar Keyshara, mula Windows bisa nuduhake pènget. Iki kedadeyan ing saben versi anyar nganti wis diunduh kaping-kaping.",
+  "dlStep1": "Ing unduhan browser panjenengan: “Busak ▾” → “Simpen”.",
+  "dlStep2": "Nalika dibukak: “Info luwih akèh” → “Tetep jalanaké”.",
+  "dlOk": "Ngerti",
+  "dlSheetTitle": "Unduhan wis diwiwiti"
 }

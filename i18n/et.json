@@ -97,5 +97,10 @@
     "üks",
     "kas",
     "ehk"
-  ]
+  ],
+  "dlLead": "See on Keyshara uus versioon, seega võib Windows näidata hoiatust. Nii juhtub iga uue versiooniga, kuni seda on palju kordi alla laaditud.",
+  "dlStep1": "Brauseri allalaadimistes: „Kustuta ▾“ → „Säilita“.",
+  "dlStep2": "Käivitamisel: „Rohkem teavet“ → „Käivita siiski“.",
+  "dlOk": "Selge",
+  "dlSheetTitle": "Allalaadimine algas"
 }

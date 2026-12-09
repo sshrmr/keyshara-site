@@ -110,5 +110,10 @@
     "ob",
     "ins",
     "vor"
-  ]
+  ],
+  "dlLead": "Dies ist eine neue Version von Keyshara, daher zeigt Windows möglicherweise eine Warnung an. Das passiert bei jeder neuen Version, bis sie oft heruntergeladen wurde.",
+  "dlStep1": "In den Downloads Ihres Browsers: „Löschen ▾“ → „Beibehalten“.",
+  "dlStep2": "Beim Ausführen: „Weitere Informationen“ → „Trotzdem ausführen“.",
+  "dlOk": "Verstanden",
+  "dlSheetTitle": "Download gestartet"
 }

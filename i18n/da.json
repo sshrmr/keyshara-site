@@ -107,5 +107,10 @@
     "du",
     "vi",
     "ét"
-  ]
+  ],
+  "dlLead": "Dette er en ny version af Keyshara, så Windows viser måske en advarsel. Det sker med hver ny version, indtil den er downloadet mange gange.",
+  "dlStep1": "I browserens overførsler: “Slet ▾” → “Behold”.",
+  "dlStep2": "Når du kører den: “Flere oplysninger” → “Kør alligevel”.",
+  "dlOk": "Forstået",
+  "dlSheetTitle": "Downloaden er startet"
 }

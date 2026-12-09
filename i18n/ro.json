@@ -107,5 +107,10 @@
     "se",
     "te",
     "îți"
-  ]
+  ],
+  "dlLead": "Aceasta este o versiune nouă de Keyshara, așa că Windows poate afișa un avertisment. Se întâmplă cu fiecare versiune nouă până când este descărcată de multe ori.",
+  "dlStep1": "În descărcările browserului: „Ștergeți ▾” → „Păstrați”.",
+  "dlStep2": "La rulare: „Mai multe informații” → „Rulați oricum”.",
+  "dlOk": "Am înțeles",
+  "dlSheetTitle": "Descărcarea a început"
 }

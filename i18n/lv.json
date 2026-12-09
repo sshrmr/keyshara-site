@@ -103,5 +103,10 @@
     "ne",
     "arī",
     "tik"
-  ]
+  ],
+  "dlLead": "Šī ir jauna Keyshara versija, tāpēc Windows var parādīt brīdinājumu. Tā notiek ar katru jaunu versiju, līdz tā ir lejupielādēta daudzas reizes.",
+  "dlStep1": "Pārlūkprogrammas lejupielādēs: “Dzēst ▾” → “Paturēt”.",
+  "dlStep2": "Palaižot: “Papildinformācija” → “Tomēr palaist”.",
+  "dlOk": "Skaidrs",
+  "dlSheetTitle": "Lejupielāde sākta"
 }

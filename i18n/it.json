@@ -111,5 +111,10 @@
     "un",
     "una",
     "uno"
-  ]
+  ],
+  "dlLead": "Questa è una nuova versione di Keyshara, quindi Windows potrebbe mostrare un avviso. Succede con ogni nuova versione finché non è stata scaricata molte volte.",
+  "dlStep1": "Nei download del browser: «Elimina ▾» → «Mantieni».",
+  "dlStep2": "All’avvio: «Ulteriori informazioni» → «Esegui comunque».",
+  "dlOk": "Ho capito",
+  "dlSheetTitle": "Download avviato"
 }

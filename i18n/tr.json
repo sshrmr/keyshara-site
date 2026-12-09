@@ -100,5 +100,10 @@
     "her",
     "hem",
     "ama"
-  ]
+  ],
+  "dlLead": "Bu, Keyshara’nın yeni bir sürümü; bu nedenle Windows bir uyarı gösterebilir. Bu durum her yeni sürümde, çok sayıda indirilene kadar yaşanır.",
+  "dlStep1": "Tarayıcının indirmelerinde: “Sil ▾” → “Sakla”.",
+  "dlStep2": "Çalıştırırken: “Ek bilgi” → “Yine de çalıştır”.",
+  "dlOk": "Anladım",
+  "dlSheetTitle": "İndirme başladı"
 }

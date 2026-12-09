@@ -103,5 +103,10 @@
     "as",
     "dat",
     "is"
-  ]
+  ],
+  "dlLead": "Dit is ’n nuwe weergawe van Keyshara, so Windows kan ’n waarskuwing wys. Dit gebeur met elke vars weergawe totdat dit baie keer afgelaai is.",
+  "dlStep1": "In jou blaaier se aflaaie: “Skrap ▾” → “Hou”.",
+  "dlStep2": "Wanneer jy dit oopmaak: “Meer inligting” → “Hardloop in elk geval”.",
+  "dlOk": "Reg so",
+  "dlSheetTitle": "Aflaai het begin"
 }

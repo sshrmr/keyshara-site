@@ -112,5 +112,10 @@
     "no",
     "sa",
     "ani"
-  ]
+  ],
+  "dlLead": "Toto je nová verzia aplikácie Keyshara, preto môže Windows zobraziť upozornenie. Stáva sa to pri každej novej verzii, kým ju nestiahne veľa ľudí.",
+  "dlStep1": "V stiahnutých súboroch prehliadača: „Odstrániť ▾“ → „Ponechať“.",
+  "dlStep2": "Pri spustení: „Ďalšie informácie“ → „Spustiť aj tak“.",
+  "dlOk": "Rozumiem",
+  "dlSheetTitle": "Sťahovanie sa začalo"
 }

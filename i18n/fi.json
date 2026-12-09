@@ -102,5 +102,10 @@
     "me",
     "te",
     "he"
-  ]
+  ],
+  "dlLead": "Tämä on Keysharan uusi versio, joten Windows saattaa näyttää varoituksen. Näin käy jokaiselle uudelle versiolle, kunnes se on ladattu monta kertaa.",
+  "dlStep1": "Selaimen latauksissa: ”Poista ▾” → ”Säilytä”.",
+  "dlStep2": "Käynnistettäessä: ”Lisätietoja” → ”Suorita silti”.",
+  "dlOk": "Selvä",
+  "dlSheetTitle": "Lataus alkoi"
 }

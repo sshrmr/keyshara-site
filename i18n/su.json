@@ -107,5 +107,10 @@
     "lamun",
     "tapi",
     "da"
-  ]
+  ],
+  "dlLead": "Ieu versi anyar Keyshara, janten Windows tiasa nembongkeun peringatan. Ieu kajantenan dina unggal versi anyar dugi ka parantos diundeur sababaraha kali.",
+  "dlStep1": "Dina undeuran browser anjeun: “Hapus ▾” → “Simpen”.",
+  "dlStep2": "Nalika dijalankeun: “Inpo salengkepna” → “Tetep jalankeun”.",
+  "dlOk": "Ngartos",
+  "dlSheetTitle": "Undeuran parantos dimimitian"
 }

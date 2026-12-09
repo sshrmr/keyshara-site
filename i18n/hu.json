@@ -107,5 +107,10 @@
     "jó",
     "így",
     "úgy"
-  ]
+  ],
+  "dlLead": "Ez a Keyshara új verziója, ezért a Windows figyelmeztetést jeleníthet meg. Ez minden friss verzióval előfordul, amíg sokszor le nem töltötték.",
+  "dlStep1": "A böngésző letöltéseinél: „Törlés ▾” → „Megtartás”.",
+  "dlStep2": "Indításkor: „További információ” → „Futtatás mindenképp”.",
+  "dlOk": "Értem",
+  "dlSheetTitle": "A letöltés elindult"
 }
