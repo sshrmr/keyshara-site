@@ -69,7 +69,9 @@ function render() {
   document.querySelectorAll('[data-t]').forEach((el) => { el.textContent = noOrphan(T[el.dataset.t] ?? ''); });
   document.querySelectorAll('[data-t-placeholder]').forEach((el) => { el.placeholder = T[el.dataset.tPlaceholder] ?? ''; });
   document.querySelectorAll('[data-stores]').forEach((box) => {
-    box.replaceChildren(...STORES.map(storeButton));
+    // На первом экране — все четыре: App Store, Mac App Store, Android, Windows.
+    const list = box.dataset.stores === 'all' ? [...STORES, ...DIRECT] : STORES;
+    box.replaceChildren(...list.map(storeButton));
   });
   $('#files').replaceChildren(...DIRECT.map(storeButton));
   const me = languages.find((l) => l[0] === lang);

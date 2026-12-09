@@ -16,7 +16,7 @@
   document.documentElement.dataset.theme = localStorage.getItem('theme') ||
     (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
 </script>
-<link rel="stylesheet" href="style.css?v=10">
+<link rel="stylesheet" href="style.css?v=12">
 </head>
 <body>
 <!-- Значки (как в приложении — Material Icons). -->
@@ -82,7 +82,7 @@
         <i class="eq">=</i>
         <span class="nm eq"><b>Keyshara</b></span>
       </div>
-      <div class="stores" data-stores></div>
+      <div class="stores" data-stores="all"></div>
       <p class="platforms" data-t="platforms"></p>
     </div>
     <div class="hero-phone">
@@ -253,6 +253,6 @@
   </div>
 </div>
 
-<script src="app.js?v=10"></script>
+<script src="app.js?v=12"></script>
 </body>
 </html>
