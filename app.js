@@ -52,13 +52,31 @@ function storeButton(b) {
   return a;
 }
 
-// Последнее слово не остаётся одно на строке: склеиваем его с предыдущим
-// неразрывным пробелом (для браузеров, где нет text-wrap: pretty).
-function noOrphan(s) {
-  const words = s.trim().split(' ');
-  if (words.length < 4) return s;
-  const i = s.lastIndexOf(' ');
-  return s.slice(0, i) + '\u00a0' + s.slice(i + 1);
+// Типографика:
+// · короткие слова (предлоги, союзы: «и», «в», «на», «a», «to»…) не висят
+//   в конце строки — склеиваем их со следующим словом неразрывным пробелом;
+// · тире не начинает строку — приклеиваем к предыдущему слову;
+// · последнее слово не остаётся одно на строке.
+// Предлоги, союзы и частицы, которые не должны висеть в конце строки.
+// Однобуквенные слова (в любом языке) — всегда.
+const STICKY = new Set([
+  'во', 'ко', 'со', 'об', 'от', 'до', 'из', 'за', 'по', 'на', 'не', 'ни', 'но', 'да',
+  'для', 'без', 'под', 'над', 'при', 'про', 'или', 'что', 'как', 'чем', 'все', 'всё',
+  'an', 'to', 'of', 'in', 'on', 'at', 'by', 'or', 'if', 'is', 'it', 'the', 'and', 'for',
+]);
+function typo(s) {
+  let out = s.replace(/ (—|–)/g, ' $1');
+  // дважды — для цепочек вроде «и в», «и на»
+  for (let k = 0; k < 2; k++) {
+    out = out.replace(/(^|[\s («“"])([\p{L}]{1,3}) /gu, (m, pre, w) =>
+      w.length === 1 || STICKY.has(w.toLowerCase()) ? `${pre}${w} ` : m);
+  }
+  const words = out.trim().split(/\s+/);
+  if (words.length >= 4) {
+    const i = out.lastIndexOf(' ');
+    if (i > 0) out = out.slice(0, i) + ' ' + out.slice(i + 1);
+  }
+  return out;
 }
 
 // Заголовок раздела: если не влез в одну строку — курсивная часть уходит
@@ -77,7 +95,7 @@ function render() {
   document.documentElement.dir = RTL.has(lang) ? 'rtl' : 'ltr';
   document.title = T.metaTitle;
   document.querySelector('meta[name=description]').content = T.metaDescription;
-  document.querySelectorAll('[data-t]').forEach((el) => { el.textContent = noOrphan(T[el.dataset.t] ?? ''); });
+  document.querySelectorAll('[data-t]').forEach((el) => { el.textContent = typo(T[el.dataset.t] ?? ''); });
   document.querySelectorAll('[data-t-placeholder]').forEach((el) => { el.placeholder = T[el.dataset.tPlaceholder] ?? ''; });
   document.querySelectorAll('[data-stores]').forEach((box) => {
     // На первом экране — все четыре: App Store, Mac App Store, Android, Windows.
@@ -88,7 +106,7 @@ function render() {
   $('#langCode').textContent = lang.toUpperCase();
   $('#langName').textContent = me ? me[1] : lang;
   const paragraphs = T.demoBody.split('\n\n');
-  $('#foundText').textContent = paragraphs[2] || paragraphs[0];
+  $('#foundText').textContent = typo(paragraphs[2] || paragraphs[0]);
   splitHeadings();
   demo.start(paragraphs);
   mini.start(paragraphs[1] || paragraphs[0]);

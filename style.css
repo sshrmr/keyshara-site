@@ -347,8 +347,7 @@ em { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-we
 .dl-in, .hero, .card, .steps li, body { transition: background-color .3s; }
 
 /* Без висящих слов: заголовки — ровными строками, абзацы — без одного слова в конце */
-h1, h2, h3, .sub, .tagline { text-wrap: balance; }
-p, li, .stats span { text-wrap: pretty; }
+h1, h2 { text-wrap: balance; } /* абзацы — обычный перенос, строки заполняются полностью */
 /* Курсивная часть заголовка переносится целиком */
 .section h2 em, .download h2 em { display: inline-block; } /* курсивная часть переносится целиком */
 .section h2.split em, .download h2.split em { display: block; }
