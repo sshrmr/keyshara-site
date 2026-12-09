@@ -118,7 +118,8 @@ em { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-we
 .g2 { width: 420px; height: 420px; background: rgba(224,140,255,.25); left: -160px; bottom: -120px; }
 .hero-in { position: relative; max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: 1.05fr .95fr; gap: 40px; align-items: center; }
 .eyebrow { display: inline-block; padding: 6px 14px; border-radius: 999px; font-size: 13px; letter-spacing: .04em; text-transform: uppercase; }
-.hero h1 { font-size: clamp(40px, 5.6vw, 66px); line-height: 1.04; margin: 20px 0 18px; font-weight: 700; }
+.hero h1 { font-size: clamp(30px, 4.4vw, 52px); line-height: 1.08; margin: 20px 0 18px; font-weight: 700; }
+.hero h1 > span { white-space: nowrap; } /* «Говорите свободно.» — в одну строку */
 .hero h1 em { color: var(--lav); }
 .sub { font-size: 19px; color: rgba(255,255,255,.82); max-width: 520px; margin: 0 0 20px; }
 /* Откуда название: Key (англ. ключ) + ишара (каз. знак, подсказка) */
