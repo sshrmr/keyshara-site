@@ -47,7 +47,8 @@
   color-scheme: dark;
 }
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; background: #2b1d63; } /* полоса со временем и батареей — цвета обложки */
+[data-theme="dark"] { background: #150f30; }
 body {
   margin: 0; background: var(--bg); color: var(--fg);
   font: 17px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Noto Sans", sans-serif;
