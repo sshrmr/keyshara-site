@@ -71,10 +71,12 @@ function typo(s) {
     out = out.replace(/(^|[\s («“"])([\p{L}]{1,3}) /gu, (m, pre, w) =>
       w.length === 1 || STICKY.has(w.toLowerCase()) ? `${pre}${w} ` : m);
   }
-  const words = out.trim().split(/\s+/);
-  if (words.length >= 4) {
-    const i = out.lastIndexOf(' ');
-    if (i > 0) out = out.slice(0, i) + ' ' + out.slice(i + 1);
+  // Последнее слово — не одно на строке. Если оно уже склеено с предлогом
+  // («на устройстве»), больше ничего не клеим, иначе получится длинный
+  // неразрывный кусок, который не влезет в строку.
+  const i = out.lastIndexOf(' ');
+  if (i > 0 && !out.slice(i + 1).includes('\u00a0') && out.trim().split(/\s+/).length >= 4) {
+    out = out.slice(0, i) + '\u00a0' + out.slice(i + 1);
   }
   return out;
 }
