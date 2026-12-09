@@ -93,14 +93,10 @@ em { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-we
 .brand img { width: 30px; height: 30px; }
 .links { display: flex; gap: 4px; margin-left: auto; }
 .links a { text-decoration: none; padding: 8px 14px; border-radius: 999px; font-size: 15px; opacity: .85; }
-.links a:hover { opacity: 1; background: rgba(255,255,255,.12); }
-.nav.scrolled .links a:hover { background: rgba(124,92,224,.08); }
 .icon-btn {
   display: inline-flex; align-items: center; gap: 6px; height: 40px; min-width: 40px; padding: 0 10px;
   border: 0; border-radius: 999px; background: transparent; color: inherit; font: inherit; font-size: 14px; cursor: pointer;
 }
-.icon-btn:hover { background: rgba(255,255,255,.14); }
-.nav.scrolled .icon-btn:hover { background: rgba(124,92,224,.08); }
 .pill-btn {
   display: inline-flex; align-items: center; height: 40px; padding: 0 18px; border-radius: 999px;
   background: #fff; color: var(--deep); font-weight: 600; font-size: 15px; text-decoration: none; white-space: nowrap;
@@ -279,12 +275,10 @@ em { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-we
 .f-col h4 { margin: 4px 0 10px; font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
 .f-col p { margin: 0 0 8px; }
 .f-col a, .link-btn { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; text-decoration: none; color: var(--fg); background: none; border: 0; padding: 0; font: inherit; cursor: pointer; }
-.f-col a:hover, .link-btn:hover { color: var(--accent); }
 .f-col svg { width: 18px; height: 18px; color: var(--accent); }
 .copy { grid-column: 1 / -1; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px 24px; margin: 24px 0 0; padding-top: 20px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
 .f-links { display: inline-flex; flex-wrap: wrap; gap: 6px 20px; }
 .f-links a, .f-links .link-btn { display: inline-flex; align-items: center; gap: 6px; margin: 0; color: var(--muted); text-decoration: none; font-size: 14px; }
-.f-links a:hover, .f-links .link-btn:hover { color: var(--accent); }
 .f-links svg { width: 16px; height: 16px; }
 
 /* Окно выбора языка */
@@ -292,13 +286,11 @@ em { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-we
 .modal[hidden] { display: none; }
 .sheet { width: 100%; max-width: 420px; max-height: min(640px, 86vh); display: flex; flex-direction: column; border-radius: 28px; padding: 14px; box-shadow: 0 30px 80px rgba(29,20,64,.3); }
 .sheet-head { display: flex; justify-content: space-between; align-items: center; padding: 4px 4px 10px 10px; font-size: 18px; }
-.sheet-head .icon-btn:hover { background: rgba(124,92,224,.08); }
 .lang-search { display: flex; align-items: center; gap: 8px; height: 46px; padding: 0 14px; border-radius: 14px; background: rgba(124,92,224,.08); color: var(--muted); }
 .lang-search input { flex: 1; border: 0; outline: 0; background: transparent; font: inherit; color: var(--fg); }
 .lang-list { overflow-y: auto; margin-top: 8px; padding: 2px; }
 .lang-item { display: flex; justify-content: space-between; align-items: center; width: 100%; padding: 11px 14px; border: 0; border-radius: 14px; background: none; font: inherit; color: var(--fg); text-align: start; cursor: pointer; }
 .lang-item small { color: var(--muted); font-size: 13px; }
-.lang-item:hover { background: rgba(124,92,224,.08); }
 .lang-item.on { background: rgba(124,92,224,.14); font-weight: 600; }
 .lang-sep { height: 1px; margin: 6px 10px; background: var(--ink); }
 .lang-none { padding: 20px; text-align: center; color: var(--muted); }
@@ -439,3 +431,17 @@ body.top { background: #2b1d63; }
 /* Под скругленными нижними углами обложки — светлый фон, а не цвет body. */
 .hero { z-index: 1; }
 .hero + .section { margin-top: -40px; border-top: 40px solid var(--bg); }
+
+
+/* Подсветка при наведении — только там, где есть мышь. На телефоне после
+   нажатия кнопка не остается «нажатой». */
+@media (hover: hover) {
+  .links a:hover { opacity: 1; background: rgba(255,255,255,.12); }
+  .nav.scrolled .links a:hover { background: rgba(124,92,224,.08); }
+  .icon-btn:hover { background: rgba(255,255,255,.14); }
+  .nav.scrolled .icon-btn:hover { background: rgba(124,92,224,.08); }
+  .f-col a:hover, .link-btn:hover { color: var(--accent); }
+  .f-links a:hover, .f-links .link-btn:hover { color: var(--accent); }
+  .sheet-head .icon-btn:hover { background: rgba(124,92,224,.08); }
+  .lang-item:hover { background: rgba(124,92,224,.08); }
+}
