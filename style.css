@@ -354,6 +354,7 @@ p, li, .stats span { text-wrap: pretty; }
 /* Курсивная часть заголовка переносится целиком */
 @media (min-width: 521px) { .section h2 em, .download h2 em { display: inline-block; } }
 /* Первый экран: четыре кнопки одинаковой ширины, по две в ряд */
-.hero .stores { display: grid; grid-template-columns: repeat(2, minmax(0, 210px)); }
+.hero .stores, .dl-in .stores { display: grid; grid-template-columns: repeat(2, minmax(0, 210px)); }
 @media (max-width: 900px) { .hero .stores { justify-content: center; } }
-@media (max-width: 520px) { .hero .stores { grid-template-columns: 1fr 1fr; } }
+.dl-in .stores { justify-content: center; }
+@media (max-width: 520px) { .hero .stores, .dl-in .stores { grid-template-columns: 1fr 1fr; } }

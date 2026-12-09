@@ -9,8 +9,8 @@ const RTL = new Set(['ar', 'he', 'fa', 'ur', 'ps', 'sd', 'yi', 'ug']);
 // всегда отдаёт последнюю версию и сразу начинает скачивание.
 const FILES = 'https://github.com/sshrmr/keyshara-site/releases/latest/download/';
 const STORES = [
-  { icon: 'i-apple', top: 'downloadOn', name: 'App Store', url: null },
-  { icon: 'i-apple', top: 'downloadOn', name: 'Mac App Store', url: null },
+  { icon: 'i-apple', top: 'downloadOn', name: 'iOS', url: null },
+  { icon: 'i-apple', top: 'downloadOn', name: 'macOS', url: null },
 ];
 const DIRECT = [
   { icon: 'i-android', top: null, name: 'Android', sub: '.apk', url: null }, // FILES + 'Keyshara.apk'
@@ -73,7 +73,6 @@ function render() {
     const list = box.dataset.stores === 'all' ? [...STORES, ...DIRECT] : STORES;
     box.replaceChildren(...list.map(storeButton));
   });
-  $('#files').replaceChildren(...DIRECT.map(storeButton));
   const me = languages.find((l) => l[0] === lang);
   $('#langCode').textContent = lang.toUpperCase();
   $('#langName').textContent = me ? me[1] : lang;
