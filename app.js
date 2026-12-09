@@ -38,7 +38,7 @@ function pickLanguage() {
 }
 
 async function load(code) {
-  const res = await fetch(`i18n/${code}.json`);
+  const res = await fetch(`i18n/${code}.json`, { cache: 'no-cache' }); // всегда свежие тексты
   T = await res.json();
   lang = code;
   render();
@@ -192,9 +192,29 @@ const onScroll = () => nav.classList.toggle('scrolled', scrollY > $('.hero').off
 addEventListener('scroll', onScroll, { passive: true });
 onScroll();
 
+// Тема: кнопка луна/солнце. Пока не нажимали — как на устройстве.
+const media = matchMedia('(prefers-color-scheme: dark)');
+function showTheme() {
+  const dark = document.documentElement.dataset.theme === 'dark';
+  $('#themeBtn use').setAttribute('href', dark ? '#o-sun' : '#o-moon');
+}
+$('#themeBtn').onclick = () => {
+  const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+  document.documentElement.dataset.theme = next;
+  // Совпало с устройством — снова следуем за ним.
+  if ((next === 'dark') === media.matches) localStorage.removeItem('theme'); else localStorage.setItem('theme', next);
+  showTheme();
+};
+media.addEventListener('change', (e) => {
+  if (localStorage.getItem('theme')) return;
+  document.documentElement.dataset.theme = e.matches ? 'dark' : 'light';
+  showTheme();
+});
+showTheme();
+
 $('#year').textContent = new Date().getFullYear();
 
-fetch('i18n/languages.json')
+fetch('i18n/languages.json', { cache: 'no-cache' })
   .then((r) => r.json())
   .then((list) => { languages = list; })
   .finally(() => load(pickLanguage()));
