@@ -90,7 +90,28 @@ function splitHeadings() {
     if (h.getBoundingClientRect().height > line * 1.5) h.classList.add('split');
   });
 }
-addEventListener('resize', () => splitHeadings());
+addEventListener('resize', () => { splitHeadings(); hugBoxes(); });
+
+// Плашки «Вы говорите» / «Keyshara находит»: ширина — по самой длинной строке
+// текста, чтобы справа не оставалось пустого места (CSS так не умеет, когда
+// текст переносится).
+function hugBoxes() {
+  document.querySelectorAll('.say, .found').forEach((box) => {
+    box.style.width = '';
+    const text = box.querySelector('small + *');
+    if (!text) return;
+    // Правый край самой длинной строки (и подписи, и текста).
+    let right = 0;
+    for (const el of [box.querySelector('small'), text]) {
+      const range = document.createRange();
+      range.selectNodeContents(el);
+      for (const r of range.getClientRects()) right = Math.max(right, r.right);
+    }
+    const pad = parseFloat(getComputedStyle(box).paddingRight);
+    const width = Math.ceil(right - box.getBoundingClientRect().left + pad) + 2; // +2 — запас на округление
+    if (width > 0) box.style.width = `${width}px`;
+  });
+}
 
 function render() {
   document.documentElement.lang = lang;
@@ -110,6 +131,7 @@ function render() {
   const paragraphs = T.demoBody.split('\n\n');
   $('#foundText').textContent = typo(paragraphs[2] || paragraphs[0]);
   splitHeadings();
+  requestAnimationFrame(hugBoxes);
   demo.start(paragraphs);
   mini.start(paragraphs[1] || paragraphs[0]);
 }
