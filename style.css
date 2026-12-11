@@ -419,8 +419,11 @@ h1, h2, h3, p, .stats span, .stats b { overflow-wrap: break-word; }
 .mk-ss .mk-b { display: inline-flex; align-items: center; gap: 6px; background: rgba(255,255,255,.14); border-color: rgba(255,255,255,.6); color: #fff; }
 .mk-num { display: inline-flex; align-items: center; justify-content: center; width: 16px; height: 16px; border-radius: 50%; background: #c9b8ff; color: #1d1440; font-size: 10.5px; font-weight: 800; text-decoration: none; }
 .dl-note { margin: 0 2px; color: var(--muted); font-size: 13.5px; }
-.mock .hit { outline: 2.5px solid var(--accent-2); outline-offset: 3px; }
-.mock-ss .hit { outline-color: #c9b8ff; }
+/* Обводка «нажать сюда» — рамкой со скруглёнными углами (outline повторяет
+   углы самой кнопки, у «▾» и «Подробнее» они острые). */
+.mock .hit { position: relative; }
+.mock .hit::after { content: ''; position: absolute; inset: -5px; border: 2.5px solid var(--accent-2); border-radius: 10px; pointer-events: none; }
+.mk-ss .hit::after { border-color: #c9b8ff; }
 .dl-ok { flex: none; align-self: center; margin-top: 4px; height: 44px; padding: 0 30px; background: var(--accent); color: var(--on-accent); }
 
 /* iPhone (Safari 26+): полосу со временем и батареей Safari красит цветом фона
