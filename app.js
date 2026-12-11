@@ -74,7 +74,12 @@ function menuButton(b) {
   const menu = document.createElement('div');
   menu.className = 'store-menu';
   menu.hidden = true;
-  const show = (open) => { menu.hidden = !open; btn.setAttribute('aria-expanded', String(open)); wrap.classList.toggle('open', open); };
+  // Стрелка — два значка (вниз/вверх), без поворота через transform:
+  // в Safari поворот ломает размытое пятно на фоне нижнего блока.
+  const show = (open) => {
+    menu.hidden = !open; btn.setAttribute('aria-expanded', String(open)); wrap.classList.toggle('open', open);
+    btn.querySelector('.chev use').setAttribute('href', open ? '#i-chev-up' : '#i-chev');
+  };
   for (const m of b.menu) {
     const a = document.createElement('a');
     a.href = m.url;
