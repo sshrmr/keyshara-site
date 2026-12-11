@@ -110,12 +110,13 @@ em { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-we
   padding: 104px 20px 48px;
   border-radius: 0 0 40px 40px;
 }
-/* Световые пятна — мягкий радиальный градиент, без filter: blur():
-   Safari рисует сильное размытие кусками и режет его прямоугольниками.
-   Каждое пятно на 160px шире прежнего круга с каждой стороны (столько «расползалось» размытие). */
+/* Световые пятна. Раньше — круги с filter: blur(80px), но Safari рисует
+   сильное размытие кусками и режет прямоугольниками. Теперь — тот же вид
+   градиентом: профиль посчитан как размытие Гаусса (sigma 80px) круга того же
+   размера (скрипт в истории чата), коробка шире на 3 sigma с каждой стороны. */
 .glow { position: absolute; pointer-events: none; }
-.g1 { width: 840px; height: 840px; right: -280px; top: -120px; background: radial-gradient(closest-side, rgba(141,111,236,.55) 30%, rgba(141,111,236,.28) 55%, rgba(141,111,236,0) 100%); }
-.g2 { width: 740px; height: 740px; left: -320px; bottom: -280px; background: radial-gradient(closest-side, rgba(224,140,255,.25) 30%, rgba(224,140,255,.12) 55%, rgba(224,140,255,0) 100%); }
+.g1 { width: 1000px; height: 1000px; right: -360px; top: -200px; background: radial-gradient(circle closest-side, rgba(141,111,236,0.547) 0%, rgba(141,111,236,0.547) 4%, rgba(141,111,236,0.545) 8%, rgba(141,111,236,0.542) 12%, rgba(141,111,236,0.537) 16%, rgba(141,111,236,0.528) 20%, rgba(141,111,236,0.515) 24%, rgba(141,111,236,0.496) 28%, rgba(141,111,236,0.469) 32%, rgba(141,111,236,0.435) 36%, rgba(141,111,236,0.394) 40%, rgba(141,111,236,0.346) 44%, rgba(141,111,236,0.294) 48%, rgba(141,111,236,0.241) 52%, rgba(141,111,236,0.190) 56%, rgba(141,111,236,0.143) 60%, rgba(141,111,236,0.103) 64%, rgba(141,111,236,0.070) 68%, rgba(141,111,236,0.046) 72%, rgba(141,111,236,0.029) 76%, rgba(141,111,236,0.017) 80%, rgba(141,111,236,0.009) 84%, rgba(141,111,236,0.005) 88%, rgba(141,111,236,0.002) 92%, rgba(141,111,236,0.001) 96%, rgba(141,111,236,0.001) 100%); }
+.g2 { width: 900px; height: 900px; left: -400px; bottom: -360px; background: radial-gradient(circle closest-side, rgba(224,140,255,0.242) 0%, rgba(224,140,255,0.241) 4%, rgba(224,140,255,0.239) 8%, rgba(224,140,255,0.235) 12%, rgba(224,140,255,0.229) 16%, rgba(224,140,255,0.221) 20%, rgba(224,140,255,0.210) 24%, rgba(224,140,255,0.197) 28%, rgba(224,140,255,0.180) 32%, rgba(224,140,255,0.162) 36%, rgba(224,140,255,0.141) 40%, rgba(224,140,255,0.120) 44%, rgba(224,140,255,0.099) 48%, rgba(224,140,255,0.079) 52%, rgba(224,140,255,0.060) 56%, rgba(224,140,255,0.045) 60%, rgba(224,140,255,0.032) 64%, rgba(224,140,255,0.022) 68%, rgba(224,140,255,0.014) 72%, rgba(224,140,255,0.009) 76%, rgba(224,140,255,0.005) 80%, rgba(224,140,255,0.003) 84%, rgba(224,140,255,0.002) 88%, rgba(224,140,255,0.001) 92%, rgba(224,140,255,0.000) 96%, rgba(224,140,255,0.000) 100%); }
 .hero-in { position: relative; max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: 1.05fr .95fr; gap: 40px; align-items: center; }
 .eyebrow { display: inline-block; padding: 6px 14px; border-radius: 999px; font-size: 13px; letter-spacing: .04em; text-transform: uppercase; }
 .hero h1 { font-size: clamp(30px, 4.4vw, 52px); line-height: 1.08; margin: 20px 0 18px; font-weight: 700; }
@@ -284,7 +285,7 @@ em { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-we
   position: relative; overflow: hidden; max-width: 1080px; margin: 0 auto; padding: 56px 24px; text-align: center; color: #fff;
   border-radius: 36px; background: linear-gradient(150deg, #2b1d63, var(--deep) 55%, #6a4fd0);
 }
-.g3 { width: 920px; height: 720px; left: 50%; top: -360px; margin-left: -460px; background: radial-gradient(closest-side, rgba(141,111,236,.5) 30%, rgba(141,111,236,.25) 55%, rgba(141,111,236,0) 100%); }
+.g3 { width: 1080px; height: 880px; left: 50%; top: -440px; margin-left: -540px; background: radial-gradient(closest-side, rgba(141,111,236,0.489) 0%, rgba(141,111,236,0.488) 4%, rgba(141,111,236,0.485) 8%, rgba(141,111,236,0.480) 12%, rgba(141,111,236,0.473) 16%, rgba(141,111,236,0.462) 20%, rgba(141,111,236,0.447) 24%, rgba(141,111,236,0.427) 28%, rgba(141,111,236,0.403) 32%, rgba(141,111,236,0.372) 36%, rgba(141,111,236,0.336) 40%, rgba(141,111,236,0.296) 44%, rgba(141,111,236,0.252) 48%, rgba(141,111,236,0.208) 52%, rgba(141,111,236,0.164) 56%, rgba(141,111,236,0.125) 60%, rgba(141,111,236,0.090) 64%, rgba(141,111,236,0.062) 68%, rgba(141,111,236,0.041) 72%, rgba(141,111,236,0.025) 76%, rgba(141,111,236,0.015) 80%, rgba(141,111,236,0.008) 84%, rgba(141,111,236,0.004) 88%, rgba(141,111,236,0.002) 92%, rgba(141,111,236,0.001) 96%, rgba(141,111,236,0.000) 100%); }
 .dl-in > *:not(.glow) { position: relative; }
 .dl-icon { width: 88px; height: 88px; }
 .download h2 { margin: 18px 0 12px; }
