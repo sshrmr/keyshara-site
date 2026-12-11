@@ -146,5 +146,19 @@
   "macMockTrash": "ወደ መጣያ አንቀሳቅስ",
   "macMockSecurity": "ደህንነት",
   "macMockBlocked": "Macዎን ለመጠበቅ «Keyshara» ታግዷል።",
-  "macMockOpenAnyway": "ለማንኛውም ክፈት"
+  "macMockOpenAnyway": "ለማንኛውም ክፈት",
+  "iosSub": "በSideloadly",
+  "iosTitle": "በiPhone ላይ ይጫኑ",
+  "iosLead": "Keyshara በApp Store ውስጥ እስኪገኝ ድረስ፣ በነጻው Sideloadly ፕሮግራም ከኮምፒውተር ሊጭኑት ይችላሉ። የiPhone ገመድዎ ያስፈልግዎታል።",
+  "iosGroupPc": "በኮምፒውተርዎ ላይ",
+  "iosStep1": "Sideloadlyን ለWindows ወይም Mac እና የKeyshara ፋይሉን ያውርዱ።",
+  "iosBtnIpa": "የKeyshara ፋይል",
+  "iosStep2": "iPhoneዎን በገመድ ያገናኙ፣ ፋይሉን ወደ Sideloadly ይጎትቱ፣ Apple IDዎን ያስገቡ እና Start የሚለውን ጠቅ ያድርጉ።",
+  "iosGroupPhone": "በiPhoneዎ ላይ",
+  "iosStep3": "ቅንብሮች → ግላዊነት እና ደህንነት → የገንቢ ሁነታ → ያብሩ። iPhone እንደገና ይጀምራል።",
+  "iosStep4": "ቅንብሮች → አጠቃላይ → VPN እና የመሣሪያ አስተዳደር → የእርስዎ Apple ID → «እመን»።",
+  "iosNote": "ከ7 ቀናት በኋላ መተግበሪያው መከፈት ያቆማል፦ በተመሳሳይ መንገድ እንደገና ይጫኑት፣ ጽሑፎችዎ ይቀመጣሉ። የApple ID የይለፍ ቃልዎ የሚገባው በSideloadly ውስጥ ብቻ ነው።",
+  "iosMockDevMode": "የገንቢ ሁነታ",
+  "iosMockTrustQ": "ይህን ገንቢ ያምናሉ?",
+  "iosMockTrust": "እመን"
 }

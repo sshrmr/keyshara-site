@@ -144,5 +144,19 @@
   "macMockTrash": "ট্ৰেশলৈ নিয়ক",
   "macMockSecurity": "সুৰক্ষা",
   "macMockBlocked": "আপোনাৰ Mac সুৰক্ষিত ৰাখিবলৈ “Keyshara” অৱৰোধ কৰা হৈছে।",
-  "macMockOpenAnyway": "তথাপি খোলক"
+  "macMockOpenAnyway": "তথাপি খোলক",
+  "iosSub": "Sideloadlyৰ জৰিয়তে",
+  "iosTitle": "iPhoneত ইনষ্টল কৰক",
+  "iosLead": "Keyshara App Storeত নহালৈকে, আপুনি বিনামূলীয়া Sideloadly প্ৰগ্ৰামৰ সহায়ত কম্পিউটাৰৰ পৰা ইয়াক ইনষ্টল কৰিব পাৰে। আপোনাক iPhoneৰ কেবলৰ প্ৰয়োজন হ’ব।",
+  "iosGroupPc": "আপোনাৰ কম্পিউটাৰত",
+  "iosStep1": "Windows বা Macৰ বাবে Sideloadly আৰু Keyshara ফাইলটো ডাউনল’ড কৰক।",
+  "iosBtnIpa": "Keyshara ফাইল",
+  "iosStep2": "কেবলেৰে iPhone সংযোগ কৰক, ফাইলটো Sideloadlyলৈ টানি আনক, আপোনাৰ Apple ID দিয়ক আৰু Start ক্লিক কৰক।",
+  "iosGroupPhone": "আপোনাৰ iPhoneত",
+  "iosStep3": "ছেটিংছ → গোপনীয়তা আৰু সুৰক্ষা → ডেভেলপাৰ ম’ড → অন কৰক। iPhone পুনৰ আৰম্ভ হ’ব।",
+  "iosStep4": "ছেটিংছ → সাধাৰণ → VPN আৰু ডিভাইচ পৰিচালনা → আপোনাৰ Apple ID → “বিশ্বাস কৰক”।",
+  "iosNote": "৭ দিনৰ পিছত এপটো খোল নাখায়: একেদৰে পুনৰ ইনষ্টল কৰক, আপোনাৰ পাঠবোৰ থাকি যাব। আপোনাৰ Apple IDৰ পাছৱৰ্ড কেৱল Sideloadlyত দিয়া হয়।",
+  "iosMockDevMode": "ডেভেলপাৰ ম’ড",
+  "iosMockTrustQ": "এই ডেভেলপাৰক বিশ্বাস কৰিবনে?",
+  "iosMockTrust": "বিশ্বাস কৰক"
 }

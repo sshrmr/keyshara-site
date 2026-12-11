@@ -151,5 +151,19 @@
   "macMockTrash": "Afindra any amin’ny Fanariam-pako",
   "macMockSecurity": "Fiarovana",
   "macMockBlocked": "Nosakanana ny “Keyshara” mba hiarovana ny Mac-nao.",
-  "macMockOpenAnyway": "Sokafy ihany"
+  "macMockOpenAnyway": "Sokafy ihany",
+  "iosSub": "amin’ny Sideloadly",
+  "iosTitle": "Apetraho amin’ny iPhone",
+  "iosLead": "Mandra-pahatongan’i Keyshara ao amin’ny App Store, afaka mametraka azy avy amin’ny solosaina ianao amin’ny alalan’ny programa maimaim-poana Sideloadly. Mila ny tariby iPhone-nao ianao.",
+  "iosGroupPc": "Amin’ny solosainao",
+  "iosStep1": "Alaivo ny Sideloadly ho an’ny Windows na Mac sy ny rakitra Keyshara.",
+  "iosBtnIpa": "Rakitra Keyshara",
+  "iosStep2": "Ampifandraiso amin’ny tariby ny iPhone, tariho ao amin’ny Sideloadly ny rakitra, ampidiro ny Apple ID-nao ary tsindrio ny Start.",
+  "iosGroupPhone": "Amin’ny iPhone-nao",
+  "iosStep3": "Fikirana → Fiainana manokana sy Fiarovana → Fomba Mpamorona → alefaso. Hiverina hiantomboka ny iPhone.",
+  "iosStep4": "Fikirana → Ankapobeny → VPN sy Fitantanana fitaovana → ny Apple ID-nao → “Hatoky”.",
+  "iosNote": "Aorian’ny 7 andro dia tsy misokatra intsony ny app: apetraho indray amin’ny fomba mitovy, tsy ho very ny lahatsoratrao. Ao amin’ny Sideloadly ihany no ampidirana ny tenimiafin’ny Apple ID.",
+  "iosMockDevMode": "Fomba Mpamorona",
+  "iosMockTrustQ": "Hatoky ity mpamorona ity?",
+  "iosMockTrust": "Hatoky"
 }

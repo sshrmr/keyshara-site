@@ -130,5 +130,19 @@
   "macMockTrash": "အမှိုက်ပုံးသို့ ရွှေ့ရန်",
   "macMockSecurity": "လုံခြုံရေး",
   "macMockBlocked": "သင့် Mac ကို ကာကွယ်ရန် “Keyshara” ကို ပိတ်ဆို့ထားသည်။",
-  "macMockOpenAnyway": "မည်သို့ပင်ဖြစ်စေ ဖွင့်ရန်"
+  "macMockOpenAnyway": "မည်သို့ပင်ဖြစ်စေ ဖွင့်ရန်",
+  "iosSub": "Sideloadly ဖြင့်",
+  "iosTitle": "iPhone တွင် ထည့်သွင်းရန်",
+  "iosLead": "Keyshara ကို App Store တွင် မရရှိမချင်း အခမဲ့ Sideloadly ပရိုဂရမ်ဖြင့် ကွန်ပျူတာမှ ထည့်သွင်းနိုင်သည်။ သင့် iPhone ကြိုး လိုအပ်ပါမည်။",
+  "iosGroupPc": "ကွန်ပျူတာတွင်",
+  "iosStep1": "Windows သို့မဟုတ် Mac အတွက် Sideloadly နှင့် Keyshara ဖိုင်ကို ဒေါင်းလုဒ်လုပ်ပါ။",
+  "iosBtnIpa": "Keyshara ဖိုင်",
+  "iosStep2": "iPhone ကို ကြိုးဖြင့် ချိတ်ဆက်ပါ၊ ဖိုင်ကို Sideloadly ထဲသို့ ဆွဲထည့်ပါ၊ သင့် Apple ID ကို ထည့်ပြီး Start ကို နှိပ်ပါ။",
+  "iosGroupPhone": "iPhone တွင်",
+  "iosStep3": "ဆက်တင်များ → ကိုယ်ရေးအချက်အလက်နှင့် လုံခြုံရေး → ဆော့ဖ်ဝဲရေးသူမုဒ် → ဖွင့်ပါ။ iPhone ပြန်စပါမည်။",
+  "iosStep4": "ဆက်တင်များ → အထွေထွေ → VPN နှင့် စက်ပစ္စည်း စီမံခန့်ခွဲမှု → သင့် Apple ID → “ယုံကြည်ရန်”။",
+  "iosNote": "၇ ရက်ကြာပြီးနောက် အက်ပ် မပွင့်တော့ပါ- ထိုနည်းအတိုင်း ပြန်ထည့်သွင်းပါ၊ သင့်စာများ ကျန်ရှိနေပါမည်။ Apple ID စကားဝှက်ကို Sideloadly တွင်သာ ထည့်ပါသည်။",
+  "iosMockDevMode": "ဆော့ဖ်ဝဲရေးသူမုဒ်",
+  "iosMockTrustQ": "ဤဆော့ဖ်ဝဲရေးသူကို ယုံကြည်မလား။",
+  "iosMockTrust": "ယုံကြည်ရန်"
 }

@@ -145,5 +145,19 @@
   "macMockTrash": "Teisalda prügikasti",
   "macMockSecurity": "Turvalisus",
   "macMockBlocked": "„Keyshara“ blokeeriti teie Maci kaitsmiseks.",
-  "macMockOpenAnyway": "Ava siiski"
+  "macMockOpenAnyway": "Ava siiski",
+  "iosSub": "Sideloadlyga",
+  "iosTitle": "Installi iPhone’i",
+  "iosLead": "Kuni Keyshara pole App Store’is, saate selle arvutist installida tasuta programmiga Sideloadly. Vajate oma iPhone’i kaablit.",
+  "iosGroupPc": "Arvutis",
+  "iosStep1": "Laadige alla Sideloadly Windowsile või Macile ja Keyshara fail.",
+  "iosBtnIpa": "Keyshara fail",
+  "iosStep2": "Ühendage iPhone kaabliga, lohistage fail Sideloadlysse, sisestage oma Apple ID ja klõpsake Start.",
+  "iosGroupPhone": "iPhone’is",
+  "iosStep3": "Seaded → Privaatsus ja turvalisus → Arendajarežiim → lülitage sisse. iPhone taaskäivitub.",
+  "iosStep4": "Seaded → Üldine → VPN ja seadmehaldus → teie Apple ID → „Usalda“.",
+  "iosNote": "7 päeva pärast rakendus enam ei avane: installige see samamoodi uuesti, teie tekstid jäävad alles. Apple ID parooli sisestate ainult Sideloadlysse.",
+  "iosMockDevMode": "Arendajarežiim",
+  "iosMockTrustQ": "Kas usaldada seda arendajat?",
+  "iosMockTrust": "Usalda"
 }

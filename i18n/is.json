@@ -150,5 +150,19 @@
   "macMockTrash": "Færa í ruslið",
   "macMockSecurity": "Öryggi",
   "macMockBlocked": "„Keyshara“ var lokað til að vernda Mac-tölvuna þína.",
-  "macMockOpenAnyway": "Opna samt"
+  "macMockOpenAnyway": "Opna samt",
+  "iosSub": "með Sideloadly",
+  "iosTitle": "Setja upp á iPhone",
+  "iosLead": "Þar til Keyshara er komið í App Store geturðu sett það upp úr tölvu með ókeypis forritinu Sideloadly. Þú þarft iPhone-snúruna þína.",
+  "iosGroupPc": "Í tölvunni",
+  "iosStep1": "Sæktu Sideloadly fyrir Windows eða Mac og Keyshara-skrána.",
+  "iosBtnIpa": "Keyshara-skrá",
+  "iosStep2": "Tengdu iPhone með snúru, dragðu skrána inn í Sideloadly, sláðu inn Apple ID og smelltu á Start.",
+  "iosGroupPhone": "Í iPhone",
+  "iosStep3": "Stillingar → Persónuvernd og öryggi → Forritarahamur → kveikja. iPhone endurræsist.",
+  "iosStep4": "Stillingar → Almennt → VPN og tækjastjórnun → Apple ID þitt → „Treysta“.",
+  "iosNote": "Eftir 7 daga hættir appið að opnast: settu það aftur upp á sama hátt, textarnir þínir haldast. Lykilorð Apple ID er aðeins slegið inn í Sideloadly.",
+  "iosMockDevMode": "Forritarahamur",
+  "iosMockTrustQ": "Treysta þessum forritara?",
+  "iosMockTrust": "Treysta"
 }

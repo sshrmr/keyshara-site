@@ -141,5 +141,19 @@
   "macMockTrash": "குப்பைக்கு நகர்த்து",
   "macMockSecurity": "பாதுகாப்பு",
   "macMockBlocked": "உங்கள் Mac-ஐப் பாதுகாக்க “Keyshara” தடுக்கப்பட்டது.",
-  "macMockOpenAnyway": "எப்படியும் திற"
+  "macMockOpenAnyway": "எப்படியும் திற",
+  "iosSub": "Sideloadly மூலம்",
+  "iosTitle": "iPhone-இல் நிறுவுக",
+  "iosLead": "Keyshara App Store-இல் வரும் வரை, இலவச Sideloadly நிரல் மூலம் கணினியிலிருந்து இதை நிறுவலாம். உங்கள் iPhone கேபிள் தேவைப்படும்.",
+  "iosGroupPc": "உங்கள் கணினியில்",
+  "iosStep1": "Windows அல்லது Mac-க்கான Sideloadly-ஐயும் Keyshara கோப்பையும் பதிவிறக்குங்கள்.",
+  "iosBtnIpa": "Keyshara கோப்பு",
+  "iosStep2": "iPhone-ஐ கேபிள் மூலம் இணைத்து, கோப்பை Sideloadly-க்கு இழுத்து, உங்கள் Apple ID-ஐ உள்ளிட்டு Start-ஐக் கிளிக் செய்யுங்கள்.",
+  "iosGroupPhone": "உங்கள் iPhone-இல்",
+  "iosStep3": "அமைப்புகள் → தனியுரிமை & பாதுகாப்பு → டெவலப்பர் பயன்முறை → இயக்குங்கள். iPhone மீண்டும் தொடங்கும்.",
+  "iosStep4": "அமைப்புகள் → பொது → VPN & சாதன நிர்வாகம் → உங்கள் Apple ID → “நம்பு”.",
+  "iosNote": "7 நாட்களுக்குப் பிறகு ஆப் திறக்காது: அதே முறையில் மீண்டும் நிறுவுங்கள், உங்கள் உரைகள் அப்படியே இருக்கும். Apple ID கடவுச்சொல் Sideloadly-இல் மட்டுமே உள்ளிடப்படும்.",
+  "iosMockDevMode": "டெவலப்பர் பயன்முறை",
+  "iosMockTrustQ": "இந்த டெவலப்பரை நம்பவா?",
+  "iosMockTrust": "நம்பு"
 }

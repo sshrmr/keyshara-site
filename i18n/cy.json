@@ -155,5 +155,19 @@
   "macMockTrash": "Symud i’r Bin Sbwriel",
   "macMockSecurity": "Diogelwch",
   "macMockBlocked": "Cafodd “Keyshara” ei rwystro i ddiogelu eich Mac.",
-  "macMockOpenAnyway": "Agor Beth Bynnag"
+  "macMockOpenAnyway": "Agor Beth Bynnag",
+  "iosSub": "drwy Sideloadly",
+  "iosTitle": "Gosod ar iPhone",
+  "iosLead": "Nes bod Keyshara yn yr App Store, gallwch ei gosod o gyfrifiadur gyda’r rhaglen Sideloadly am ddim. Bydd angen cebl eich iPhone arnoch.",
+  "iosGroupPc": "Ar eich cyfrifiadur",
+  "iosStep1": "Lawrlwythwch Sideloadly ar gyfer Windows neu Mac a ffeil Keyshara.",
+  "iosBtnIpa": "Ffeil Keyshara",
+  "iosStep2": "Cysylltwch eich iPhone â chebl, llusgwch y ffeil i Sideloadly, rhowch eich Apple ID a chliciwch Start.",
+  "iosGroupPhone": "Ar eich iPhone",
+  "iosStep3": "Gosodiadau → Preifatrwydd a Diogelwch → Modd Datblygwr → trowch ymlaen. Bydd yr iPhone yn ailgychwyn.",
+  "iosStep4": "Gosodiadau → Cyffredinol → VPN a Rheoli Dyfeisiau → eich Apple ID → “Ymddiried”.",
+  "iosNote": "Ar ôl 7 diwrnod mae’r ap yn peidio ag agor: gosodwch ef eto yn yr un ffordd, mae eich testunau’n aros. Dim ond yn Sideloadly y rhoddir cyfrinair eich Apple ID.",
+  "iosMockDevMode": "Modd Datblygwr",
+  "iosMockTrustQ": "Ymddiried yn y datblygwr hwn?",
+  "iosMockTrust": "Ymddiried"
 }

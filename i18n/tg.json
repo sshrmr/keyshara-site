@@ -146,5 +146,19 @@
   "macMockTrash": "Ба сабад гузоштан",
   "macMockSecurity": "Амният",
   "macMockBlocked": "«Keyshara» барои ҳифзи Mac-и шумо баста шуд.",
-  "macMockOpenAnyway": "Ба ҳар ҳол кушодан"
+  "macMockOpenAnyway": "Ба ҳар ҳол кушодан",
+  "iosSub": "бо Sideloadly",
+  "iosTitle": "Насб дар iPhone",
+  "iosLead": "То даме ки Keyshara дар App Store нест, шумо метавонед онро аз компютер бо барномаи ройгони Sideloadly насб кунед. Ба шумо кабели iPhone лозим мешавад.",
+  "iosGroupPc": "Дар компютер",
+  "iosStep1": "Sideloadly-ро барои Windows ё Mac ва файли Keyshara-ро боргирӣ кунед.",
+  "iosBtnIpa": "Файли Keyshara",
+  "iosStep2": "iPhone-ро бо кабел пайваст кунед, файлро ба Sideloadly кашед, Apple ID-и худро ворид кунед ва Start-ро пахш кунед.",
+  "iosGroupPhone": "Дар iPhone",
+  "iosStep3": "Танзимот → Махфият ва амният → Реҷаи таҳиягар → фаъол кунед. iPhone аз нав оғоз мешавад.",
+  "iosStep4": "Танзимот → Умумӣ → VPN ва идоракунии дастгоҳ → Apple ID-и шумо → «Бовар кардан».",
+  "iosNote": "Пас аз 7 рӯз барнома дигар кушода намешавад: онро ҳамин тавр аз нав насб кунед, матнҳои шумо боқӣ мемонанд. Пароли Apple ID танҳо дар Sideloadly ворид карда мешавад.",
+  "iosMockDevMode": "Реҷаи таҳиягар",
+  "iosMockTrustQ": "Ба ин таҳиягар бовар мекунед?",
+  "iosMockTrust": "Бовар кардан"
 }

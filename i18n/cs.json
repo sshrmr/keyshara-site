@@ -159,5 +159,19 @@
   "macMockTrash": "Přesunout do koše",
   "macMockSecurity": "Zabezpečení",
   "macMockBlocked": "„Keyshara“ byla zablokována, aby byl váš Mac chráněn.",
-  "macMockOpenAnyway": "Přesto otevřít"
+  "macMockOpenAnyway": "Přesto otevřít",
+  "iosSub": "přes Sideloadly",
+  "iosTitle": "Instalace na iPhone",
+  "iosLead": "Dokud Keyshara není v App Storu, můžete ji nainstalovat z počítače pomocí bezplatného programu Sideloadly. Budete potřebovat kabel k iPhonu.",
+  "iosGroupPc": "Na počítači",
+  "iosStep1": "Stáhněte si Sideloadly pro Windows nebo Mac a soubor Keyshara.",
+  "iosBtnIpa": "Soubor Keyshara",
+  "iosStep2": "Připojte iPhone kabelem, přetáhněte soubor do Sideloadly, zadejte své Apple ID a klikněte na Start.",
+  "iosGroupPhone": "Na iPhonu",
+  "iosStep3": "Nastavení → Soukromí a zabezpečení → Režim pro vývojáře → zapněte. iPhone se restartuje.",
+  "iosStep4": "Nastavení → Obecné → VPN a správa zařízení → vaše Apple ID → „Důvěřovat“.",
+  "iosNote": "Po 7 dnech se aplikace přestane otevírat: nainstalujte ji znovu stejným způsobem, vaše texty zůstanou. Heslo k Apple ID zadáváte pouze v Sideloadly.",
+  "iosMockDevMode": "Režim pro vývojáře",
+  "iosMockTrustQ": "Důvěřovat tomuto vývojáři?",
+  "iosMockTrust": "Důvěřovat"
 }

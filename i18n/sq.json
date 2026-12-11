@@ -151,5 +151,19 @@
   "macMockTrash": "Zhvendose te koshi",
   "macMockSecurity": "Siguria",
   "macMockBlocked": "“Keyshara” u bllokua për të mbrojtur Mac-un tuaj.",
-  "macMockOpenAnyway": "Hape gjithsesi"
+  "macMockOpenAnyway": "Hape gjithsesi",
+  "iosSub": "me Sideloadly",
+  "iosTitle": "Instalo në iPhone",
+  "iosLead": "Derisa Keyshara të jetë në App Store, mund ta instaloni nga një kompjuter me programin falas Sideloadly. Do t’ju duhet kablloja e iPhone.",
+  "iosGroupPc": "Në kompjuter",
+  "iosStep1": "Shkarkoni Sideloadly për Windows ose Mac dhe skedarin e Keyshara.",
+  "iosBtnIpa": "Skedari Keyshara",
+  "iosStep2": "Lidheni iPhone me kabllo, tërhiqni skedarin në Sideloadly, futni Apple ID-në tuaj dhe klikoni Start.",
+  "iosGroupPhone": "Në iPhone",
+  "iosStep3": "Cilësimet → Privatësia dhe siguria → Modaliteti i zhvilluesit → aktivizojeni. iPhone do të riniset.",
+  "iosStep4": "Cilësimet → Të përgjithshme → VPN-ja dhe menaxhimi i pajisjes → Apple ID-ja juaj → “Beso”.",
+  "iosNote": "Pas 7 ditësh aplikacioni nuk hapet më: instalojeni përsëri në të njëjtën mënyrë, tekstet tuaja mbeten. Fjalëkalimi i Apple ID futet vetëm në Sideloadly.",
+  "iosMockDevMode": "Modaliteti i zhvilluesit",
+  "iosMockTrustQ": "Të besohet ky zhvillues?",
+  "iosMockTrust": "Beso"
 }

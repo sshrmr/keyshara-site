@@ -150,5 +150,19 @@
   "macMockTrash": "Siirrä roskakoriin",
   "macMockSecurity": "Suojaus",
   "macMockBlocked": "”Keyshara” estettiin Macin suojaamiseksi.",
-  "macMockOpenAnyway": "Avaa silti"
+  "macMockOpenAnyway": "Avaa silti",
+  "iosSub": "Sideloadlyllä",
+  "iosTitle": "Asenna iPhoneen",
+  "iosLead": "Kunnes Keyshara on App Storessa, voit asentaa sen tietokoneelta ilmaisella Sideloadly-ohjelmalla. Tarvitset iPhonen kaapelin.",
+  "iosGroupPc": "Tietokoneella",
+  "iosStep1": "Lataa Sideloadly Windowsille tai Macille sekä Keyshara-tiedosto.",
+  "iosBtnIpa": "Keyshara-tiedosto",
+  "iosStep2": "Liitä iPhone kaapelilla, vedä tiedosto Sideloadlyyn, anna Apple ID:si ja klikkaa Start.",
+  "iosGroupPhone": "iPhonella",
+  "iosStep3": "Asetukset → Tietosuoja ja suojaus → Kehittäjätila → laita päälle. iPhone käynnistyy uudelleen.",
+  "iosStep4": "Asetukset → Yleiset → VPN ja laitehallinta → Apple ID:si → ”Luota”.",
+  "iosNote": "7 päivän kuluttua appi lakkaa avautumasta: asenna se uudelleen samalla tavalla, tekstisi säilyvät. Apple ID:n salasana syötetään vain Sideloadlyyn.",
+  "iosMockDevMode": "Kehittäjätila",
+  "iosMockTrustQ": "Luotetaanko tähän kehittäjään?",
+  "iosMockTrust": "Luota"
 }

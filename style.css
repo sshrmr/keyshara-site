@@ -450,6 +450,28 @@ h1, h2, h3, p, .stats span, .stats b { overflow-wrap: break-word; }
 .mk-mac-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
 .mk-mac-row > span:first-child { flex: 1; min-width: 0; color: #4b4560; }
 
+/* iPhone через Sideloadly: ссылки на скачивание, окно Sideloadly, iOS. */
+.dl-links { display: flex; flex-wrap: wrap; gap: 8px; }
+.dl-link { display: inline-flex; align-items: center; gap: 6px; height: 36px; padding: 0 14px; border-radius: 999px; border: 1.5px solid var(--accent-2); color: inherit; font-weight: 600; font-size: 14px; text-decoration: none; }
+.dl-link svg { width: 16px; height: 16px; fill: currentColor; }
+.mk-sl { background: #2c2c2e; border: none; color: #f2f2f7; gap: 18px; }
+.mk-sl small { font-size: 10.5px; opacity: .85; }
+.mk-sl-top { display: flex; gap: 12px; align-items: stretch; }
+.mk-sl-file { position: relative; flex: none; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; width: 78px; padding: 6px 4px; border-radius: 4px; background: #48484a; }
+.mk-sl-file .mk-num { position: absolute; left: 4px; top: 4px; }
+.mk-sl-doc { padding: 3px 6px; border-radius: 4px; background: #111; color: #fff; font-size: 11px; font-weight: 800; }
+.mk-sl-side { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.mk-sl-top { padding-right: 4px; }
+.mk-sl-field { position: relative; display: flex; align-items: center; gap: 6px; padding: 4px 8px; border-radius: 5px; background: #1c1c1e; border: 1px solid #5a5a5e; color: #d1d1d6; white-space: nowrap; }
+.mk-sl-start { position: relative; display: flex; align-items: center; justify-content: center; gap: 6px; padding: 5px; border-radius: 5px; background: #5a5a5e; color: #fff; font-weight: 600; }
+.mk-sl .hit::after { border-color: #c9b8ff; }
+.mk-sw-ios { background: #34c759; }
+.mk-ios-alert { position: relative; align-items: center; text-align: center; gap: 6px; background: #f1eff5; }
+.mk-ios-alert .ln { align-self: center; }
+.mk-ios-btns { position: relative; display: flex; justify-content: space-around; align-self: stretch; padding-top: 6px; border-top: 1px solid #d9d6e3; color: #0a7aff; }
+.mk-ios-btns .hit { padding: 2px 8px; font-weight: 600; color: #e5484d; }
+.mk-ios-btns .cur { right: 14%; bottom: -14px; }
+
 /* Обводка «нажать сюда» — рамкой со скруглёнными углами (outline повторяет
    углы самой кнопки, у «▾» и «Подробнее» они острые). */
 .mock .hit { position: relative; }
@@ -501,6 +523,8 @@ body.top { background: #2b1d63; }
   .dl-cols { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto auto auto 1fr; align-items: start; }
   .dl-cols > :first-child { grid-row: span 4; }
   .dl-cols .dl-ok { justify-self: center; }
+  /* iPhone: обе колонки одной высоты — «Понятно» по центру окна, под ними. */
+  #iosModal .dl-cols .dl-ok { grid-column: 1 / -1; }
   .dl-cols .dl-note { margin: 0 4px; }
   /* Android: второй блок выше — он справа во всю высоту, пояснение и кнопка слева под первым. */
   #apkModal .dl-cols > :first-child { grid-row: auto; }
@@ -515,15 +539,23 @@ body.top { background: #2b1d63; }
   .dl .mock.mk-edge { padding-bottom: 72px; }
   .dl .mock.mk-confirm { padding-bottom: 44px; }
   .dl-ok { height: 38px; }
-  .dl .mk-confirm .ln, .dl .mk-and .ln { display: none; }
+  .dl .mk-confirm .ln, .dl .mk-and .ln, .dl .mk-ios-alert .ln { display: none; }
+  .dl-link { height: 32px; }
+  .dl-cols { gap: 8px; }
+  .dl-ok { margin-top: 0; }
+  .dl .mk-sl { gap: 16px; }
+  .dl .mk-sl-side { gap: 1px; }
+  .dl .mk-sl-field { padding: 3px 8px; }
+  #iosModal .dl-note { font-size: 12.5px; line-height: 1.4; }
+  .dl .mk-sl-side { gap: 2px; }
   .dl .sheet-head { padding-top: 0; padding-bottom: 4px; }
-  #dlModal, #apkModal, #macModal { padding: 6px 20px; }
+  #dlModal, #apkModal, #macModal, #iosModal { padding: 6px 20px; }
   .sheet.dl { max-height: calc(100vh - 12px); }
 }
 /* Телефон: окно выше, текст и картинки мельче — чтобы было видно, что ниже
    есть второй блок «При запуске». */
 @media (max-width: 859px) {
-  #dlModal, #apkModal, #macModal { padding: 10px 12px; }
+  #dlModal, #apkModal, #macModal, #iosModal { padding: 10px 12px; }
   .sheet.dl { max-height: calc(100vh - 20px); max-height: calc(100dvh - 20px); gap: 10px; padding: 10px 14px 14px; }
   .dl .sheet-head { padding-bottom: 2px; font-size: 17px; }
   .dl-lead { font-size: 13.5px; line-height: 1.45; }
@@ -532,6 +564,7 @@ body.top { background: #2b1d63; }
   .dl-gh { font-size: 12px; }
   .dl-group > p { font-size: 14px; line-height: 1.45; }
   .dl .mock { font-size: 11.5px; padding: 10px 11px; gap: 6px; }
+  .dl .mock.mk-sl { gap: 18px; }
   .dl .mock.mk-edge { padding-bottom: 68px; }
   .dl .mock.mk-confirm { padding-bottom: 44px; }
   .dl .mk-menu { min-width: 112px; }

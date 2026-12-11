@@ -148,5 +148,19 @@
   "macMockTrash": "Çöp Sepetine Taşı",
   "macMockSecurity": "Güvenlik",
   "macMockBlocked": "Mac’inizi korumak için “Keyshara” engellendi.",
-  "macMockOpenAnyway": "Yine de Aç"
+  "macMockOpenAnyway": "Yine de Aç",
+  "iosSub": "Sideloadly ile",
+  "iosTitle": "iPhone’a yükleyin",
+  "iosLead": "Keyshara App Store’da olana kadar, ücretsiz Sideloadly programıyla bilgisayardan yükleyebilirsiniz. iPhone kablonuza ihtiyacınız olacak.",
+  "iosGroupPc": "Bilgisayarda",
+  "iosStep1": "Windows veya Mac için Sideloadly’yi ve Keyshara dosyasını indirin.",
+  "iosBtnIpa": "Keyshara dosyası",
+  "iosStep2": "iPhone’u kabloyla bağlayın, dosyayı Sideloadly’ye sürükleyin, Apple ID’nizi girin ve Start’a tıklayın.",
+  "iosGroupPhone": "iPhone’da",
+  "iosStep3": "Ayarlar → Gizlilik ve Güvenlik → Geliştirici Modu → açın. iPhone yeniden başlatılır.",
+  "iosStep4": "Ayarlar → Genel → VPN ve Aygıt Yönetimi → Apple ID’niz → “Güven”.",
+  "iosNote": "7 gün sonra uygulama açılmaz: aynı şekilde yeniden yükleyin, metinleriniz kalır. Apple ID parolanız yalnızca Sideloadly’ye girilir.",
+  "iosMockDevMode": "Geliştirici Modu",
+  "iosMockTrustQ": "Bu geliştiriciye güvenilsin mi?",
+  "iosMockTrust": "Güven"
 }

@@ -18,7 +18,9 @@ const RTL = new Set(['ar', 'he', 'fa', 'ur', 'ps', 'sd', 'yi', 'ug']);
 // всегда отдаёт последнюю версию и сразу начинает скачивание.
 const FILES = 'https://github.com/sshrmr/keyshara-site/releases/latest/download/';
 const STORES = [
-  { icon: 'i-apple', top: 'downloadOn', name: 'iOS', url: null },
+  // iPhone — пока через Sideloadly: кнопка не качает файл, а открывает
+  // инструкцию #iosModal (там ссылки на Sideloadly и Keyshara.ipa).
+  { icon: 'i-apple', top: null, name: 'iOS', subKey: 'iosSub', url: null, open: 'iosModal' },
   // Mac — файл .dmg с сайта (без App Store), после нажатия — подсказка #macModal.
   { icon: 'i-apple', top: null, name: 'macOS', sub: '.dmg', url: FILES + 'Keyshara.dmg', hint: 'macModal' },
 ];
@@ -55,15 +57,16 @@ async function load(code) {
 }
 
 function storeButton(b) {
-  const a = document.createElement(b.url ? 'a' : 'div');
-  a.className = 'store' + (b.url ? '' : ' soon');
+  const a = document.createElement(b.url ? 'a' : b.open ? 'button' : 'div');
+  a.className = 'store' + (b.url || b.open ? '' : ' soon');
+  if (b.open) { a.type = 'button'; a.addEventListener('click', () => { $('#' + b.open).hidden = false; }); }
   if (b.url) a.href = b.url;
   // Подпись («Скоро», .apk, .exe) — под названием системы. Над ним — только
   // «Загрузите в» у кнопок магазинов, когда появится ссылка.
   const above = b.url && b.top;
   a.innerHTML = `<svg><use href="#${b.icon}"/></svg><span>${above ? '<small></small><b></b>' : '<b></b><small></small>'}</span>`;
   // Пока ссылки нет — вместо «Загрузите в» пишем «Скоро».
-  a.querySelector('small').textContent = !b.url ? T.soon : b.top ? T[b.top] : b.sub;
+  a.querySelector('small').textContent = b.subKey ? T[b.subKey] : !b.url ? T.soon : b.top ? T[b.top] : b.sub;
   a.querySelector('b').textContent = b.name;
   // Файл скачивается как обычно, а поверх страницы — подсказка.
   if (b.url && b.hint) a.addEventListener('click', () => setTimeout(() => { $('#' + b.hint).hidden = false; }, 400));
@@ -312,8 +315,8 @@ $('#langBtn2').onclick = openLanguages;
 $('#langClose').onclick = closeLanguages;
 $('#langModal').onclick = (e) => { if (e.target.id === 'langModal') closeLanguages(); };
 $('#langSearch').oninput = (e) => fillLanguages(e.target.value);
-const closeDl = () => { $('#dlModal').hidden = true; $('#apkModal').hidden = true; $('#macModal').hidden = true; };
-for (const id of ['dl', 'apk', 'mac']) {
+const closeDl = () => { $('#dlModal').hidden = true; $('#apkModal').hidden = true; $('#macModal').hidden = true; $('#iosModal').hidden = true; };
+for (const id of ['dl', 'apk', 'mac', 'ios']) {
   $(`#${id}Close`).onclick = closeDl;
   $(`#${id}Ok`).onclick = closeDl;
   $(`#${id}Modal`).onclick = (e) => { if (e.target.id === `${id}Modal`) closeDl(); };

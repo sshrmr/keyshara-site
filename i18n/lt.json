@@ -151,5 +151,19 @@
   "macMockTrash": "Perkelti į šiukšliadėžę",
   "macMockSecurity": "Sauga",
   "macMockBlocked": "„Keyshara“ užblokuota, kad būtų apsaugotas jūsų Mac.",
-  "macMockOpenAnyway": "Vis tiek atidaryti"
+  "macMockOpenAnyway": "Vis tiek atidaryti",
+  "iosSub": "per Sideloadly",
+  "iosTitle": "Įdiegti iPhone",
+  "iosLead": "Kol Keyshara nėra App Store, ją galite įdiegti iš kompiuterio nemokama programa Sideloadly. Jums reikės iPhone laido.",
+  "iosGroupPc": "Kompiuteryje",
+  "iosStep1": "Atsisiųskite Sideloadly, skirtą Windows arba Mac, ir Keyshara failą.",
+  "iosBtnIpa": "Keyshara failas",
+  "iosStep2": "Prijunkite iPhone laidu, nutempkite failą į Sideloadly, įveskite savo Apple ID ir spustelėkite Start.",
+  "iosGroupPhone": "iPhone",
+  "iosStep3": "Nustatymai → Privatumas ir sauga → Kūrėjo režimas → įjunkite. iPhone bus paleistas iš naujo.",
+  "iosStep4": "Nustatymai → Bendrieji → VPN ir įrenginio valdymas → jūsų Apple ID → „Pasitikėti“.",
+  "iosNote": "Po 7 dienų programa nebeatsidaro: įdiekite ją iš naujo tuo pačiu būdu, jūsų tekstai išliks. Apple ID slaptažodis įvedamas tik Sideloadly.",
+  "iosMockDevMode": "Kūrėjo režimas",
+  "iosMockTrustQ": "Pasitikėti šiuo kūrėju?",
+  "iosMockTrust": "Pasitikėti"
 }

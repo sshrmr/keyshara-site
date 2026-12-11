@@ -147,5 +147,19 @@
   "macMockTrash": "Savatga koʻchirish",
   "macMockSecurity": "Xavfsizlik",
   "macMockBlocked": "“Keyshara” Mac’ingizni himoya qilish uchun bloklandi.",
-  "macMockOpenAnyway": "Baribir ochish"
+  "macMockOpenAnyway": "Baribir ochish",
+  "iosSub": "Sideloadly orqali",
+  "iosTitle": "iPhone’ga o‘rnatish",
+  "iosLead": "Keyshara App Store’da paydo bo‘lguncha, uni bepul Sideloadly dasturi yordamida kompyuterdan o‘rnatishingiz mumkin. Sizga iPhone kabeli kerak bo‘ladi.",
+  "iosGroupPc": "Kompyuterda",
+  "iosStep1": "Windows yoki Mac uchun Sideloadly’ni va Keyshara faylini yuklab oling.",
+  "iosBtnIpa": "Keyshara fayli",
+  "iosStep2": "iPhone’ni kabel bilan ulang, faylni Sideloadly’ga sudrang, Apple ID’ingizni kiriting va Start tugmasini bosing.",
+  "iosGroupPhone": "iPhone’da",
+  "iosStep3": "Sozlamalar → Maxfiylik va xavfsizlik → Dasturchi rejimi → yoqing. iPhone qayta ishga tushadi.",
+  "iosStep4": "Sozlamalar → Asosiy → VPN va qurilma boshqaruvi → Apple ID’ingiz → “Ishonish”.",
+  "iosNote": "7 kundan keyin ilova ochilmay qoladi: uni xuddi shunday qayta o‘rnating, matnlaringiz saqlanib qoladi. Apple ID paroli faqat Sideloadly’da kiritiladi.",
+  "iosMockDevMode": "Dasturchi rejimi",
+  "iosMockTrustQ": "Bu dasturchiga ishonasizmi?",
+  "iosMockTrust": "Ishonish"
 }

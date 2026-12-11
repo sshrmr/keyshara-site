@@ -151,5 +151,19 @@
   "macMockTrash": "කුණු බඳුනට ගෙන යන්න",
   "macMockSecurity": "ආරක්ෂාව",
   "macMockBlocked": "ඔබේ Mac ආරක්ෂා කිරීමට “Keyshara” අවහිර කරන ලදී.",
-  "macMockOpenAnyway": "කෙසේ වෙතත් විවෘත කරන්න"
+  "macMockOpenAnyway": "කෙසේ වෙතත් විවෘත කරන්න",
+  "iosSub": "Sideloadly හරහා",
+  "iosTitle": "iPhone හි ස්ථාපනය කරන්න",
+  "iosLead": "Keyshara App Store හි ලැබෙන තුරු, නොමිලේ ලැබෙන Sideloadly වැඩසටහනෙන් පරිගණකයකින් එය ස්ථාපනය කළ හැක. ඔබට iPhone කේබලය අවශ්‍ය වේ.",
+  "iosGroupPc": "ඔබේ පරිගණකයේ",
+  "iosStep1": "Windows හෝ Mac සඳහා Sideloadly සහ Keyshara ගොනුව බාගන්න.",
+  "iosBtnIpa": "Keyshara ගොනුව",
+  "iosStep2": "කේබලයකින් iPhone සම්බන්ධ කරන්න, ගොනුව Sideloadly වෙත ඇදගෙන යන්න, ඔබේ Apple ID ඇතුළත් කර Start ක්ලික් කරන්න.",
+  "iosGroupPhone": "ඔබේ iPhone හි",
+  "iosStep3": "සැකසීම් → පෞද්ගලිකත්වය සහ ආරක්ෂාව → සංවර්ධක ප්‍රකාරය → ක්‍රියාත්මක කරන්න. iPhone නැවත ආරම්භ වේ.",
+  "iosStep4": "සැකසීම් → සාමාන්‍ය → VPN සහ උපාංග කළමනාකරණය → ඔබේ Apple ID → “විශ්වාස කරන්න”.",
+  "iosNote": "දින 7කට පසු යෙදුම විවෘත නොවේ: එලෙසම නැවත ස්ථාපනය කරන්න, ඔබේ පාඨ රැඳී පවතී. Apple ID මුරපදය ඇතුළත් කරන්නේ Sideloadly හි පමණි.",
+  "iosMockDevMode": "සංවර්ධක ප්‍රකාරය",
+  "iosMockTrustQ": "මෙම සංවර්ධකයා විශ්වාස කරන්නද?",
+  "iosMockTrust": "විශ්වාස කරන්න"
 }

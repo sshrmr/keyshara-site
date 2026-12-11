@@ -155,5 +155,19 @@
   "macMockTrash": "Pindahkeun ka Tong Runtah",
   "macMockSecurity": "Kaamanan",
   "macMockBlocked": "“Keyshara” diblokir pikeun ngajagi Mac anjeun.",
-  "macMockOpenAnyway": "Tetep Buka"
+  "macMockOpenAnyway": "Tetep Buka",
+  "iosSub": "liwat Sideloadly",
+  "iosTitle": "Pasang dina iPhone",
+  "iosLead": "Dugi ka Keyshara aya di App Store, anjeun tiasa masangna tina komputer nganggo program gratis Sideloadly. Anjeun peryogi kabel iPhone.",
+  "iosGroupPc": "Dina komputer",
+  "iosStep1": "Unduh Sideloadly pikeun Windows atanapi Mac sareng file Keyshara.",
+  "iosBtnIpa": "File Keyshara",
+  "iosStep2": "Sambungkeun iPhone nganggo kabel, sered file ka Sideloadly, lebetkeun Apple ID anjeun teras klik Start.",
+  "iosGroupPhone": "Dina iPhone",
+  "iosStep3": "Setélan → Privasi & Kaamanan → Mode Pamekar → hurungkeun. iPhone bakal ngamimitian deui.",
+  "iosStep4": "Setélan → Umum → VPN & Manajemén Alat → Apple ID anjeun → “Percanten”.",
+  "iosNote": "Saatos 7 dinten aplikasi teu tiasa dibuka deui: pasang deui ku cara anu sami, téks anjeun tetep aya. Sandi Apple ID ngan ukur diasupkeun dina Sideloadly.",
+  "iosMockDevMode": "Mode Pamekar",
+  "iosMockTrustQ": "Percanten ka pamekar ieu?",
+  "iosMockTrust": "Percanten"
 }

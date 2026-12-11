@@ -149,5 +149,19 @@
   "macMockTrash": "Gbé lọ sí Ìdọ̀tí",
   "macMockSecurity": "Ààbò",
   "macMockBlocked": "A dí “Keyshara” láti dáàbò bo Mac rẹ.",
-  "macMockOpenAnyway": "Ṣí i Bákan náà"
+  "macMockOpenAnyway": "Ṣí i Bákan náà",
+  "iosSub": "pẹ̀lú Sideloadly",
+  "iosTitle": "Fi sórí iPhone",
+  "iosLead": "Títí Keyshara yóò fi wà nínú App Store, o lè fi í sórí láti kọ̀ǹpútà pẹ̀lú ètò ọ̀fẹ́ Sideloadly. Ìwọ yóò nílò okùn iPhone rẹ.",
+  "iosGroupPc": "Lórí kọ̀ǹpútà rẹ",
+  "iosStep1": "Ṣe ìgbàsílẹ̀ Sideloadly fún Windows tàbí Mac àti fáìlì Keyshara.",
+  "iosBtnIpa": "Fáìlì Keyshara",
+  "iosStep2": "So iPhone pọ̀ pẹ̀lú okùn, fa fáìlì sínú Sideloadly, tẹ Apple ID rẹ sí i, kí o sì tẹ Start.",
+  "iosGroupPhone": "Lórí iPhone rẹ",
+  "iosStep3": "Ètò → Àṣírí àti Ààbò → Ipò Olùgbéejáde → tan án. iPhone yóò tún bẹ̀rẹ̀.",
+  "iosStep4": "Ètò → Gbogbogbò → VPN àti Ìṣàkóso Ẹ̀rọ → Apple ID rẹ → “Gbẹ́kẹ̀lé”.",
+  "iosNote": "Lẹ́yìn ọjọ́ 7 áàpù kò ní ṣí mọ́: tún fi í sórí lọ́nà kan náà, àwọn ọ̀rọ̀ rẹ yóò wà. Inú Sideloadly nìkan ni a ti ń tẹ ọ̀rọ̀ aṣínà Apple ID.",
+  "iosMockDevMode": "Ipò Olùgbéejáde",
+  "iosMockTrustQ": "Gbẹ́kẹ̀lé olùgbéejáde yìí?",
+  "iosMockTrust": "Gbẹ́kẹ̀lé"
 }

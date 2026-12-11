@@ -143,5 +143,19 @@
   "macMockTrash": "Tya na Kitunga ya bosoto",
   "macMockSecurity": "Libateli",
   "macMockBlocked": "“Keyshara” ekangami mpo na kobatela Mac na yo.",
-  "macMockOpenAnyway": "Fungolá ata bongo"
+  "macMockOpenAnyway": "Fungolá ata bongo",
+  "iosSub": "na Sideloadly",
+  "iosTitle": "Kotya na iPhone",
+  "iosLead": "Tii Keyshara ekozala na App Store, okoki kotya yango uta na ordinatɛrɛ na programɛ ya ofele Sideloadly. Okozala na mposa ya nsinga ya iPhone na yo.",
+  "iosGroupPc": "Na ordinatɛrɛ na yo",
+  "iosStep1": "Kita Sideloadly mpo na Windows to Mac mpe fisyé ya Keyshara.",
+  "iosBtnIpa": "Fisyé ya Keyshara",
+  "iosStep2": "Kangisa iPhone na nsinga, benda fisyé na kati ya Sideloadly, koma Apple ID na yo mpe finá Start.",
+  "iosGroupPhone": "Na iPhone na yo",
+  "iosStep3": "Paramɛtrɛ → Bomoko mpe Libateli → Mode ya Mosali → pelisa. iPhone ekobanda lisusu.",
+  "iosStep4": "Paramɛtrɛ → Makambo ya mobimba → VPN mpe Bokambi ya Esaleli → Apple ID na yo → “Kotyela motema”.",
+  "iosNote": "Nsima ya mikolo 7 apli ekofungwama lisusu te: tya yango lisusu ndenge moko, makomi na yo ekotikala. Mot de passe ya Apple ID ekomamaka kaka na Sideloadly.",
+  "iosMockDevMode": "Mode ya Mosali",
+  "iosMockTrustQ": "Kotyela mosali oyo motema?",
+  "iosMockTrust": "Kotyela motema"
 }

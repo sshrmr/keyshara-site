@@ -157,5 +157,19 @@
   "macMockTrash": "Chuyển vào Thùng rác",
   "macMockSecurity": "Bảo mật",
   "macMockBlocked": "“Keyshara” đã bị chặn để bảo vệ máy Mac của bạn.",
-  "macMockOpenAnyway": "Vẫn mở"
+  "macMockOpenAnyway": "Vẫn mở",
+  "iosSub": "qua Sideloadly",
+  "iosTitle": "Cài đặt trên iPhone",
+  "iosLead": "Cho đến khi Keyshara có trên App Store, bạn có thể cài đặt từ máy tính bằng chương trình miễn phí Sideloadly. Bạn sẽ cần cáp iPhone.",
+  "iosGroupPc": "Trên máy tính",
+  "iosStep1": "Tải Sideloadly cho Windows hoặc Mac và tệp Keyshara.",
+  "iosBtnIpa": "Tệp Keyshara",
+  "iosStep2": "Kết nối iPhone bằng cáp, kéo tệp vào Sideloadly, nhập Apple ID của bạn và bấm Start.",
+  "iosGroupPhone": "Trên iPhone",
+  "iosStep3": "Cài đặt → Quyền riêng tư & Bảo mật → Chế độ nhà phát triển → bật. iPhone sẽ khởi động lại.",
+  "iosStep4": "Cài đặt → Cài đặt chung → VPN & Quản lý thiết bị → Apple ID của bạn → “Tin cậy”.",
+  "iosNote": "Sau 7 ngày ứng dụng không mở được nữa: hãy cài lại theo cách tương tự, văn bản của bạn vẫn còn. Mật khẩu Apple ID chỉ được nhập trong Sideloadly.",
+  "iosMockDevMode": "Chế độ nhà phát triển",
+  "iosMockTrustQ": "Tin cậy nhà phát triển này?",
+  "iosMockTrust": "Tin cậy"
 }

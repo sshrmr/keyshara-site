@@ -158,5 +158,19 @@
   "macMockTrash": "Премести у отпад",
   "macMockSecurity": "Безбедност",
   "macMockBlocked": "„Keyshara“ је блокиран ради заштите вашег Mac рачунара.",
-  "macMockOpenAnyway": "Ипак отвори"
+  "macMockOpenAnyway": "Ипак отвори",
+  "iosSub": "кроз Sideloadly",
+  "iosTitle": "Инсталирање на iPhone",
+  "iosLead": "Док Keyshara није у App Store-у, можете је инсталирати са рачунара помоћу бесплатног програма Sideloadly. Биће вам потребан кабл за iPhone.",
+  "iosGroupPc": "На рачунару",
+  "iosStep1": "Преузмите Sideloadly за Windows или Mac и Keyshara датотеку.",
+  "iosBtnIpa": "Keyshara датотека",
+  "iosStep2": "Повежите iPhone каблом, превуците датотеку у Sideloadly, унесите свој Apple ID и кликните на Start.",
+  "iosGroupPhone": "На iPhone-у",
+  "iosStep3": "Подешавања → Приватност и безбедност → Режим за програмере → укључите. iPhone ће се поново покренути.",
+  "iosStep4": "Подешавања → Опште → VPN и управљање уређајем → ваш Apple ID → „Веруј“.",
+  "iosNote": "После 7 дана апликација престаје да се отвара: инсталирајте је поново на исти начин, ваши текстови остају. Лозинка за Apple ID уноси се само у Sideloadly.",
+  "iosMockDevMode": "Режим за програмере",
+  "iosMockTrustQ": "Веровати овом програмеру?",
+  "iosMockTrust": "Веруј"
 }

@@ -157,5 +157,19 @@
   "macMockTrash": "Перамясціць у Сметніцу",
   "macMockSecurity": "Бяспека",
   "macMockBlocked": "«Keyshara» заблакіравана для абароны Mac.",
-  "macMockOpenAnyway": "Усё роўна адкрыць"
+  "macMockOpenAnyway": "Усё роўна адкрыць",
+  "iosSub": "праз Sideloadly",
+  "iosTitle": "Усталёўка на iPhone",
+  "iosLead": "Пакуль Keyshara няма ў App Store, яе можна ўсталяваць з камп’ютара праз бясплатную праграму Sideloadly. Спатрэбіцца кабель ад iPhone.",
+  "iosGroupPc": "На камп’ютары",
+  "iosStep1": "Спампуйце Sideloadly для Windows або Mac і файл Keyshara.",
+  "iosBtnIpa": "Файл Keyshara",
+  "iosStep2": "Падключыце iPhone кабелем, перацягніце файл у Sideloadly, увядзіце свой Apple ID і націсніце Start.",
+  "iosGroupPhone": "На iPhone",
+  "iosStep3": "Налады → Прыватнасць і бяспека → Рэжым распрацоўшчыка → уключыць. iPhone перазапусціцца.",
+  "iosStep4": "Налады → Агульныя → VPN і кіраванне прыладай → ваш Apple ID → «Давяраць».",
+  "iosNote": "Праз 7 дзён праграма перастане адкрывацца: усталюйце яе гэтак жа яшчэ раз, тэксты захаваюцца. Пароль Apple ID уводзіцца толькі ў Sideloadly.",
+  "iosMockDevMode": "Рэжым распрацоўшчыка",
+  "iosMockTrustQ": "Давяраць гэтаму распрацоўшчыку?",
+  "iosMockTrust": "Давяраць"
 }

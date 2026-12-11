@@ -151,5 +151,19 @@
   "macMockTrash": "U wareeji Qashinka",
   "macMockSecurity": "Amniga",
   "macMockBlocked": "“Keyshara” waa la xannibay si loo ilaaliyo Mac-gaaga.",
-  "macMockOpenAnyway": "Fur si kastaba ha ahaatee"
+  "macMockOpenAnyway": "Fur si kastaba ha ahaatee",
+  "iosSub": "iyadoo Sideloadly",
+  "iosTitle": "Ku rakib iPhone",
+  "iosLead": "Inta Keyshara ka soo gelayso App Store, waxaad ka rakibi kartaa kombiyuutar adigoo isticmaalaya barnaamijka bilaashka ah ee Sideloadly. Waxaad u baahan doontaa xadhigga iPhone-kaaga.",
+  "iosGroupPc": "Kombiyuutarkaaga",
+  "iosStep1": "Soo deji Sideloadly ee Windows ama Mac iyo faylka Keyshara.",
+  "iosBtnIpa": "Faylka Keyshara",
+  "iosStep2": "Ku xidh iPhone-ka xadhig, u jiid faylka Sideloadly, geli Apple ID-gaaga oo guji Start.",
+  "iosGroupPhone": "iPhone-kaaga",
+  "iosStep3": "Dejinta → Arrimaha Gaarka ah iyo Amniga → Habka Horumariyaha → shid. iPhone-ku dib ayuu u bilaabmayaa.",
+  "iosStep4": "Dejinta → Guud → VPN iyo Maareynta Qalabka → Apple ID-gaaga → “Ku kalsoonow”.",
+  "iosNote": "7 maalmood kadib app-ku ma furmo: mar kale u rakib si isku mid ah, qoraalladaadu way sii jirayaan. Furaha sirta ah ee Apple ID waxaa lagu geliyaa Sideloadly oo keliya.",
+  "iosMockDevMode": "Habka Horumariyaha",
+  "iosMockTrustQ": "Ku kalsoonow horumariyahan?",
+  "iosMockTrust": "Ku kalsoonow"
 }

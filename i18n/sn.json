@@ -151,5 +151,19 @@
   "macMockTrash": "Isa muTsvina",
   "macMockSecurity": "Kuchengeteka",
   "macMockBlocked": "“Keyshara” yakavharwa kuti uchengetedze Mac yako.",
-  "macMockOpenAnyway": "Vhura Zvakadaro"
+  "macMockOpenAnyway": "Vhura Zvakadaro",
+  "iosSub": "neSideloadly",
+  "iosTitle": "Isa paiPhone",
+  "iosLead": "Kusvikira Keyshara yava muApp Store, unogona kuiisa kubva pakombiyuta uchishandisa purogiramu yemahara Sideloadly. Unozoda tambo yeiPhone yako.",
+  "iosGroupPc": "Pakombiyuta yako",
+  "iosStep1": "Dhawunirodha Sideloadly yeWindows kana Mac nefaira reKeyshara.",
+  "iosBtnIpa": "Faira reKeyshara",
+  "iosStep2": "Batanidza iPhone netambo, kweva faira kuSideloadly, isa Apple ID yako uye dzvanya Start.",
+  "iosGroupPhone": "PaiPhone yako",
+  "iosStep3": "Zvirongwa → Pachivande neKuchengeteka → Developer Mode → batidza. iPhone ichatangazve.",
+  "iosStep4": "Zvirongwa → Zvese → VPN neKutonga Mudziyo → Apple ID yako → “Vimba”.",
+  "iosNote": "Mushure memazuva 7 app inorega kuvhurika: iise zvakare nenzira imwe chete, zvinyorwa zvako zvinoramba zviripo. Password yeApple ID inoiswa muSideloadly chete.",
+  "iosMockDevMode": "Developer Mode",
+  "iosMockTrustQ": "Vimba nemugadziri uyu?",
+  "iosMockTrust": "Vimba"
 }

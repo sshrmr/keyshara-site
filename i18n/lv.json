@@ -151,5 +151,19 @@
   "macMockTrash": "Pārvietot uz atkritni",
   "macMockSecurity": "Drošība",
   "macMockBlocked": "“Keyshara” tika bloķēta, lai aizsargātu jūsu Mac.",
-  "macMockOpenAnyway": "Tik un tā atvērt"
+  "macMockOpenAnyway": "Tik un tā atvērt",
+  "iosSub": "ar Sideloadly",
+  "iosTitle": "Instalēt iPhone",
+  "iosLead": "Kamēr Keyshara nav App Store, varat to instalēt no datora ar bezmaksas programmu Sideloadly. Jums būs vajadzīgs iPhone kabelis.",
+  "iosGroupPc": "Datorā",
+  "iosStep1": "Lejupielādējiet Sideloadly operētājsistēmai Windows vai Mac un Keyshara failu.",
+  "iosBtnIpa": "Keyshara fails",
+  "iosStep2": "Pievienojiet iPhone ar kabeli, ievelciet failu programmā Sideloadly, ievadiet savu Apple ID un noklikšķiniet uz Start.",
+  "iosGroupPhone": "iPhone tālrunī",
+  "iosStep3": "Iestatījumi → Privātums un drošība → Izstrādātāja režīms → ieslēdziet. iPhone tiks restartēts.",
+  "iosStep4": "Iestatījumi → Vispārīgi → VPN un ierīču pārvaldība → jūsu Apple ID → “Uzticēties”.",
+  "iosNote": "Pēc 7 dienām lietotne vairs neatveras: instalējiet to vēlreiz tādā pašā veidā, jūsu teksti saglabājas. Apple ID paroli ievada tikai programmā Sideloadly.",
+  "iosMockDevMode": "Izstrādātāja režīms",
+  "iosMockTrustQ": "Uzticēties šim izstrādātājam?",
+  "iosMockTrust": "Uzticēties"
 }

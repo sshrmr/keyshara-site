@@ -142,5 +142,19 @@
   "macMockTrash": "Хогийн сав руу зөөх",
   "macMockSecurity": "Аюулгүй байдал",
   "macMockBlocked": "Таны Mac-ыг хамгаалахын тулд «Keyshara»-г хаасан.",
-  "macMockOpenAnyway": "Ямар ч байсан нээх"
+  "macMockOpenAnyway": "Ямар ч байсан нээх",
+  "iosSub": "Sideloadly-гаар",
+  "iosTitle": "iPhone-д суулгах",
+  "iosLead": "Keyshara App Store-д гарах хүртэл та үүнийг үнэгүй Sideloadly программаар компьютероос суулгаж болно. Танд iPhone-ы кабель хэрэгтэй.",
+  "iosGroupPc": "Компьютер дээр",
+  "iosStep1": "Windows эсвэл Mac-д зориулсан Sideloadly болон Keyshara файлыг татаж аваарай.",
+  "iosBtnIpa": "Keyshara файл",
+  "iosStep2": "iPhone-оо кабелиар холбож, файлыг Sideloadly руу чирж, Apple ID-гаа оруулаад Start дарна уу.",
+  "iosGroupPhone": "iPhone дээр",
+  "iosStep3": "Тохиргоо → Нууцлал ба аюулгүй байдал → Хөгжүүлэгчийн горим → асаах. iPhone дахин ачаалагдана.",
+  "iosStep4": "Тохиргоо → Ерөнхий → VPN ба төхөөрөмжийн удирдлага → таны Apple ID → «Итгэх».",
+  "iosNote": "7 хоногийн дараа апп нээгдэхээ болино: яг ийм аргаар дахин суулгаарай, текстүүд тань хадгалагдана. Apple ID-ийн нууц үгийг зөвхөн Sideloadly-д оруулна.",
+  "iosMockDevMode": "Хөгжүүлэгчийн горим",
+  "iosMockTrustQ": "Энэ хөгжүүлэгчид итгэх үү?",
+  "iosMockTrust": "Итгэх"
 }

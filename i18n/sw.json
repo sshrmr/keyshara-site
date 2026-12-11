@@ -147,5 +147,19 @@
   "macMockTrash": "Hamishia kwenye Tupio",
   "macMockSecurity": "Usalama",
   "macMockBlocked": "“Keyshara” imezuiwa ili kulinda Mac yako.",
-  "macMockOpenAnyway": "Fungua Hata Hivyo"
+  "macMockOpenAnyway": "Fungua Hata Hivyo",
+  "iosSub": "kupitia Sideloadly",
+  "iosTitle": "Sakinisha kwenye iPhone",
+  "iosLead": "Hadi Keyshara iwe kwenye App Store, unaweza kuisakinisha kutoka kwenye kompyuta kwa programu ya bure ya Sideloadly. Utahitaji kebo ya iPhone yako.",
+  "iosGroupPc": "Kwenye kompyuta",
+  "iosStep1": "Pakua Sideloadly ya Windows au Mac na faili ya Keyshara.",
+  "iosBtnIpa": "Faili ya Keyshara",
+  "iosStep2": "Unganisha iPhone kwa kebo, buruta faili hadi Sideloadly, weka Apple ID yako kisha ubofye Start.",
+  "iosGroupPhone": "Kwenye iPhone",
+  "iosStep3": "Mipangilio → Faragha na Usalama → Hali ya Msanidi Programu → washa. iPhone itajiwasha upya.",
+  "iosStep4": "Mipangilio → Jumla → VPN na Udhibiti wa Kifaa → Apple ID yako → “Amini”.",
+  "iosNote": "Baada ya siku 7 programu inaacha kufunguka: isakinishe tena kwa njia ile ile, maandishi yako yanabaki. Nenosiri la Apple ID linawekwa kwenye Sideloadly pekee.",
+  "iosMockDevMode": "Hali ya Msanidi Programu",
+  "iosMockTrustQ": "Mwamini msanidi programu huyu?",
+  "iosMockTrust": "Amini"
 }

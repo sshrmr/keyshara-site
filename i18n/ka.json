@@ -152,5 +152,19 @@
   "macMockTrash": "ნაგავში გადატანა",
   "macMockSecurity": "უსაფრთხოება",
   "macMockBlocked": "„Keyshara“ დაიბლოკა თქვენი Mac-ის დასაცავად.",
-  "macMockOpenAnyway": "მაინც გახსნა"
+  "macMockOpenAnyway": "მაინც გახსნა",
+  "iosSub": "Sideloadly-ით",
+  "iosTitle": "დაინსტალირება iPhone-ზე",
+  "iosLead": "სანამ Keyshara App Store-ში გამოჩნდება, შეგიძლიათ დააინსტალიროთ კომპიუტერიდან უფასო პროგრამით Sideloadly. დაგჭირდებათ iPhone-ის კაბელი.",
+  "iosGroupPc": "კომპიუტერზე",
+  "iosStep1": "ჩამოტვირთეთ Sideloadly Windows-ის ან Mac-ისთვის და Keyshara-ს ფაილი.",
+  "iosBtnIpa": "Keyshara-ს ფაილი",
+  "iosStep2": "შეაერთეთ iPhone კაბელით, გადაათრიეთ ფაილი Sideloadly-ში, შეიყვანეთ თქვენი Apple ID და დააწკაპუნეთ Start-ზე.",
+  "iosGroupPhone": "iPhone-ზე",
+  "iosStep3": "პარამეტრები → კონფიდენციალურობა და უსაფრთხოება → დეველოპერის რეჟიმი → ჩართეთ. iPhone გადაიტვირთება.",
+  "iosStep4": "პარამეტრები → ზოგადი → VPN და მოწყობილობის მართვა → თქვენი Apple ID → „ნდობა“.",
+  "iosNote": "7 დღის შემდეგ აპი აღარ გაიხსნება: დააინსტალირეთ ისევ იმავე გზით, თქვენი ტექსტები შენარჩუნდება. Apple ID-ის პაროლი მხოლოდ Sideloadly-ში შეგყავთ.",
+  "iosMockDevMode": "დეველოპერის რეჟიმი",
+  "iosMockTrustQ": "ენდობით ამ დეველოპერს?",
+  "iosMockTrust": "ნდობა"
 }

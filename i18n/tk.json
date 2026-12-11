@@ -148,5 +148,19 @@
   "macMockTrash": "Zibil gutusyna geçir",
   "macMockSecurity": "Howpsuzlyk",
   "macMockBlocked": "“Keyshara” Mac-yňyzy goramak üçin bloklandy.",
-  "macMockOpenAnyway": "Ýöne açmak"
+  "macMockOpenAnyway": "Ýöne açmak",
+  "iosSub": "Sideloadly bilen",
+  "iosTitle": "iPhone-a gurnaň",
+  "iosLead": "Keyshara App Store-da peýda bolýança, ony mugt Sideloadly programmasy bilen kompýuterden gurnap bilersiňiz. Size iPhone kabeli gerek bolar.",
+  "iosGroupPc": "Kompýuterde",
+  "iosStep1": "Windows ýa-da Mac üçin Sideloadly-ni we Keyshara faýlyny ýükläň.",
+  "iosBtnIpa": "Keyshara faýly",
+  "iosStep2": "iPhone-y kabel bilen birikdiriň, faýly Sideloadly-ä süýräň, Apple ID-ňizi giriziň we Start düwmesine basyň.",
+  "iosGroupPhone": "iPhone-da",
+  "iosStep3": "Sazlamalar → Gizlinlik we howpsuzlyk → Işläp düzüji tertibi → açyň. iPhone täzeden işe başlar.",
+  "iosStep4": "Sazlamalar → Umumy → VPN we enjam dolandyryşy → Apple ID-ňiz → “Ynan”.",
+  "iosNote": "7 günden soň programma açylmaýar: ony şol bir usulda täzeden gurnaň, tekstleriňiz saklanýar. Apple ID paroly diňe Sideloadly-de girizilýär.",
+  "iosMockDevMode": "Işläp düzüji tertibi",
+  "iosMockTrustQ": "Bu işläp düzüjä ynanmalymy?",
+  "iosMockTrust": "Ynan"
 }

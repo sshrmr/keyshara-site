@@ -145,5 +145,19 @@
   "macMockTrash": "Чүп савытына күчерү",
   "macMockSecurity": "Куркынычсызлык",
   "macMockBlocked": "«Keyshara» Mac-ыгызны саклау өчен блокланды.",
-  "macMockOpenAnyway": "Барыбер ачу"
+  "macMockOpenAnyway": "Барыбер ачу",
+  "iosSub": "Sideloadly аша",
+  "iosTitle": "iPhone’га урнаштыру",
+  "iosLead": "Keyshara App Store’да булмаганчы, аны бушлай Sideloadly программасы ярдәмендә компьютердан урнаштырып була. iPhone кабеле кирәк булачак.",
+  "iosGroupPc": "Компьютерда",
+  "iosStep1": "Windows яки Mac өчен Sideloadly’ны һәм Keyshara файлын йөкләп алыгыз.",
+  "iosBtnIpa": "Keyshara файлы",
+  "iosStep2": "iPhone’ны кабель белән тоташтырыгыз, файлны Sideloadly’га сөйрәгез, Apple ID’гызны кертегез һәм Start’ка басыгыз.",
+  "iosGroupPhone": "iPhone’да",
+  "iosStep3": "Көйләүләр → Хосусыйлык һәм куркынычсызлык → Әзерләүче режимы → кабызыгыз. iPhone яңадан кабызылачак.",
+  "iosStep4": "Көйләүләр → Гомуми → VPN һәм җайланма белән идарә итү → сезнең Apple ID → «Ышанырга».",
+  "iosNote": "7 көннән соң кушымта ачылмый башлый: аны шул ук юл белән яңадан урнаштырыгыз, текстларыгыз саклана. Apple ID серсүзе бары тик Sideloadly’да кертелә.",
+  "iosMockDevMode": "Әзерләүче режимы",
+  "iosMockTrustQ": "Бу әзерләүчегә ышанырга мы?",
+  "iosMockTrust": "Ышанырга"
 }

@@ -145,5 +145,19 @@
   "macMockTrash": "Bota zakarrontzira",
   "macMockSecurity": "Segurtasuna",
   "macMockBlocked": "«Keyshara» blokeatu egin da Mac-a babesteko.",
-  "macMockOpenAnyway": "Ireki hala ere"
+  "macMockOpenAnyway": "Ireki hala ere",
+  "iosSub": "Sideloadly bidez",
+  "iosTitle": "Instalatu iPhonean",
+  "iosLead": "Keyshara App Storen egon arte, ordenagailutik instala dezakezu doako Sideloadly programarekin. iPhonearen kablea beharko duzu.",
+  "iosGroupPc": "Ordenagailuan",
+  "iosStep1": "Deskargatu Sideloadly Windows edo Macerako eta Keysharako fitxategia.",
+  "iosBtnIpa": "Keyshara fitxategia",
+  "iosStep2": "Konektatu iPhonea kablearekin, arrastatu fitxategia Sideloadlyra, idatzi zure Apple IDa eta egin klik Start botoian.",
+  "iosGroupPhone": "iPhonean",
+  "iosStep3": "Ezarpenak → Pribatutasuna eta segurtasuna → Garatzaile modua → aktibatu. iPhonea berrabiaraziko da.",
+  "iosStep4": "Ezarpenak → Orokorra → VPNa eta gailuen kudeaketa → zure Apple IDa → «Fidatu».",
+  "iosNote": "7 egunen buruan aplikazioa ez da irekiko: instalatu berriro modu berean, zure testuak gordeta geratzen dira. Apple IDaren pasahitza Sideloadlyn bakarrik idazten da.",
+  "iosMockDevMode": "Garatzaile modua",
+  "iosMockTrustQ": "Garatzaile honetaz fidatu?",
+  "iosMockTrust": "Fidatu"
 }

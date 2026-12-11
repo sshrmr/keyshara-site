@@ -149,5 +149,19 @@
   "macMockTrash": "Տեղափոխել աղբարկղ",
   "macMockSecurity": "Անվտանգություն",
   "macMockBlocked": "«Keyshara»-ն արգելափակվել է՝ ձեր Mac-ը պաշտպանելու համար։",
-  "macMockOpenAnyway": "Միևնույն է բացել"
+  "macMockOpenAnyway": "Միևնույն է բացել",
+  "iosSub": "Sideloadly-ով",
+  "iosTitle": "Տեղադրում iPhone-ում",
+  "iosLead": "Քանի դեռ Keyshara-ն App Store-ում չէ, կարող եք այն տեղադրել համակարգչից՝ անվճար Sideloadly ծրագրով։ Ձեզ պետք կգա iPhone-ի մալուխը։",
+  "iosGroupPc": "Համակարգչում",
+  "iosStep1": "Ներբեռնեք Sideloadly-ն Windows-ի կամ Mac-ի համար և Keyshara-ի ֆայլը։",
+  "iosBtnIpa": "Keyshara-ի ֆայլ",
+  "iosStep2": "Միացրեք iPhone-ը մալուխով, քաշեք ֆայլը Sideloadly, մուտքագրեք ձեր Apple ID-ն և սեղմեք Start։",
+  "iosGroupPhone": "iPhone-ում",
+  "iosStep3": "Կարգավորումներ → Գաղտնիություն և անվտանգություն → Մշակողի ռեժիմ → միացրեք։ iPhone-ը կվերագործարկվի։",
+  "iosStep4": "Կարգավորումներ → Ընդհանուր → VPN և սարքի կառավարում → ձեր Apple ID-ն → «Վստահել»։",
+  "iosNote": "7 օր անց հավելվածն այլևս չի բացվում. տեղադրեք այն նորից նույն կերպ, ձեր տեքստերը կպահպանվեն։ Apple ID-ի գաղտնաբառը մուտքագրվում է միայն Sideloadly-ում։",
+  "iosMockDevMode": "Մշակողի ռեժիմ",
+  "iosMockTrustQ": "Վստահե՞լ այս մշակողին։",
+  "iosMockTrust": "Վստահել"
 }

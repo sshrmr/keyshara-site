@@ -156,5 +156,19 @@
   "macMockTrash": "Verplaats naar prullenmand",
   "macMockSecurity": "Beveiliging",
   "macMockBlocked": "‘Keyshara’ is geblokkeerd om je Mac te beschermen.",
-  "macMockOpenAnyway": "Open toch"
+  "macMockOpenAnyway": "Open toch",
+  "iosSub": "via Sideloadly",
+  "iosTitle": "Installeren op iPhone",
+  "iosLead": "Zolang Keyshara nog niet in de App Store staat, kun je de app vanaf een computer installeren met het gratis programma Sideloadly. Je hebt de kabel van je iPhone nodig.",
+  "iosGroupPc": "Op je computer",
+  "iosStep1": "Download Sideloadly voor Windows of Mac en het Keyshara-bestand.",
+  "iosBtnIpa": "Keyshara-bestand",
+  "iosStep2": "Sluit je iPhone aan met de kabel, sleep het bestand naar Sideloadly, vul je Apple ID in en klik op Start.",
+  "iosGroupPhone": "Op je iPhone",
+  "iosStep3": "Instellingen → Privacy en beveiliging → Ontwikkelaarsmodus → inschakelen. De iPhone start opnieuw op.",
+  "iosStep4": "Instellingen → Algemeen → VPN en apparaatbeheer → je Apple ID → ‘Vertrouw’.",
+  "iosNote": "Na 7 dagen opent de app niet meer: installeer hem op dezelfde manier opnieuw, je teksten blijven bewaard. Het wachtwoord van je Apple ID vul je alleen in Sideloadly in.",
+  "iosMockDevMode": "Ontwikkelaarsmodus",
+  "iosMockTrustQ": "Deze ontwikkelaar vertrouwen?",
+  "iosMockTrust": "Vertrouw"
 }

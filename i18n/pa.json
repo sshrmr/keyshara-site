@@ -145,5 +145,19 @@
   "macMockTrash": "ਰੱਦੀ ਵਿੱਚ ਭੇਜੋ",
   "macMockSecurity": "ਸੁਰੱਖਿਆ",
   "macMockBlocked": "ਤੁਹਾਡੇ Mac ਦੀ ਸੁਰੱਖਿਆ ਲਈ “Keyshara” ਨੂੰ ਬਲੌਕ ਕੀਤਾ ਗਿਆ।",
-  "macMockOpenAnyway": "ਫਿਰ ਵੀ ਖੋਲ੍ਹੋ"
+  "macMockOpenAnyway": "ਫਿਰ ਵੀ ਖੋਲ੍ਹੋ",
+  "iosSub": "Sideloadly ਰਾਹੀਂ",
+  "iosTitle": "iPhone ’ਤੇ ਇੰਸਟਾਲ ਕਰੋ",
+  "iosLead": "ਜਦੋਂ ਤੱਕ Keyshara App Store ’ਤੇ ਨਹੀਂ ਆਉਂਦਾ, ਤੁਸੀਂ ਮੁਫ਼ਤ Sideloadly ਪ੍ਰੋਗਰਾਮ ਨਾਲ ਕੰਪਿਊਟਰ ਤੋਂ ਇਸਨੂੰ ਇੰਸਟਾਲ ਕਰ ਸਕਦੇ ਹੋ। ਤੁਹਾਨੂੰ iPhone ਦੀ ਕੇਬਲ ਦੀ ਲੋੜ ਪਵੇਗੀ।",
+  "iosGroupPc": "ਆਪਣੇ ਕੰਪਿਊਟਰ ’ਤੇ",
+  "iosStep1": "Windows ਜਾਂ Mac ਲਈ Sideloadly ਅਤੇ Keyshara ਫ਼ਾਈਲ ਡਾਊਨਲੋਡ ਕਰੋ।",
+  "iosBtnIpa": "Keyshara ਫ਼ਾਈਲ",
+  "iosStep2": "iPhone ਨੂੰ ਕੇਬਲ ਨਾਲ ਜੋੜੋ, ਫ਼ਾਈਲ ਨੂੰ Sideloadly ਵਿੱਚ ਖਿੱਚੋ, ਆਪਣੀ Apple ID ਦਾਖਲ ਕਰੋ ਅਤੇ Start ’ਤੇ ਕਲਿੱਕ ਕਰੋ।",
+  "iosGroupPhone": "ਆਪਣੇ iPhone ’ਤੇ",
+  "iosStep3": "ਸੈਟਿੰਗਾਂ → ਪਰਦੇਦਾਰੀ ਅਤੇ ਸੁਰੱਖਿਆ → ਡਿਵੈਲਪਰ ਮੋਡ → ਚਾਲੂ ਕਰੋ। iPhone ਰੀਸਟਾਰਟ ਹੋਵੇਗਾ।",
+  "iosStep4": "ਸੈਟਿੰਗਾਂ → ਆਮ → VPN ਅਤੇ ਡੀਵਾਈਸ ਪ੍ਰਬੰਧਨ → ਤੁਹਾਡੀ Apple ID → “ਭਰੋਸਾ ਕਰੋ”।",
+  "iosNote": "7 ਦਿਨਾਂ ਬਾਅਦ ਐਪ ਖੁੱਲ੍ਹਣਾ ਬੰਦ ਹੋ ਜਾਂਦੀ ਹੈ: ਇਸਨੂੰ ਉਸੇ ਤਰ੍ਹਾਂ ਦੁਬਾਰਾ ਇੰਸਟਾਲ ਕਰੋ, ਤੁਹਾਡੇ ਟੈਕਸਟ ਬਣੇ ਰਹਿਣਗੇ। Apple ID ਦਾ ਪਾਸਵਰਡ ਸਿਰਫ਼ Sideloadly ਵਿੱਚ ਦਾਖਲ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।",
+  "iosMockDevMode": "ਡਿਵੈਲਪਰ ਮੋਡ",
+  "iosMockTrustQ": "ਕੀ ਇਸ ਡਿਵੈਲਪਰ ’ਤੇ ਭਰੋਸਾ ਕਰਨਾ ਹੈ?",
+  "iosMockTrust": "ਭਰੋਸਾ ਕਰੋ"
 }

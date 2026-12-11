@@ -147,5 +147,19 @@
   "macMockTrash": "Mete nan Fatra",
   "macMockSecurity": "Sekirite",
   "macMockBlocked": "Yo bloke “Keyshara” pou pwoteje Mac ou.",
-  "macMockOpenAnyway": "Louvri kanmenm"
+  "macMockOpenAnyway": "Louvri kanmenm",
+  "iosSub": "ak Sideloadly",
+  "iosTitle": "Enstale sou iPhone",
+  "iosLead": "Toutotan Keyshara poko nan App Store, ou ka enstale l depi yon òdinatè ak pwogram gratis Sideloadly a. W ap bezwen kab iPhone ou.",
+  "iosGroupPc": "Sou òdinatè ou",
+  "iosStep1": "Telechaje Sideloadly pou Windows oswa Mac ak fichye Keyshara a.",
+  "iosBtnIpa": "Fichye Keyshara",
+  "iosStep2": "Konekte iPhone ou ak yon kab, trennen fichye a nan Sideloadly, antre Apple ID ou epi klike sou Start.",
+  "iosGroupPhone": "Sou iPhone ou",
+  "iosStep3": "Paramèt → Konfidansyalite ak Sekirite → Mòd Devlopè → aktive. iPhone nan ap rekòmanse.",
+  "iosStep4": "Paramèt → Jeneral → VPN ak Jesyon Aparèy → Apple ID ou → “Fè konfyans”.",
+  "iosNote": "Apre 7 jou aplikasyon an p ap louvri ankò: enstale l ankò menm jan an, tèks ou yo rete. Ou antre modpas Apple ID ou sèlman nan Sideloadly.",
+  "iosMockDevMode": "Mòd Devlopè",
+  "iosMockTrustQ": "Fè devlopè sa a konfyans?",
+  "iosMockTrust": "Fè konfyans"
 }

@@ -153,5 +153,19 @@
   "macMockTrash": "Matsar zuwa Shara",
   "macMockSecurity": "Tsaro",
   "macMockBlocked": "An toshe “Keyshara” don kare Mac ɗinka.",
-  "macMockOpenAnyway": "Buɗe Duk da Haka"
+  "macMockOpenAnyway": "Buɗe Duk da Haka",
+  "iosSub": "ta Sideloadly",
+  "iosTitle": "Saka a iPhone",
+  "iosLead": "Har sai Keyshara ya shiga App Store, kuna iya saka shi daga kwamfuta da shirin Sideloadly na kyauta. Za ku buƙaci wayar cajin iPhone ɗinku.",
+  "iosGroupPc": "A kwamfutarku",
+  "iosStep1": "Sauke Sideloadly don Windows ko Mac da fayil ɗin Keyshara.",
+  "iosBtnIpa": "Fayil ɗin Keyshara",
+  "iosStep2": "Haɗa iPhone da waya, ja fayil ɗin zuwa Sideloadly, shigar da Apple ID ɗinku kuma danna Start.",
+  "iosGroupPhone": "A iPhone ɗinku",
+  "iosStep3": "Saituna → Sirri da Tsaro → Yanayin Mai Haɓakawa → kunna. iPhone zai sake farawa.",
+  "iosStep4": "Saituna → Gabaɗaya → VPN da Sarrafa Na’ura → Apple ID ɗinku → “Amince”.",
+  "iosNote": "Bayan kwanaki 7 manhajar ba za ta buɗe ba: sake saka ta haka nan, rubutunku za su kasance. Ana shigar da kalmar sirrin Apple ID a Sideloadly kawai.",
+  "iosMockDevMode": "Yanayin Mai Haɓakawa",
+  "iosMockTrustQ": "Amince da wannan mai haɓakawa?",
+  "iosMockTrust": "Amince"
 }

@@ -149,5 +149,19 @@
   "macMockTrash": "کثافاتو ته ولېږدوه",
   "macMockSecurity": "امنیت",
   "macMockBlocked": "«Keyshara» ستاسو د Mac د ساتنې لپاره بند شو.",
-  "macMockOpenAnyway": "بیا هم پرانیزه"
+  "macMockOpenAnyway": "بیا هم پرانیزه",
+  "iosSub": "په Sideloadly",
+  "iosTitle": "په iPhone کې نصب کړئ",
+  "iosLead": "تر هغه چې Keyshara په App Store کې نه وي، تاسو کولی شئ دا د وړیا Sideloadly پروګرام په مرسته له کمپیوټر څخه نصب کړئ. تاسو به د iPhone کیبل ته اړتیا ولرئ.",
+  "iosGroupPc": "په کمپیوټر کې",
+  "iosStep1": "د Windows یا Mac لپاره Sideloadly او د Keyshara فایل ډاونلوډ کړئ.",
+  "iosBtnIpa": "د Keyshara فایل",
+  "iosStep2": "iPhone په کیبل وصل کړئ، فایل Sideloadly ته کش کړئ، خپل Apple ID دننه کړئ او Start کېکاږئ.",
+  "iosGroupPhone": "په iPhone کې",
+  "iosStep3": "ترتیبات → محرمیت او امنیت → د پراختیاکوونکي حالت → چالان کړئ. iPhone به بیا پیل شي.",
+  "iosStep4": "ترتیبات → عمومي → VPN او د وسیلې مدیریت → ستاسو Apple ID → «باور».",
+  "iosNote": "له ۷ ورځو وروسته اپلیکیشن نور نه خلاصېږي: په همدې ډول یې بیا نصب کړئ، ستاسو متنونه پاتې کېږي. د Apple ID پټنوم یوازې په Sideloadly کې دننه کېږي.",
+  "iosMockDevMode": "د پراختیاکوونکي حالت",
+  "iosMockTrustQ": "په دې پراختیاکوونکي باور کوئ؟",
+  "iosMockTrust": "باور"
 }

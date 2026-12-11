@@ -155,5 +155,19 @@
   "macMockTrash": "Áthelyezés a Kukába",
   "macMockSecurity": "Biztonság",
   "macMockBlocked": "A(z) „Keyshara” le lett tiltva a Mac védelme érdekében.",
-  "macMockOpenAnyway": "Megnyitás mégis"
+  "macMockOpenAnyway": "Megnyitás mégis",
+  "iosSub": "Sideloadlyval",
+  "iosTitle": "Telepítés iPhone-ra",
+  "iosLead": "Amíg a Keyshara nincs az App Store-ban, számítógépről telepítheti az ingyenes Sideloadly programmal. Szüksége lesz az iPhone kábelére.",
+  "iosGroupPc": "A számítógépen",
+  "iosStep1": "Töltse le a Sideloadlyt Windowsra vagy Macre, valamint a Keyshara-fájlt.",
+  "iosBtnIpa": "Keyshara-fájl",
+  "iosStep2": "Csatlakoztassa az iPhone-t kábellel, húzza a fájlt a Sideloadlyba, adja meg az Apple ID-ját, és kattintson a Start gombra.",
+  "iosGroupPhone": "Az iPhone-on",
+  "iosStep3": "Beállítások → Adatvédelem és biztonság → Fejlesztői mód → kapcsolja be. Az iPhone újraindul.",
+  "iosStep4": "Beállítások → Általános → VPN és eszközkezelés → az Ön Apple ID-ja → „Megbízható”.",
+  "iosNote": "7 nap után az app nem nyílik meg: telepítse újra ugyanígy, a szövegei megmaradnak. Az Apple ID jelszavát csak a Sideloadlyban kell megadni.",
+  "iosMockDevMode": "Fejlesztői mód",
+  "iosMockTrustQ": "Megbízik ebben a fejlesztőben?",
+  "iosMockTrust": "Megbízható"
 }

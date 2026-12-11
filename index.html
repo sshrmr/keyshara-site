@@ -17,7 +17,7 @@
   document.documentElement.dataset.theme = localStorage.getItem('theme') ||
     (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
 </script>
-<link rel="stylesheet" href="style.css?v=58">
+<link rel="stylesheet" href="style.css?v=59">
 </head>
 <body>
 <!-- Значки (как в приложении — Material Icons). -->
@@ -359,6 +359,48 @@
     </div>
   </div>
 </div>
-<script src="app.js?v=58"></script>
+<div class="modal" id="iosModal" hidden>
+  <div class="sheet glass-strong dl" role="dialog" aria-modal="true">
+    <div class="sheet-head"><b data-t="iosTitle"></b><button class="icon-btn" id="iosClose" type="button" aria-label="Close"><svg><use href="#i-close"/></svg></button></div>
+    <p class="dl-lead" data-t="iosLead"></p>
+    <div class="dl-cols">
+    <section class="dl-group glass-soft">
+      <h3 class="dl-gh"><svg><use href="#i-download"/></svg><span data-t="iosGroupPc"></span></h3>
+      <p data-t="iosStep1"></p>
+        <div class="dl-links">
+          <a class="dl-link" href="https://sideloadly.io/" target="_blank" rel="noopener"><svg><use href="#i-download"/></svg>Sideloadly</a>
+          <a class="dl-link" href="https://github.com/sshrmr/keyshara-site/releases/latest/download/Keyshara.ipa"><svg><use href="#i-download"/></svg><span data-t="iosBtnIpa"></span></a>
+        </div>
+      <p data-t="iosStep2"></p>
+        <div class="mock mk-sl" aria-hidden="true">
+          <div class="mk-sl-top">
+            <div class="mk-sl-file hit"><span class="mk-num">1</span><span class="mk-sl-doc">IPA</span><small>Keyshara.ipa</small></div>
+            <div class="mk-sl-side">
+              <small>iDevice:</small><span class="mk-sl-field">iPhone</span>
+              <small>Apple ID:</small><span class="mk-sl-field hit"><span class="mk-num">2</span>name@icloud.com</span>
+            </div>
+          </div>
+          <span class="mk-sl-start hit"><span class="mk-num">3</span>Start<svg class="cur" viewBox="0 0 14 20"><path d="M1 1v15.5l4-3.6 2.9 6.4 2.6-1.1-2.9-6.3H13z"/></svg></span>
+        </div>
+    </section>
+    <section class="dl-group glass-soft">
+      <h3 class="dl-gh"><svg><use href="#i-apple"/></svg><span data-t="iosGroupPhone"></span></h3>
+      <p data-t="iosStep3"></p>
+        <div class="mock mk-and" aria-hidden="true">
+          <div class="mk-and-row mk-and-set"><span data-t="iosMockDevMode"></span><span class="mk-sw mk-sw-ios hit"><i></i><svg class="cur tap" viewBox="0 0 18 22"><path d="M5 2.5a1.5 1.5 0 0 1 3 0V9a1.4 1.4 0 0 1 2.8 0v1a1.4 1.4 0 0 1 2.8 0v1a1.4 1.4 0 0 1 2.8 0v5c0 3-2 5-5 5H9.5c-2 0-3-1-4.2-2.6L1.6 13.6a1.4 1.4 0 0 1 2.2-1.7L5 13.2z"/></svg></span></div>
+        </div>
+      <p data-t="iosStep4"></p>
+        <div class="mock mk-ios-alert" aria-hidden="true">
+          <b data-t="iosMockTrustQ"></b>
+          <i class="ln w80"></i>
+          <div class="mk-ios-btns"><span data-t="dlMockCancel"></span><span class="hit" data-t="iosMockTrust"></span><svg class="cur tap" viewBox="0 0 18 22"><path d="M5 2.5a1.5 1.5 0 0 1 3 0V9a1.4 1.4 0 0 1 2.8 0v1a1.4 1.4 0 0 1 2.8 0v1a1.4 1.4 0 0 1 2.8 0v5c0 3-2 5-5 5H9.5c-2 0-3-1-4.2-2.6L1.6 13.6a1.4 1.4 0 0 1 2.2-1.7L5 13.2z"/></svg></div>
+        </div>
+    </section>
+    <p class="dl-note" data-t="iosNote"></p>
+    <button class="pill-btn dl-ok" id="iosOk" type="button" data-t="dlOk"></button>
+    </div>
+  </div>
+</div>
+<script src="app.js?v=59"></script>
 </body>
 </html>

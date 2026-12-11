@@ -147,5 +147,19 @@
   "macMockTrash": "Себетке жылжыту",
   "macMockSecurity": "Қауіпсіздік",
   "macMockBlocked": "«Keyshara» Mac құрылғысын қорғау үшін бұғатталды.",
-  "macMockOpenAnyway": "Бәрібір ашу"
+  "macMockOpenAnyway": "Бәрібір ашу",
+  "iosSub": "Sideloadly арқылы",
+  "iosTitle": "iPhone-ға орнату",
+  "iosLead": "Keyshara App Store-да пайда болғанша, оны тегін Sideloadly бағдарламасы арқылы компьютерден орнатуға болады. iPhone кабелі керек болады.",
+  "iosGroupPc": "Компьютерде",
+  "iosStep1": "Windows немесе Mac үшін Sideloadly-ді және Keyshara файлын жүктеп алыңыз.",
+  "iosBtnIpa": "Keyshara файлы",
+  "iosStep2": "iPhone-ды кабельмен қосыңыз, файлды Sideloadly-ге сүйреңіз, Apple ID-іңізді енгізіп, Start түймесін басыңыз.",
+  "iosGroupPhone": "iPhone-да",
+  "iosStep3": "Параметрлер → Құпиялылық және қауіпсіздік → Әзірлеуші режимі → қосыңыз. iPhone қайта іске қосылады.",
+  "iosStep4": "Параметрлер → Жалпы → VPN және құрылғыны басқару → Apple ID-іңіз → «Сену».",
+  "iosNote": "7 күннен кейін қолданба ашылмай қалады: оны дәл солай қайта орнатыңыз, мәтіндеріңіз сақталады. Apple ID құпиясөзі тек Sideloadly-де енгізіледі.",
+  "iosMockDevMode": "Әзірлеуші режимі",
+  "iosMockTrustQ": "Бұл әзірлеушіге сенесіз бе?",
+  "iosMockTrust": "Сену"
 }
