@@ -136,5 +136,20 @@
   "apkMockPpTitle": "Bloķēja Play Protect",
   "apkMockDetails": "Plašāka informācija",
   "apkMockOk": "Labi",
-  "apkMockInstallAnyway": "Tomēr instalēt"
+  "apkMockInstallAnyway": "Tomēr instalēt",
+  "macLead": "Pirmo reizi atverot Keyshara, Mac lūgs jums apstiprināt. Tas jādara tikai vienreiz.",
+  "macGroupInstall": "Instalēšana",
+  "macStep1": "Atveriet Keyshara.dmg un ievelciet Keyshara mapē “Lietotnes”.",
+  "macStep2": "Atveriet Keyshara. Ja Mac paziņo, ka nevar pārbaudīt lietotni, noklikšķiniet uz “Gatavs”.",
+  "macGroupSettings": "Iestatījumos",
+  "macStep3": "Sistēmas iestatījumi → Privātums un drošība → ritiniet uz leju → “Tik un tā atvērt”.",
+  "macStep4": "Vēlreiz noklikšķiniet uz “Tik un tā atvērt” un ievadiet Mac paroli. Pēc tam Keyshara atvērsies kā parasti.",
+  "macNote": "Nepieciešama macOS 11 vai jaunāka versija. Poga “Tik un tā atvērt” iestatījumos parādās tikai pēc tam, kad esat mēģinājis atvērt lietotni.",
+  "macMockApps": "Lietotnes",
+  "macMockNotOpened": "“Keyshara” netika atvērta",
+  "macMockDone": "Gatavs",
+  "macMockTrash": "Pārvietot uz atkritni",
+  "macMockSecurity": "Drošība",
+  "macMockBlocked": "“Keyshara” tika bloķēta, lai aizsargātu jūsu Mac.",
+  "macMockOpenAnyway": "Tik un tā atvērt"
 }

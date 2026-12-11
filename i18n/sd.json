@@ -133,5 +133,20 @@
   "apkMockPpTitle": "Play Protect بلاڪ ڪيو",
   "apkMockDetails": "وڌيڪ تفصيل",
   "apkMockOk": "ٺيڪ آهي",
-  "apkMockInstallAnyway": "تڏهن به انسٽال ڪريو"
+  "apkMockInstallAnyway": "تڏهن به انسٽال ڪريو",
+  "macLead": "جڏهن توهان پهريون ڀيرو Keyshara کوليندا، توهان جو Mac تصديق لاءِ چوندو. اهو صرف هڪ ڀيرو ڪرڻو آهي.",
+  "macGroupInstall": "انسٽال",
+  "macStep1": "Keyshara.dmg کوليو ۽ Keyshara کي ”ايپليڪيشنون“ فولڊر ۾ ڇڪيو.",
+  "macStep2": "Keyshara کوليو. جيڪڏهن Mac چوي ته ايپ جي تصديق نٿي ٿي سگهي، ته ”ٿي ويو“ تي ڪلڪ ڪريو.",
+  "macGroupSettings": "سيٽنگن ۾",
+  "macStep3": "سسٽم سيٽنگون → رازداري ۽ سيڪيورٽي → هيٺ اسڪرول ڪريو → ”پوءِ به کوليو“.",
+  "macStep4": "هڪ ڀيرو ٻيهر ”پوءِ به کوليو“ تي ڪلڪ ڪريو ۽ پنهنجي Mac جو پاسورڊ داخل ڪريو. ان کان پوءِ Keyshara معمول مطابق کلندو.",
+  "macNote": "macOS 11 يا ان کان نئون گهربل آهي. ”پوءِ به کوليو“ بٽڻ سيٽنگن ۾ تڏهن ئي ظاهر ٿيندو آهي جڏهن توهان ايپ کولڻ جي ڪوشش ڪريو.",
+  "macMockApps": "ايپليڪيشنون",
+  "macMockNotOpened": "”Keyshara“ نه کليو",
+  "macMockDone": "ٿي ويو",
+  "macMockTrash": "ڪچري جي ٽوڪري ۾ منتقل ڪريو",
+  "macMockSecurity": "سيڪيورٽي",
+  "macMockBlocked": "توهان جي Mac جي حفاظت لاءِ ”Keyshara“ کي بلاڪ ڪيو ويو.",
+  "macMockOpenAnyway": "پوءِ به کوليو"
 }

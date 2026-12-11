@@ -128,5 +128,20 @@
   "apkMockPpTitle": "Play Protect epekisi yango",
   "apkMockDetails": "Makambo mosusu",
   "apkMockOk": "OK",
-  "apkMockInstallAnyway": "Installer kaka"
+  "apkMockInstallAnyway": "Installer kaka",
+  "macLead": "Mbala ya liboso oyo okofungola Keyshara, Mac na yo ekosenga yoondima. Osengeli kosala yango kaka mbala moko.",
+  "macGroupInstall": "Kotya",
+  "macStep1": "Fungolá Keyshara.dmg mpe benda Keyshara na kati ya dosie “Aplikasio”.",
+  "macStep2": "Fungolá Keyshara. Soki Mac na yo elobi ete ekoki te kotala aplikasio, kanga “Esili”.",
+  "macGroupSettings": "Na Paramɛtrɛ",
+  "macStep3": "Paramɛtrɛ ya Sisitɛmi → Bomoko mpe Libateli → kita na nse → “Fungolá ata bongo”.",
+  "macStep4": "Kanga “Fungolá ata bongo” lisusu mpe kotisa mot de passe ya Mac na yo. Sima na yango, Keyshara ekofungwama lokola momesano.",
+  "macNote": "Esengeli macOS 11 to oyo ya sika. Bouton “Fungolá ata bongo” ebimaka na Paramɛtrɛ kaka sima ya komeka kofungola aplikasio.",
+  "macMockApps": "Aplikasio",
+  "macMockNotOpened": "“Keyshara” efungwami te",
+  "macMockDone": "Esili",
+  "macMockTrash": "Tya na Kitunga ya bosoto",
+  "macMockSecurity": "Libateli",
+  "macMockBlocked": "“Keyshara” ekangami mpo na kobatela Mac na yo.",
+  "macMockOpenAnyway": "Fungolá ata bongo"
 }

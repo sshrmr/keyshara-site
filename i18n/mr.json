@@ -139,5 +139,20 @@
   "apkMockPpTitle": "Play Protect ने ब्लॉक केले",
   "apkMockDetails": "आणखी तपशील",
   "apkMockOk": "ठीक आहे",
-  "apkMockInstallAnyway": "तरीही इंस्टॉल करा"
+  "apkMockInstallAnyway": "तरीही इंस्टॉल करा",
+  "macLead": "तुम्ही पहिल्यांदा Keyshara उघडाल तेव्हा तुमचा Mac पुष्टी करण्यास सांगेल. हे फक्त एकदाच करावे लागते.",
+  "macGroupInstall": "इंस्टॉल",
+  "macStep1": "Keyshara.dmg उघडा आणि Keyshara ला “ॲप्लिकेशन्स” फोल्डरमध्ये ड्रॅग करा.",
+  "macStep2": "Keyshara उघडा. ॲप सत्यापित करता येत नाही असे तुमचा Mac सांगत असल्यास, “पूर्ण झाले” वर क्लिक करा.",
+  "macGroupSettings": "सेटिंग्जमध्ये",
+  "macStep3": "सिस्टम सेटिंग्ज → गोपनीयता आणि सुरक्षा → खाली स्क्रोल करा → “तरीही उघडा”.",
+  "macStep4": "पुन्हा एकदा “तरीही उघडा” वर क्लिक करा आणि तुमच्या Mac चा पासवर्ड टाका. त्यानंतर Keyshara नेहमीप्रमाणे उघडेल.",
+  "macNote": "macOS 11 किंवा नंतरचे आवश्यक आहे. ॲप उघडण्याचा प्रयत्न केल्यानंतरच सेटिंग्जमध्ये “तरीही उघडा” बटण दिसते.",
+  "macMockApps": "ॲप्लिकेशन्स",
+  "macMockNotOpened": "“Keyshara” उघडले नाही",
+  "macMockDone": "पूर्ण झाले",
+  "macMockTrash": "कचरापेटीत हलवा",
+  "macMockSecurity": "सुरक्षा",
+  "macMockBlocked": "तुमच्या Mac च्या संरक्षणासाठी “Keyshara” ब्लॉक केले गेले.",
+  "macMockOpenAnyway": "तरीही उघडा"
 }

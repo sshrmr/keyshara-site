@@ -138,5 +138,20 @@
   "apkMockPpTitle": "Play Protect ya toshe",
   "apkMockDetails": "Ƙarin bayani",
   "apkMockOk": "To",
-  "apkMockInstallAnyway": "Shigar duk da haka"
+  "apkMockInstallAnyway": "Shigar duk da haka",
+  "macLead": "A karon farko da ka buɗe Keyshara, Mac ɗinka zai nemi ka tabbatar. Sau ɗaya kawai ake buƙatar yin hakan.",
+  "macGroupInstall": "Shigarwa",
+  "macStep1": "Buɗe Keyshara.dmg ka ja Keyshara zuwa babban fayil na “Manhajoji”.",
+  "macStep2": "Buɗe Keyshara. Idan Mac ɗinka ya ce ba zai iya tabbatar da manhajar ba, danna “An gama”.",
+  "macGroupSettings": "A cikin Saituna",
+  "macStep3": "Saitunan Tsarin → Sirri da Tsaro → gungura ƙasa → “Buɗe Duk da Haka”.",
+  "macStep4": "Sake danna “Buɗe Duk da Haka” ka shigar da kalmar sirrin Mac ɗinka. Bayan haka Keyshara zai riƙa buɗewa kamar yadda aka saba.",
+  "macNote": "Yana buƙatar macOS 11 ko sabuwa. Maɓallin “Buɗe Duk da Haka” yana bayyana a cikin Saituna ne kawai bayan ka yi ƙoƙarin buɗe manhajar.",
+  "macMockApps": "Manhajoji",
+  "macMockNotOpened": "Ba a buɗe “Keyshara” ba",
+  "macMockDone": "An gama",
+  "macMockTrash": "Matsar zuwa Shara",
+  "macMockSecurity": "Tsaro",
+  "macMockBlocked": "An toshe “Keyshara” don kare Mac ɗinka.",
+  "macMockOpenAnyway": "Buɗe Duk da Haka"
 }

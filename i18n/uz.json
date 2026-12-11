@@ -132,5 +132,20 @@
   "apkMockPpTitle": "Play Protect tomonidan bloklandi",
   "apkMockDetails": "Batafsil",
   "apkMockOk": "OK",
-  "apkMockInstallAnyway": "Baribir oʻrnatish"
+  "apkMockInstallAnyway": "Baribir oʻrnatish",
+  "macLead": "Keyshara’ni birinchi marta ochganingizda Mac tasdiqlashni soʻraydi. Buni faqat bir marta qilish kerak.",
+  "macGroupInstall": "Oʻrnatish",
+  "macStep1": "Keyshara.dmg faylini oching va Keyshara’ni “Ilovalar” jildiga torting.",
+  "macStep2": "Keyshara’ni oching. Agar Mac ilovani tekshira olmasligini aytsa, “Tayyor” tugmasini bosing.",
+  "macGroupSettings": "Sozlamalarda",
+  "macStep3": "Tizim sozlamalari → Maxfiylik va xavfsizlik → pastga aylantiring → “Baribir ochish”.",
+  "macStep4": "Yana bir marta “Baribir ochish” tugmasini bosing va Mac parolini kiriting. Shundan soʻng Keyshara odatdagidek ochiladi.",
+  "macNote": "macOS 11 yoki undan yangisi kerak. “Baribir ochish” tugmasi sozlamalarda faqat ilovani ochishga urinib koʻrganingizdan keyin paydo boʻladi.",
+  "macMockApps": "Ilovalar",
+  "macMockNotOpened": "“Keyshara” ochilmadi",
+  "macMockDone": "Tayyor",
+  "macMockTrash": "Savatga koʻchirish",
+  "macMockSecurity": "Xavfsizlik",
+  "macMockBlocked": "“Keyshara” Mac’ingizni himoya qilish uchun bloklandi.",
+  "macMockOpenAnyway": "Baribir ochish"
 }

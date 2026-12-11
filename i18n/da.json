@@ -140,5 +140,20 @@
   "apkMockPpTitle": "Blokeret af Play Protect",
   "apkMockDetails": "Flere oplysninger",
   "apkMockOk": "OK",
-  "apkMockInstallAnyway": "Installer alligevel"
+  "apkMockInstallAnyway": "Installer alligevel",
+  "macLead": "Første gang du åbner Keyshara, beder din Mac dig om at bekræfte. Det skal kun gøres én gang.",
+  "macGroupInstall": "Installation",
+  "macStep1": "Åbn Keyshara.dmg, og træk Keyshara til mappen “Programmer”.",
+  "macStep2": "Åbn Keyshara. Hvis din Mac siger, at den ikke kan bekræfte appen, skal du klikke på “OK”.",
+  "macGroupSettings": "I Indstillinger",
+  "macStep3": "Systemindstillinger → Anonymitet & sikkerhed → rul ned → “Åbn alligevel”.",
+  "macStep4": "Klik på “Åbn alligevel” igen, og indtast adgangskoden til din Mac. Derefter åbner Keyshara som normalt.",
+  "macNote": "Kræver macOS 11 eller nyere. Knappen “Åbn alligevel” vises først i Indstillinger, når du har prøvet at åbne appen.",
+  "macMockApps": "Programmer",
+  "macMockNotOpened": "“Keyshara” blev ikke åbnet",
+  "macMockDone": "OK",
+  "macMockTrash": "Flyt til papirkurv",
+  "macMockSecurity": "Sikkerhed",
+  "macMockBlocked": "“Keyshara” blev blokeret for at beskytte din Mac.",
+  "macMockOpenAnyway": "Åbn alligevel"
 }

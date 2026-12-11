@@ -126,5 +126,20 @@
   "apkMockPpTitle": "Diblokir oleh Play Protect",
   "apkMockDetails": "Detail selengkapnya",
   "apkMockOk": "OK",
-  "apkMockInstallAnyway": "Tetap instal"
+  "apkMockInstallAnyway": "Tetap instal",
+  "macLead": "Saat pertama kali membuka Keyshara, Mac Anda akan meminta konfirmasi. Anda hanya perlu melakukannya sekali.",
+  "macGroupInstall": "Instal",
+  "macStep1": "Buka Keyshara.dmg dan seret Keyshara ke folder “Aplikasi”.",
+  "macStep2": "Buka Keyshara. Jika Mac Anda mengatakan tidak dapat memverifikasi app, klik “Selesai”.",
+  "macGroupSettings": "Di Pengaturan",
+  "macStep3": "Pengaturan Sistem → Privasi & Keamanan → gulir ke bawah → “Tetap Buka”.",
+  "macStep4": "Klik “Tetap Buka” sekali lagi dan masukkan kata sandi Mac Anda. Setelah itu Keyshara akan terbuka seperti biasa.",
+  "macNote": "Memerlukan macOS 11 atau lebih baru. Tombol “Tetap Buka” hanya muncul di Pengaturan setelah Anda mencoba membuka app.",
+  "macMockApps": "Aplikasi",
+  "macMockNotOpened": "“Keyshara” Tidak Dibuka",
+  "macMockDone": "Selesai",
+  "macMockTrash": "Pindahkan ke Tempat Sampah",
+  "macMockSecurity": "Keamanan",
+  "macMockBlocked": "“Keyshara” diblokir untuk melindungi Mac Anda.",
+  "macMockOpenAnyway": "Tetap Buka"
 }

@@ -136,5 +136,20 @@
   "apkMockPpTitle": "Yavharwa nePlay Protect",
   "apkMockDetails": "Rumwe ruzivo",
   "apkMockOk": "OK",
-  "apkMockInstallAnyway": "Isa zvakadaro"
+  "apkMockInstallAnyway": "Isa zvakadaro",
+  "macLead": "Pamunovhura Keyshara kekutanga, Mac yako ichakukumbira kuti usimbise. Unongofanira kuzviita kamwe chete.",
+  "macGroupInstall": "Kuisa",
+  "macStep1": "Vhura Keyshara.dmg wobva wakweva Keyshara kuenda kufoda ye“Maapplication”.",
+  "macStep2": "Vhura Keyshara. Kana Mac yako ikati haikwanise kusimbisa app, dzvanya “Zvaitwa”.",
+  "macGroupSettings": "MuZvirongwa",
+  "macStep3": "Zvirongwa zveSystem → Pachivande neKuchengeteka → kwevera pasi → “Vhura Zvakadaro”.",
+  "macStep4": "Dzvanya “Vhura Zvakadaro” zvakare uye isa pasiwedhi yeMac yako. Mushure meizvozvo Keyshara inovhurika senguva dzose.",
+  "macNote": "Inoda macOS 11 kana itsva. Bhatani re“Vhura Zvakadaro” rinongooneka muZvirongwa mushure mekunge waedza kuvhura app.",
+  "macMockApps": "Maapplication",
+  "macMockNotOpened": "“Keyshara” Haina Kuvhurwa",
+  "macMockDone": "Zvaitwa",
+  "macMockTrash": "Isa muTsvina",
+  "macMockSecurity": "Kuchengeteka",
+  "macMockBlocked": "“Keyshara” yakavharwa kuti uchengetedze Mac yako.",
+  "macMockOpenAnyway": "Vhura Zvakadaro"
 }

@@ -142,5 +142,20 @@
   "apkMockPpTitle": "Đã bị Play Protect chặn",
   "apkMockDetails": "Thông tin chi tiết khác",
   "apkMockOk": "OK",
-  "apkMockInstallAnyway": "Vẫn cài đặt"
+  "apkMockInstallAnyway": "Vẫn cài đặt",
+  "macLead": "Lần đầu bạn mở Keyshara, máy Mac sẽ yêu cầu bạn xác nhận. Bạn chỉ cần làm việc này một lần.",
+  "macGroupInstall": "Cài đặt",
+  "macStep1": "Mở Keyshara.dmg và kéo Keyshara vào thư mục “Ứng dụng”.",
+  "macStep2": "Mở Keyshara. Nếu máy Mac báo không thể xác minh ứng dụng, hãy bấm “Xong”.",
+  "macGroupSettings": "Trong Cài đặt",
+  "macStep3": "Cài đặt hệ thống → Quyền riêng tư & Bảo mật → cuộn xuống → “Vẫn mở”.",
+  "macStep4": "Bấm “Vẫn mở” một lần nữa và nhập mật khẩu máy Mac. Sau đó Keyshara sẽ mở như bình thường.",
+  "macNote": "Yêu cầu macOS 11 trở lên. Nút “Vẫn mở” chỉ xuất hiện trong Cài đặt sau khi bạn thử mở ứng dụng.",
+  "macMockApps": "Ứng dụng",
+  "macMockNotOpened": "“Keyshara” chưa được mở",
+  "macMockDone": "Xong",
+  "macMockTrash": "Chuyển vào Thùng rác",
+  "macMockSecurity": "Bảo mật",
+  "macMockBlocked": "“Keyshara” đã bị chặn để bảo vệ máy Mac của bạn.",
+  "macMockOpenAnyway": "Vẫn mở"
 }

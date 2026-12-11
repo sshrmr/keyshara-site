@@ -134,5 +134,20 @@
   "apkMockPpTitle": "Play Protect ti dí i",
   "apkMockDetails": "Àlàyé síwájú sí i",
   "apkMockOk": "Ó dáa",
-  "apkMockInstallAnyway": "Fi sórí ẹ̀rọ bákan náà"
+  "apkMockInstallAnyway": "Fi sórí ẹ̀rọ bákan náà",
+  "macLead": "Nígbà àkọ́kọ́ tí o bá ṣí Keyshara, Mac rẹ yóò béèrè pé kí o jẹ́rìísí. Ẹ̀ẹ̀kan ṣoṣo ni o nílò láti ṣe èyí.",
+  "macGroupInstall": "Fífi sórí ẹ̀rọ",
+  "macStep1": "Ṣí Keyshara.dmg kí o sì fa Keyshara sínú fódà “Àwọn Áàpù”.",
+  "macStep2": "Ṣí Keyshara. Tí Mac rẹ bá sọ pé òun kò lè ṣàyẹ̀wò áàpù náà, tẹ “Ó ti parí”.",
+  "macGroupSettings": "Nínú Ètò",
+  "macStep3": "Ètò Sístẹ́mù → Àṣírí àti Ààbò → yí lọ sísàlẹ̀ → “Ṣí i Bákan náà”.",
+  "macStep4": "Tẹ “Ṣí i Bákan náà” lẹ́ẹ̀kan sí i kí o sì tẹ ọ̀rọ̀ aṣínà Mac rẹ. Lẹ́yìn náà Keyshara yóò máa ṣí bí ó ti máa ń ṣe.",
+  "macNote": "Ó nílò macOS 11 tàbí tuntun ju bẹ́ẹ̀ lọ. Bọ́tìnnì “Ṣí i Bákan náà” máa ń hàn nínú Ètò lẹ́yìn tí o bá ti gbìyànjú láti ṣí áàpù náà nìkan.",
+  "macMockApps": "Àwọn Áàpù",
+  "macMockNotOpened": "A kò ṣí “Keyshara”",
+  "macMockDone": "Ó ti parí",
+  "macMockTrash": "Gbé lọ sí Ìdọ̀tí",
+  "macMockSecurity": "Ààbò",
+  "macMockBlocked": "A dí “Keyshara” láti dáàbò bo Mac rẹ.",
+  "macMockOpenAnyway": "Ṣí i Bákan náà"
 }

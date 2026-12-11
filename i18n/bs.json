@@ -146,5 +146,20 @@
   "apkMockPpTitle": "Blokirao Play Protect",
   "apkMockDetails": "Više detalja",
   "apkMockOk": "OK",
-  "apkMockInstallAnyway": "Ipak instaliraj"
+  "apkMockInstallAnyway": "Ipak instaliraj",
+  "macLead": "Kada prvi put otvorite Keyshara, Mac će tražiti da potvrdite. To je potrebno uraditi samo jednom.",
+  "macGroupInstall": "Instaliranje",
+  "macStep1": "Otvorite Keyshara.dmg i prevucite Keyshara u folder „Aplikacije”.",
+  "macStep2": "Otvorite Keyshara. Ako Mac kaže da ne može provjeriti aplikaciju, kliknite „Gotovo”.",
+  "macGroupSettings": "U postavkama",
+  "macStep3": "Postavke sistema → Privatnost i sigurnost → pomjerite se nadolje → „Ipak otvori”.",
+  "macStep4": "Ponovo kliknite „Ipak otvori” i unesite lozinku Maca. Nakon toga se Keyshara otvara kao i obično.",
+  "macNote": "Potreban je macOS 11 ili noviji. Dugme „Ipak otvori” pojavljuje se u postavkama tek nakon što pokušate otvoriti aplikaciju.",
+  "macMockApps": "Aplikacije",
+  "macMockNotOpened": "„Keyshara” nije otvoren",
+  "macMockDone": "Gotovo",
+  "macMockTrash": "Premjesti u smeće",
+  "macMockSecurity": "Sigurnost",
+  "macMockBlocked": "„Keyshara” je blokiran radi zaštite vašeg Maca.",
+  "macMockOpenAnyway": "Ipak otvori"
 }

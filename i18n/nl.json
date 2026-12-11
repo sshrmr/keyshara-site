@@ -141,5 +141,20 @@
   "apkMockPpTitle": "Geblokkeerd door Play Protect",
   "apkMockDetails": "Meer details",
   "apkMockOk": "OK",
-  "apkMockInstallAnyway": "Toch installeren"
+  "apkMockInstallAnyway": "Toch installeren",
+  "macLead": "De eerste keer dat je Keyshara opent, vraagt je Mac je om te bevestigen. Dat hoef je maar één keer te doen.",
+  "macGroupInstall": "Installeren",
+  "macStep1": "Open Keyshara.dmg en sleep Keyshara naar de map ‘Apps’.",
+  "macStep2": "Open Keyshara. Als je Mac zegt dat de app niet kan worden gecontroleerd, klik je op ‘Gereed’.",
+  "macGroupSettings": "In Instellingen",
+  "macStep3": "Systeeminstellingen → Privacy en beveiliging → scrol omlaag → ‘Open toch’.",
+  "macStep4": "Klik nogmaals op ‘Open toch’ en voer het wachtwoord van je Mac in. Daarna opent Keyshara zoals gewoonlijk.",
+  "macNote": "Vereist macOS 11 of nieuwer. De knop ‘Open toch’ verschijnt pas in Instellingen nadat je hebt geprobeerd de app te openen.",
+  "macMockApps": "Apps",
+  "macMockNotOpened": "‘Keyshara’ niet geopend",
+  "macMockDone": "Gereed",
+  "macMockTrash": "Verplaats naar prullenmand",
+  "macMockSecurity": "Beveiliging",
+  "macMockBlocked": "‘Keyshara’ is geblokkeerd om je Mac te beschermen.",
+  "macMockOpenAnyway": "Open toch"
 }

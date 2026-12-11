@@ -136,5 +136,20 @@
   "apkMockPpTitle": "Waxaa xannibay Play Protect",
   "apkMockDetails": "Faahfaahin dheeraad ah",
   "apkMockOk": "OK",
-  "apkMockInstallAnyway": "Si kasta ha u rakibo"
+  "apkMockInstallAnyway": "Si kasta ha u rakibo",
+  "macLead": "Marka ugu horreysa ee aad furto Keyshara, Mac-gaagu wuxuu kaa codsan doonaa inaad xaqiijiso. Tan hal mar oo keliya ayaad samaynaysaa.",
+  "macGroupInstall": "Rakibid",
+  "macStep1": "Fur Keyshara.dmg oo u jiid Keyshara galka “Codsiyada”.",
+  "macStep2": "Fur Keyshara. Haddii Mac-gaagu yiraahdo ma xaqiijin karo app-ka, guji “Dhammaad”.",
+  "macGroupSettings": "Dejinta",
+  "macStep3": "Dejinta Nidaamka → Arrimaha Gaarka ah iyo Amniga → hoos u dhaadhac → “Fur si kastaba ha ahaatee”.",
+  "macStep4": "Mar kale guji “Fur si kastaba ha ahaatee” oo geli furaha sirta ah ee Mac-gaaga. Intaas ka dib Keyshara wuxuu u furmayaa sidii caadiga ahayd.",
+  "macNote": "Waxay u baahan tahay macOS 11 ama ka cusub. Badhanka “Fur si kastaba ha ahaatee” wuxuu ka soo muuqdaa Dejinta oo keliya marka aad isku daydo inaad furto app-ka.",
+  "macMockApps": "Codsiyada",
+  "macMockNotOpened": "“Keyshara” lama furin",
+  "macMockDone": "Dhammaad",
+  "macMockTrash": "U wareeji Qashinka",
+  "macMockSecurity": "Amniga",
+  "macMockBlocked": "“Keyshara” waa la xannibay si loo ilaaliyo Mac-gaaga.",
+  "macMockOpenAnyway": "Fur si kastaba ha ahaatee"
 }

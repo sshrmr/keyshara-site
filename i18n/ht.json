@@ -132,5 +132,20 @@
   "apkMockPpTitle": "Play Protect bloke l",
   "apkMockDetails": "Plis detay",
   "apkMockOk": "OK",
-  "apkMockInstallAnyway": "Enstale l kanmenm"
+  "apkMockInstallAnyway": "Enstale l kanmenm",
+  "macLead": "Premye fwa ou louvri Keyshara, Mac ou ap mande w konfime. Se yon sèl fwa ou bezwen fè sa.",
+  "macGroupInstall": "Enstalasyon",
+  "macStep1": "Louvri Keyshara.dmg epi trennen Keyshara nan dosye “Aplikasyon” an.",
+  "macStep2": "Louvri Keyshara. Si Mac ou di li pa ka verifye aplikasyon an, klike sou “Fini”.",
+  "macGroupSettings": "Nan Paramèt",
+  "macStep3": "Paramèt Sistèm → Konfidansyalite ak Sekirite → desann anba → “Louvri kanmenm”.",
+  "macStep4": "Klike sou “Louvri kanmenm” ankò epi antre modpas Mac ou. Apre sa, Keyshara ap louvri nòmalman.",
+  "macNote": "Bezwen macOS 11 oswa pi resan. Bouton “Louvri kanmenm” an parèt nan Paramèt sèlman apre ou fin eseye louvri aplikasyon an.",
+  "macMockApps": "Aplikasyon",
+  "macMockNotOpened": "“Keyshara” pa louvri",
+  "macMockDone": "Fini",
+  "macMockTrash": "Mete nan Fatra",
+  "macMockSecurity": "Sekirite",
+  "macMockBlocked": "Yo bloke “Keyshara” pou pwoteje Mac ou.",
+  "macMockOpenAnyway": "Louvri kanmenm"
 }

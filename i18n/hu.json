@@ -140,5 +140,20 @@
   "apkMockPpTitle": "A Play Protect letiltotta",
   "apkMockDetails": "További részletek",
   "apkMockOk": "OK",
-  "apkMockInstallAnyway": "Telepítés mégis"
+  "apkMockInstallAnyway": "Telepítés mégis",
+  "macLead": "Amikor először nyitja meg a Keysharát, a Mac megerősítést kér. Ezt csak egyszer kell megtenni.",
+  "macGroupInstall": "Telepítés",
+  "macStep1": "Nyissa meg a Keyshara.dmg fájlt, és húzza a Keysharát az „Alkalmazások” mappába.",
+  "macStep2": "Nyissa meg a Keysharát. Ha a Mac azt jelzi, hogy nem tudja ellenőrizni az alkalmazást, kattintson a „Kész” gombra.",
+  "macGroupSettings": "A Beállításokban",
+  "macStep3": "Rendszerbeállítások → Adatvédelem és biztonság → görgessen le → „Megnyitás mégis”.",
+  "macStep4": "Kattintson ismét a „Megnyitás mégis” gombra, és adja meg a Mac jelszavát. Ezután a Keyshara a szokásos módon nyílik meg.",
+  "macNote": "macOS 11 vagy újabb szükséges. A „Megnyitás mégis” gomb csak azután jelenik meg a Beállításokban, hogy megpróbálta megnyitni az alkalmazást.",
+  "macMockApps": "Alkalmazások",
+  "macMockNotOpened": "A(z) „Keyshara” nem nyílt meg",
+  "macMockDone": "Kész",
+  "macMockTrash": "Áthelyezés a Kukába",
+  "macMockSecurity": "Biztonság",
+  "macMockBlocked": "A(z) „Keyshara” le lett tiltva a Mac védelme érdekében.",
+  "macMockOpenAnyway": "Megnyitás mégis"
 }

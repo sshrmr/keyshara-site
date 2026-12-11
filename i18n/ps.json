@@ -134,5 +134,20 @@
   "apkMockPpTitle": "Play Protect بند کړ",
   "apkMockDetails": "نور جزئیات",
   "apkMockOk": "سمه ده",
-  "apkMockInstallAnyway": "په هر حال یې نصب کړئ"
+  "apkMockInstallAnyway": "په هر حال یې نصب کړئ",
+  "macLead": "کله چې تاسو لومړی ځل Keyshara پرانیزئ، Mac به له تاسو څخه د تایید غوښتنه وکړي. دا یوازې یو ځل کول پکار دي.",
+  "macGroupInstall": "نصب",
+  "macStep1": "Keyshara.dmg پرانیزئ او Keyshara د «اپلیکیشنونه» فولډر ته کش کړئ.",
+  "macStep2": "Keyshara پرانیزئ. که Mac ووایي چې اپلیکیشن نشي تاییدولی، په «بشپړ» کلیک وکړئ.",
+  "macGroupSettings": "په ترتیباتو کې",
+  "macStep3": "د سیسټم ترتیبات → محرمیت او امنیت → لاندې لاړ شئ → «بیا هم پرانیزه».",
+  "macStep4": "یو ځل بیا په «بیا هم پرانیزه» کلیک وکړئ او د Mac پټنوم ولیکئ. له هغې وروسته Keyshara د تل په څېر پرانیستل کېږي.",
+  "macNote": "macOS 11 یا نوې نسخه اړینه ده. د «بیا هم پرانیزه» تڼۍ په ترتیباتو کې یوازې هغه وخت ښکاري چې تاسو د اپلیکیشن د پرانیستلو هڅه کړې وي.",
+  "macMockApps": "اپلیکیشنونه",
+  "macMockNotOpened": "«Keyshara» پرانیستل نه شو",
+  "macMockDone": "بشپړ",
+  "macMockTrash": "کثافاتو ته ولېږدوه",
+  "macMockSecurity": "امنیت",
+  "macMockBlocked": "«Keyshara» ستاسو د Mac د ساتنې لپاره بند شو.",
+  "macMockOpenAnyway": "بیا هم پرانیزه"
 }

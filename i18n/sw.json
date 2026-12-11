@@ -132,5 +132,20 @@
   "apkMockPpTitle": "Imezuiwa na Play Protect",
   "apkMockDetails": "Maelezo zaidi",
   "apkMockOk": "Sawa",
-  "apkMockInstallAnyway": "Sakinisha tu"
+  "apkMockInstallAnyway": "Sakinisha tu",
+  "macLead": "Mara ya kwanza unapofungua Keyshara, Mac yako itakuomba uthibitishe. Unahitaji kufanya hivi mara moja tu.",
+  "macGroupInstall": "Kusakinisha",
+  "macStep1": "Fungua Keyshara.dmg kisha buruta Keyshara hadi kwenye folda ya “Programu”.",
+  "macStep2": "Fungua Keyshara. Mac yako ikisema haiwezi kuthibitisha programu, bofya “Nimemaliza”.",
+  "macGroupSettings": "Katika Mipangilio",
+  "macStep3": "Mipangilio ya Mfumo → Faragha na Usalama → sogeza chini → “Fungua Hata Hivyo”.",
+  "macStep4": "Bofya “Fungua Hata Hivyo” tena na uweke nenosiri la Mac yako. Baada ya hapo Keyshara itafunguka kama kawaida.",
+  "macNote": "Inahitaji macOS 11 au toleo jipya zaidi. Kitufe cha “Fungua Hata Hivyo” huonekana kwenye Mipangilio tu baada ya kujaribu kufungua programu.",
+  "macMockApps": "Programu",
+  "macMockNotOpened": "“Keyshara” Haikufunguliwa",
+  "macMockDone": "Nimemaliza",
+  "macMockTrash": "Hamishia kwenye Tupio",
+  "macMockSecurity": "Usalama",
+  "macMockBlocked": "“Keyshara” imezuiwa ili kulinda Mac yako.",
+  "macMockOpenAnyway": "Fungua Hata Hivyo"
 }

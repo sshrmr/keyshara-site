@@ -115,5 +115,20 @@
   "apkMockPpTitle": "ຖືກບລັອກໂດຍ Play Protect",
   "apkMockDetails": "ລາຍລະອຽດເພີ່ມເຕີມ",
   "apkMockOk": "ຕົກລົງ",
-  "apkMockInstallAnyway": "ຕິດຕັ້ງຕໍ່ໄປ"
+  "apkMockInstallAnyway": "ຕິດຕັ້ງຕໍ່ໄປ",
+  "macLead": "ເມື່ອທ່ານເປີດ Keyshara ເປັນເທື່ອທຳອິດ, Mac ຂອງທ່ານຈະຂໍໃຫ້ຢືນຢັນ. ທ່ານຕ້ອງເຮັດແບບນີ້ພຽງເທື່ອດຽວ.",
+  "macGroupInstall": "ຕິດຕັ້ງ",
+  "macStep1": "ເປີດ Keyshara.dmg ແລະ ລາກ Keyshara ໄປໃສ່ໂຟນເດີ “ແອັບພລິເຄຊັນ”.",
+  "macStep2": "ເປີດ Keyshara. ຖ້າ Mac ບອກວ່າບໍ່ສາມາດກວດສອບແອັບໄດ້, ໃຫ້ຄລິກ “ແລ້ວໆ”.",
+  "macGroupSettings": "ໃນການຕັ້ງຄ່າ",
+  "macStep3": "ການຕັ້ງຄ່າລະບົບ → ຄວາມເປັນສ່ວນຕົວ ແລະ ຄວາມປອດໄພ → ເລື່ອນລົງ → “ເປີດຕໍ່ໄປ”.",
+  "macStep4": "ຄລິກ “ເປີດຕໍ່ໄປ” ອີກເທື່ອໜຶ່ງ ແລະ ໃສ່ລະຫັດຜ່ານ Mac ຂອງທ່ານ. ຫຼັງຈາກນັ້ນ Keyshara ຈະເປີດຕາມປົກກະຕິ.",
+  "macNote": "ຕ້ອງການ macOS 11 ຫຼື ໃໝ່ກວ່າ. ປຸ່ມ “ເປີດຕໍ່ໄປ” ຈະປາກົດໃນການຕັ້ງຄ່າຫຼັງຈາກທີ່ທ່ານພະຍາຍາມເປີດແອັບແລ້ວເທົ່ານັ້ນ.",
+  "macMockApps": "ແອັບພລິເຄຊັນ",
+  "macMockNotOpened": "ບໍ່ໄດ້ເປີດ “Keyshara”",
+  "macMockDone": "ແລ້ວໆ",
+  "macMockTrash": "ຍ້າຍໄປໃສ່ຖັງຂີ້ເຫຍື້ອ",
+  "macMockSecurity": "ຄວາມປອດໄພ",
+  "macMockBlocked": "“Keyshara” ຖືກບລັອກເພື່ອປົກປ້ອງ Mac ຂອງທ່ານ.",
+  "macMockOpenAnyway": "ເປີດຕໍ່ໄປ"
 }

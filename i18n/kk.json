@@ -132,5 +132,20 @@
   "apkMockPpTitle": "Play Protect бөгеді",
   "apkMockDetails": "Толығырақ",
   "apkMockOk": "Жарайды",
-  "apkMockInstallAnyway": "Бәрібір орнату"
+  "apkMockInstallAnyway": "Бәрібір орнату",
+  "macLead": "Keyshara-ны алғаш ашқанда Mac растауды сұрайды. Мұны бір рет қана істеу керек.",
+  "macGroupInstall": "Орнату",
+  "macStep1": "Keyshara.dmg файлын ашып, Keyshara-ны «Қолданбалар» қалтасына сүйреңіз.",
+  "macStep2": "Keyshara-ны ашыңыз. Mac қолданбаны тексере алмайтынын айтса, «Дайын» түймесін басыңыз.",
+  "macGroupSettings": "Параметрлерде",
+  "macStep3": "Жүйе параметрлері → Құпиялылық және қауіпсіздік → төменде «Бәрібір ашу».",
+  "macStep4": "Тағы бір рет «Бәрібір ашу» және Mac құпиясөзі. Әрі қарай Keyshara әдеттегідей ашылады.",
+  "macNote": "macOS 11 немесе одан жаңасы қажет. «Бәрібір ашу» түймесі параметрлерде қолданбаны ашуға әрекет жасағаннан кейін ғана пайда болады.",
+  "macMockApps": "Қолданбалар",
+  "macMockNotOpened": "«Keyshara» ашылмады",
+  "macMockDone": "Дайын",
+  "macMockTrash": "Себетке жылжыту",
+  "macMockSecurity": "Қауіпсіздік",
+  "macMockBlocked": "«Keyshara» Mac құрылғысын қорғау үшін бұғатталды.",
+  "macMockOpenAnyway": "Бәрібір ашу"
 }

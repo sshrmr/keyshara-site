@@ -144,5 +144,20 @@
   "apkMockPpTitle": "Блокирано од Play Protect",
   "apkMockDetails": "Повеќе детали",
   "apkMockOk": "Во ред",
-  "apkMockInstallAnyway": "Сепак инсталирај"
+  "apkMockInstallAnyway": "Сепак инсталирај",
+  "macLead": "Кога првпат ќе ја отворите Keyshara, Mac ќе побара потврда. Ова треба да се направи само еднаш.",
+  "macGroupInstall": "Инсталирање",
+  "macStep1": "Отворете ја Keyshara.dmg и повлечете ја Keyshara во папката „Апликации“.",
+  "macStep2": "Отворете ја Keyshara. Ако Mac каже дека не може да ја потврди апликацијата, кликнете „Готово“.",
+  "macGroupSettings": "Во поставките",
+  "macStep3": "Системски поставки → Приватност и безбедност → лизгајте надолу → „Сепак отвори“.",
+  "macStep4": "Кликнете „Сепак отвори“ уште еднаш и внесете ја лозинката на Mac. Потоа Keyshara се отвора како и обично.",
+  "macNote": "Потребен е macOS 11 или понов. Копчето „Сепак отвори“ се појавува во поставките само откако ќе се обидете да ја отворите апликацијата.",
+  "macMockApps": "Апликации",
+  "macMockNotOpened": "„Keyshara“ не е отворена",
+  "macMockDone": "Готово",
+  "macMockTrash": "Премести во Корпа",
+  "macMockSecurity": "Безбедност",
+  "macMockBlocked": "„Keyshara“ е блокирана за да се заштити вашиот Mac.",
+  "macMockOpenAnyway": "Сепак отвори"
 }

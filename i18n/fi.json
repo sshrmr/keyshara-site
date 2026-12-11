@@ -135,5 +135,20 @@
   "apkMockPpTitle": "Play Protect esti asennuksen",
   "apkMockDetails": "Lisätietoja",
   "apkMockOk": "OK",
-  "apkMockInstallAnyway": "Asenna silti"
+  "apkMockInstallAnyway": "Asenna silti",
+  "macLead": "Kun avaat Keysharan ensimmäisen kerran, Mac pyytää sinua vahvistamaan sen. Tämä tehdään vain kerran.",
+  "macGroupInstall": "Asennus",
+  "macStep1": "Avaa Keyshara.dmg ja vedä Keyshara ”Ohjelmat”-kansioon.",
+  "macStep2": "Avaa Keyshara. Jos Mac ilmoittaa, ettei se voi tarkistaa appia, klikkaa ”Valmis”.",
+  "macGroupSettings": "Asetuksissa",
+  "macStep3": "Järjestelmäasetukset → Tietosuoja ja suojaus → vieritä alas → ”Avaa silti”.",
+  "macStep4": "Klikkaa ”Avaa silti” vielä kerran ja anna Macin salasana. Sen jälkeen Keyshara avautuu tavalliseen tapaan.",
+  "macNote": "Vaatii macOS 11:n tai uudemman. ”Avaa silti”-painike tulee asetuksiin näkyviin vasta, kun olet yrittänyt avata apin.",
+  "macMockApps": "Ohjelmat",
+  "macMockNotOpened": "”Keyshara” ei avautunut",
+  "macMockDone": "Valmis",
+  "macMockTrash": "Siirrä roskakoriin",
+  "macMockSecurity": "Suojaus",
+  "macMockBlocked": "”Keyshara” estettiin Macin suojaamiseksi.",
+  "macMockOpenAnyway": "Avaa silti"
 }

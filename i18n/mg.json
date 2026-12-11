@@ -136,5 +136,20 @@
   "apkMockPpTitle": "Nosakanan’ny Play Protect",
   "apkMockDetails": "Antsipiriany fanampiny",
   "apkMockOk": "OK",
-  "apkMockInstallAnyway": "Apetraho ihany"
+  "apkMockInstallAnyway": "Apetraho ihany",
+  "macLead": "Rehefa manokatra Keyshara voalohany ianao, hangataka fanamafisana ny Mac-nao. Indray mandeha ihany no ilaina izany.",
+  "macGroupInstall": "Fametrahana",
+  "macStep1": "Sokafy ny Keyshara.dmg ary sintony ho ao amin’ny lahatahiry “Fampiharana” ny Keyshara.",
+  "macStep2": "Sokafy ny Keyshara. Raha milaza ny Mac-nao fa tsy afaka manamarina ny fampiharana izy, tsindrio ny “Vita”.",
+  "macGroupSettings": "Ao amin’ny Fikirana",
+  "macStep3": "Fikirana ny Rafitra → Fiainana manokana sy Fiarovana → midina any ambany → “Sokafy ihany”.",
+  "macStep4": "Tsindrio indray ny “Sokafy ihany” ary ampidiro ny tenimiafin’ny Mac-nao. Aorian’izay dia hisokatra toy ny mahazatra ny Keyshara.",
+  "macNote": "Mila macOS 11 na vaovao kokoa. Tsy miseho ao amin’ny Fikirana ny bokotra “Sokafy ihany” raha tsy efa nanandrana nanokatra ny fampiharana ianao.",
+  "macMockApps": "Fampiharana",
+  "macMockNotOpened": "Tsy nisokatra ny “Keyshara”",
+  "macMockDone": "Vita",
+  "macMockTrash": "Afindra any amin’ny Fanariam-pako",
+  "macMockSecurity": "Fiarovana",
+  "macMockBlocked": "Nosakanana ny “Keyshara” mba hiarovana ny Mac-nao.",
+  "macMockOpenAnyway": "Sokafy ihany"
 }

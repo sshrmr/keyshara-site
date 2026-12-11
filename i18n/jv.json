@@ -126,5 +126,20 @@
   "apkMockPpTitle": "Diblokir Play Protect",
   "apkMockDetails": "Rincian liyané",
   "apkMockOk": "OK",
-  "apkMockInstallAnyway": "Tetep instal"
+  "apkMockInstallAnyway": "Tetep instal",
+  "macLead": "Nalika sepisanan mbukak Keyshara, Mac sampeyan bakal njaluk konfirmasi. Iki mung perlu ditindakake sepisan.",
+  "macGroupInstall": "Instal",
+  "macStep1": "Bukak Keyshara.dmg banjur seret Keyshara menyang folder “Aplikasi”.",
+  "macStep2": "Bukak Keyshara. Yen Mac sampeyan kandha ora bisa verifikasi aplikasi, klik “Rampung”.",
+  "macGroupSettings": "Ing Setelan",
+  "macStep3": "Setelan Sistem → Privasi & Keamanan → gulung mudhun → “Tetep Bukak”.",
+  "macStep4": "Klik “Tetep Bukak” maneh lan lebokna sandhi Mac sampeyan. Sawise iku Keyshara bakal kebukak kaya biasane.",
+  "macNote": "Mbutuhake macOS 11 utawa luwih anyar. Tombol “Tetep Bukak” mung katon ing Setelan sawise sampeyan nyoba mbukak aplikasi.",
+  "macMockApps": "Aplikasi",
+  "macMockNotOpened": "“Keyshara” Ora Dibukak",
+  "macMockDone": "Rampung",
+  "macMockTrash": "Pindhah menyang Tong Sampah",
+  "macMockSecurity": "Keamanan",
+  "macMockBlocked": "“Keyshara” diblokir kanggo nglindhungi Mac sampeyan.",
+  "macMockOpenAnyway": "Tetep Bukak"
 }

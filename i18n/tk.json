@@ -133,5 +133,20 @@
   "apkMockPpTitle": "Play Protect tarapyndan petiklendi",
   "apkMockDetails": "Has giňişleýin",
   "apkMockOk": "Bolýar",
-  "apkMockInstallAnyway": "Her niçigem bolsa gurna"
+  "apkMockInstallAnyway": "Her niçigem bolsa gurna",
+  "macLead": "Keyshara-ny ilkinji gezek açanyňyzda, Mac sizden tassyklamagy sorar. Muny diňe bir gezek etmeli.",
+  "macGroupInstall": "Gurnamak",
+  "macStep1": "Keyshara.dmg faýlyny açyň we Keyshara-ny “Programmalar” bukjasyna süýräň.",
+  "macStep2": "Keyshara-ny açyň. Eger Mac programmany barlap bilmeýändigini aýtsa, “Taýýar” düwmesine basyň.",
+  "macGroupSettings": "Sazlamalarda",
+  "macStep3": "Ulgam sazlamalary → Gizlinlik we howpsuzlyk → aşak süýşüriň → “Ýöne açmak”.",
+  "macStep4": "Ýene bir gezek “Ýöne açmak” düwmesine basyň we Mac parolyny giriziň. Şondan soň Keyshara adatdakysy ýaly açylýar.",
+  "macNote": "macOS 11 ýa-da täzesi gerek. “Ýöne açmak” düwmesi sazlamalarda diňe programmany açmaga synanyşanyňyzdan soň peýda bolýar.",
+  "macMockApps": "Programmalar",
+  "macMockNotOpened": "“Keyshara” açylmady",
+  "macMockDone": "Taýýar",
+  "macMockTrash": "Zibil gutusyna geçir",
+  "macMockSecurity": "Howpsuzlyk",
+  "macMockBlocked": "“Keyshara” Mac-yňyzy goramak üçin bloklandy.",
+  "macMockOpenAnyway": "Ýöne açmak"
 }

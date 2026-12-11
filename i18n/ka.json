@@ -137,5 +137,20 @@
   "apkMockPpTitle": "დაბლოკილია Play Protect-ის მიერ",
   "apkMockDetails": "მეტი დეტალი",
   "apkMockOk": "კარგი",
-  "apkMockInstallAnyway": "მაინც ინსტალაცია"
+  "apkMockInstallAnyway": "მაინც ინსტალაცია",
+  "macLead": "Keyshara-ს პირველად გახსნისას Mac დადასტურებას მოგთხოვთ. ეს მხოლოდ ერთხელ არის საჭირო.",
+  "macGroupInstall": "ინსტალაცია",
+  "macStep1": "გახსენით Keyshara.dmg და გადაიტანეთ Keyshara საქაღალდეში „აპლიკაციები“.",
+  "macStep2": "გახსენით Keyshara. თუ Mac იტყვის, რომ აპის შემოწმება ვერ ხერხდება, დააწკაპუნეთ „მზადაა“.",
+  "macGroupSettings": "პარამეტრებში",
+  "macStep3": "სისტემის პარამეტრები → კონფიდენციალურობა და უსაფრთხოება → ჩამოსქროლეთ ქვემოთ → „მაინც გახსნა“.",
+  "macStep4": "კიდევ ერთხელ დააწკაპუნეთ „მაინც გახსნა“ და შეიყვანეთ Mac-ის პაროლი. ამის შემდეგ Keyshara ჩვეულებრივ გაიხსნება.",
+  "macNote": "საჭიროა macOS 11 ან უფრო ახალი. ღილაკი „მაინც გახსნა“ პარამეტრებში მხოლოდ აპის გახსნის მცდელობის შემდეგ ჩნდება.",
+  "macMockApps": "აპლიკაციები",
+  "macMockNotOpened": "„Keyshara“ არ გაიხსნა",
+  "macMockDone": "მზადაა",
+  "macMockTrash": "ნაგავში გადატანა",
+  "macMockSecurity": "უსაფრთხოება",
+  "macMockBlocked": "„Keyshara“ დაიბლოკა თქვენი Mac-ის დასაცავად.",
+  "macMockOpenAnyway": "მაინც გახსნა"
 }

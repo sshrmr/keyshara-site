@@ -115,5 +115,20 @@
   "apkMockPpTitle": "已被 Play Protect 拦截",
   "apkMockDetails": "更多详情",
   "apkMockOk": "确定",
-  "apkMockInstallAnyway": "仍然安装"
+  "apkMockInstallAnyway": "仍然安装",
+  "macLead": "首次打开 Keyshara 时，Mac 会要求你确认。此操作只需进行一次。",
+  "macGroupInstall": "安装",
+  "macStep1": "打开 Keyshara.dmg，将 Keyshara 拖到“应用程序”文件夹。",
+  "macStep2": "打开 Keyshara。如果 Mac 提示无法验证该应用，请点按“完成”。",
+  "macGroupSettings": "在设置中",
+  "macStep3": "系统设置→隐私与安全性→向下滚动→“仍要打开”。",
+  "macStep4": "再次点按“仍要打开”并输入 Mac 密码。之后 Keyshara 即可正常打开。",
+  "macNote": "需要 macOS 11 或更高版本。只有在尝试打开应用后，设置中才会出现“仍要打开”按钮。",
+  "macMockApps": "应用程序",
+  "macMockNotOpened": "未打开“Keyshara”",
+  "macMockDone": "完成",
+  "macMockTrash": "移到废纸篓",
+  "macMockSecurity": "安全性",
+  "macMockBlocked": "“Keyshara”已被阻止以保护你的 Mac。",
+  "macMockOpenAnyway": "仍要打开"
 }

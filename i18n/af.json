@@ -136,5 +136,20 @@
   "apkMockPpTitle": "Deur Play Protect geblokkeer",
   "apkMockDetails": "Meer besonderhede",
   "apkMockOk": "OK",
-  "apkMockInstallAnyway": "Installeer in elk geval"
+  "apkMockInstallAnyway": "Installeer in elk geval",
+  "macLead": "Die eerste keer dat jy Keyshara oopmaak, vra jou Mac jou om te bevestig. Jy hoef dit net een keer te doen.",
+  "macGroupInstall": "Installeer",
+  "macStep1": "Maak Keyshara.dmg oop en sleep Keyshara na die “Programme”-vouer.",
+  "macStep2": "Maak Keyshara oop. As jou Mac sê dit kan nie die program verifieer nie, klik “Klaar”.",
+  "macGroupSettings": "In Instellings",
+  "macStep3": "Stelselinstellings → Privaatheid en sekuriteit → rol af → “Maak in elk geval oop”.",
+  "macStep4": "Klik weer “Maak in elk geval oop” en voer jou Mac-wagwoord in. Daarna maak Keyshara soos gewoonlik oop.",
+  "macNote": "Vereis macOS 11 of later. Die “Maak in elk geval oop”-knoppie verskyn eers in Instellings nadat jy probeer het om die program oop te maak.",
+  "macMockApps": "Programme",
+  "macMockNotOpened": "“Keyshara” is nie oopgemaak nie",
+  "macMockDone": "Klaar",
+  "macMockTrash": "Skuif na asblik",
+  "macMockSecurity": "Sekuriteit",
+  "macMockBlocked": "“Keyshara” is geblokkeer om jou Mac te beskerm.",
+  "macMockOpenAnyway": "Maak in elk geval oop"
 }

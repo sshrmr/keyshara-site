@@ -138,5 +138,20 @@
   "apkMockPpTitle": "Play Protect آن را مسدود کرد",
   "apkMockDetails": "جزئیات بیشتر",
   "apkMockOk": "تأیید",
-  "apkMockInstallAnyway": "درهرصورت نصب شود"
+  "apkMockInstallAnyway": "درهرصورت نصب شود",
+  "macLead": "وقتی Keyshara را برای اولین بار باز می‌کنید، Mac از شما تأیید می‌خواهد. این کار فقط یک بار لازم است.",
+  "macGroupInstall": "نصب",
+  "macStep1": "Keyshara.dmg را باز کنید و Keyshara را به پوشهٔ «برنامه‌ها» بکشید.",
+  "macStep2": "Keyshara را باز کنید. اگر Mac گفت که نمی‌تواند برنامه را تأیید کند، روی «انجام شد» کلیک کنید.",
+  "macGroupSettings": "در تنظیمات",
+  "macStep3": "تنظیمات سیستم → حریم خصوصی و امنیت → به پایین بروید → «در هر صورت باز شود».",
+  "macStep4": "دوباره روی «در هر صورت باز شود» کلیک کنید و رمز Mac را وارد کنید. پس از آن Keyshara مثل همیشه باز می‌شود.",
+  "macNote": "به macOS 11 یا جدیدتر نیاز دارد. دکمهٔ «در هر صورت باز شود» فقط پس از تلاش برای باز کردن برنامه در تنظیمات ظاهر می‌شود.",
+  "macMockApps": "برنامه‌ها",
+  "macMockNotOpened": "«Keyshara» باز نشد",
+  "macMockDone": "انجام شد",
+  "macMockTrash": "انتقال به سطل زباله",
+  "macMockSecurity": "امنیت",
+  "macMockBlocked": "«Keyshara» برای محافظت از Mac شما مسدود شد.",
+  "macMockOpenAnyway": "در هر صورت باز شود"
 }

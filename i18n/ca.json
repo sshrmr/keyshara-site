@@ -139,5 +139,20 @@
   "apkMockPpTitle": "Bloquejada per Play Protect",
   "apkMockDetails": "Més detalls",
   "apkMockOk": "D’acord",
-  "apkMockInstallAnyway": "Instal·la igualment"
+  "apkMockInstallAnyway": "Instal·la igualment",
+  "macLead": "La primera vegada que obris Keyshara, el Mac et demanarà que ho confirmis. Només cal fer-ho una vegada.",
+  "macGroupInstall": "Instal·lació",
+  "macStep1": "Obre Keyshara.dmg i arrossega Keyshara a la carpeta «Aplicacions».",
+  "macStep2": "Obre Keyshara. Si el Mac diu que no pot verificar l’app, fes clic a «Fet».",
+  "macGroupSettings": "A la configuració",
+  "macStep3": "Configuració del Sistema → Privacitat i seguretat → desplaça’t avall → «Obrir igualment».",
+  "macStep4": "Fes clic a «Obrir igualment» un altre cop i introdueix la contrasenya del Mac. Després, Keyshara s’obrirà com sempre.",
+  "macNote": "Cal macOS 11 o posterior. El botó «Obrir igualment» només apareix a la configuració després d’intentar obrir l’app.",
+  "macMockApps": "Aplicacions",
+  "macMockNotOpened": "No s’ha obert «Keyshara»",
+  "macMockDone": "Fet",
+  "macMockTrash": "Traslladar a la paperera",
+  "macMockSecurity": "Seguretat",
+  "macMockBlocked": "S’ha bloquejat «Keyshara» per protegir el Mac.",
+  "macMockOpenAnyway": "Obrir igualment"
 }

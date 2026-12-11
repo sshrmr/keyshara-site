@@ -140,5 +140,20 @@
   "apkMockPpTitle": "Wedi'i rwystro gan Play Protect",
   "apkMockDetails": "Rhagor o fanylion",
   "apkMockOk": "Iawn",
-  "apkMockInstallAnyway": "Gosod beth bynnag"
+  "apkMockInstallAnyway": "Gosod beth bynnag",
+  "macLead": "Y tro cyntaf y byddwch yn agor Keyshara, bydd eich Mac yn gofyn i chi gadarnhau. Dim ond unwaith mae angen gwneud hyn.",
+  "macGroupInstall": "Gosod",
+  "macStep1": "Agorwch Keyshara.dmg a llusgwch Keyshara i’r ffolder “Rhaglenni”.",
+  "macStep2": "Agorwch Keyshara. Os yw eich Mac yn dweud na all wirio’r ap, cliciwch “Gorffen”.",
+  "macGroupSettings": "Yn y Gosodiadau",
+  "macStep3": "Gosodiadau’r System → Preifatrwydd a Diogelwch → sgroliwch i lawr → “Agor Beth Bynnag”.",
+  "macStep4": "Cliciwch “Agor Beth Bynnag” unwaith eto a rhowch gyfrinair eich Mac. Ar ôl hynny bydd Keyshara yn agor fel arfer.",
+  "macNote": "Angen macOS 11 neu’n hwyrach. Dim ond ar ôl i chi geisio agor yr ap y mae’r botwm “Agor Beth Bynnag” yn ymddangos yn y Gosodiadau.",
+  "macMockApps": "Rhaglenni",
+  "macMockNotOpened": "Heb agor “Keyshara”",
+  "macMockDone": "Gorffen",
+  "macMockTrash": "Symud i’r Bin Sbwriel",
+  "macMockSecurity": "Diogelwch",
+  "macMockBlocked": "Cafodd “Keyshara” ei rwystro i ddiogelu eich Mac.",
+  "macMockOpenAnyway": "Agor Beth Bynnag"
 }

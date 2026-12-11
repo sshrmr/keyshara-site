@@ -130,5 +130,20 @@
   "apkMockPpTitle": "Play Protect-ek blokeatu du",
   "apkMockDetails": "Xehetasun gehiago",
   "apkMockOk": "Ados",
-  "apkMockInstallAnyway": "Instalatu hala ere"
+  "apkMockInstallAnyway": "Instalatu hala ere",
+  "macLead": "Keyshara lehen aldiz irekitzean, Mac-ak berresteko eskatuko dizu. Behin bakarrik egin behar da.",
+  "macGroupInstall": "Instalazioa",
+  "macStep1": "Ireki Keyshara.dmg eta arrastatu Keyshara «Aplikazioak» karpetara.",
+  "macStep2": "Ireki Keyshara. Mac-ak aplikazioa egiaztatu ezin duela esaten badu, egin klik «Eginda» aukeran.",
+  "macGroupSettings": "Ezarpenetan",
+  "macStep3": "Sistemaren ezarpenak → Pribatutasuna eta segurtasuna → korritu behera → «Ireki hala ere».",
+  "macStep4": "Egin klik berriro «Ireki hala ere» aukeran eta idatzi Mac-eko pasahitza. Hortik aurrera, Keyshara ohi bezala irekiko da.",
+  "macNote": "macOS 11 edo berriagoa behar da. «Ireki hala ere» botoia ezarpenetan agertzen da aplikazioa irekitzen saiatu ondoren soilik.",
+  "macMockApps": "Aplikazioak",
+  "macMockNotOpened": "Ez da ireki «Keyshara»",
+  "macMockDone": "Eginda",
+  "macMockTrash": "Bota zakarrontzira",
+  "macMockSecurity": "Segurtasuna",
+  "macMockBlocked": "«Keyshara» blokeatu egin da Mac-a babesteko.",
+  "macMockOpenAnyway": "Ireki hala ere"
 }

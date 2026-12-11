@@ -136,5 +136,20 @@
   "apkMockPpTitle": "Play Protect에서 차단함",
   "apkMockDetails": "세부정보 더보기",
   "apkMockOk": "확인",
-  "apkMockInstallAnyway": "무시하고 설치"
+  "apkMockInstallAnyway": "무시하고 설치",
+  "macLead": "Keyshara를 처음 열 때 Mac에서 확인을 요청합니다. 이 작업은 한 번만 하면 됩니다.",
+  "macGroupInstall": "설치",
+  "macStep1": "Keyshara.dmg를 열고 Keyshara를 “응용 프로그램” 폴더로 드래그하세요.",
+  "macStep2": "Keyshara를 여세요. Mac에서 앱을 확인할 수 없다고 하면 “완료”를 클릭하세요.",
+  "macGroupSettings": "설정에서",
+  "macStep3": "시스템 설정 → 개인정보 보호 및 보안 → 아래로 스크롤 → “그래도 열기”",
+  "macStep4": "“그래도 열기”를 한 번 더 클릭하고 Mac 암호를 입력하세요. 그 후에는 Keyshara가 평소처럼 열립니다.",
+  "macNote": "macOS 11 이상이 필요합니다. “그래도 열기” 버튼은 앱을 열려고 시도한 후에만 설정에 나타납니다.",
+  "macMockApps": "응용 프로그램",
+  "macMockNotOpened": "“Keyshara”이(가) 열리지 않음",
+  "macMockDone": "완료",
+  "macMockTrash": "휴지통으로 이동",
+  "macMockSecurity": "보안",
+  "macMockBlocked": "Mac을 보호하기 위해 “Keyshara”이(가) 차단되었습니다.",
+  "macMockOpenAnyway": "그래도 열기"
 }

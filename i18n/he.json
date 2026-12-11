@@ -139,5 +139,20 @@
   "apkMockPpTitle": "נחסם על ידי Play Protect",
   "apkMockDetails": "פרטים נוספים",
   "apkMockOk": "אישור",
-  "apkMockInstallAnyway": "להתקין בכל זאת"
+  "apkMockInstallAnyway": "להתקין בכל זאת",
+  "macLead": "בפעם הראשונה שתפתחו את Keyshara, ה‑Mac יבקש מכם לאשר. צריך לעשות זאת רק פעם אחת.",
+  "macGroupInstall": "התקנה",
+  "macStep1": "פתחו את Keyshara.dmg וגררו את Keyshara לתיקייה ”יישומים”.",
+  "macStep2": "פתחו את Keyshara. אם ה‑Mac מודיע שאינו יכול לאמת את היישום, לחצו על ”סיום”.",
+  "macGroupSettings": "בהגדרות",
+  "macStep3": "הגדרות המערכת → פרטיות ואבטחה → גללו למטה → ”פתח בכל זאת”.",
+  "macStep4": "לחצו שוב על ”פתח בכל זאת” והזינו את הסיסמה של ה‑Mac. מעכשיו Keyshara ייפתח כרגיל.",
+  "macNote": "נדרש macOS 11 ואילך. הכפתור ”פתח בכל זאת” מופיע בהגדרות רק אחרי שניסיתם לפתוח את היישום.",
+  "macMockApps": "יישומים",
+  "macMockNotOpened": "”Keyshara” לא נפתח",
+  "macMockDone": "סיום",
+  "macMockTrash": "העבר לפח",
+  "macMockSecurity": "אבטחה",
+  "macMockBlocked": "”Keyshara” נחסם כדי להגן על ה‑Mac שלך.",
+  "macMockOpenAnyway": "פתח בכל זאת"
 }

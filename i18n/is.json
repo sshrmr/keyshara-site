@@ -135,5 +135,20 @@
   "apkMockPpTitle": "Play Protect lokaði á þetta",
   "apkMockDetails": "Nánari upplýsingar",
   "apkMockOk": "Í lagi",
-  "apkMockInstallAnyway": "Setja upp samt"
+  "apkMockInstallAnyway": "Setja upp samt",
+  "macLead": "Þegar þú opnar Keyshara í fyrsta sinn biður Mac-tölvan þig að staðfesta. Þú þarft aðeins að gera þetta einu sinni.",
+  "macGroupInstall": "Uppsetning",
+  "macStep1": "Opnaðu Keyshara.dmg og dragðu Keyshara í möppuna „Forrit“.",
+  "macStep2": "Opnaðu Keyshara. Ef Mac-tölvan segist ekki geta staðfest forritið skaltu smella á „Lokið“.",
+  "macGroupSettings": "Í stillingum",
+  "macStep3": "Kerfisstillingar → Persónuvernd og öryggi → skrunaðu niður → „Opna samt“.",
+  "macStep4": "Smelltu aftur á „Opna samt“ og sláðu inn aðgangsorð Mac-tölvunnar. Eftir það opnast Keyshara eins og venjulega.",
+  "macNote": "Krefst macOS 11 eða nýrra. Hnappurinn „Opna samt“ birtist aðeins í stillingum eftir að þú hefur reynt að opna forritið.",
+  "macMockApps": "Forrit",
+  "macMockNotOpened": "„Keyshara“ var ekki opnað",
+  "macMockDone": "Lokið",
+  "macMockTrash": "Færa í ruslið",
+  "macMockSecurity": "Öryggi",
+  "macMockBlocked": "„Keyshara“ var lokað til að vernda Mac-tölvuna þína.",
+  "macMockOpenAnyway": "Opna samt"
 }

@@ -140,5 +140,20 @@
   "apkMockPpTitle": "Blocată de Play Protect",
   "apkMockDetails": "Mai multe detalii",
   "apkMockOk": "OK",
-  "apkMockInstallAnyway": "Instalează oricum"
+  "apkMockInstallAnyway": "Instalează oricum",
+  "macLead": "Prima dată când deschideți Keyshara, Mac-ul vă va cere să confirmați. Trebuie să faceți asta o singură dată.",
+  "macGroupInstall": "Instalare",
+  "macStep1": "Deschideți Keyshara.dmg și trageți Keyshara în dosarul „Aplicații”.",
+  "macStep2": "Deschideți Keyshara. Dacă Mac-ul spune că nu poate verifica aplicația, faceți clic pe „Gata”.",
+  "macGroupSettings": "În Configurări",
+  "macStep3": "Configurări sistem → Confidențialitate și securitate → derulați în jos → „Deschide oricum”.",
+  "macStep4": "Faceți clic încă o dată pe „Deschide oricum” și introduceți parola Mac-ului. După aceea, Keyshara se deschide normal.",
+  "macNote": "Necesită macOS 11 sau o versiune ulterioară. Butonul „Deschide oricum” apare în Configurări doar după ce încercați să deschideți aplicația.",
+  "macMockApps": "Aplicații",
+  "macMockNotOpened": "„Keyshara” nu a fost deschisă",
+  "macMockDone": "Gata",
+  "macMockTrash": "Mută la coș",
+  "macMockSecurity": "Securitate",
+  "macMockBlocked": "„Keyshara” a fost blocată pentru a vă proteja Mac-ul.",
+  "macMockOpenAnyway": "Deschide oricum"
 }

@@ -145,5 +145,20 @@
   "apkMockPpTitle": "Bloquée par Play Protect",
   "apkMockDetails": "Plus de détails",
   "apkMockOk": "OK",
-  "apkMockInstallAnyway": "Installer quand même"
+  "apkMockInstallAnyway": "Installer quand même",
+  "macLead": "La première fois que vous ouvrez Keyshara, votre Mac vous demande de confirmer. Vous n’aurez à le faire qu’une seule fois.",
+  "macGroupInstall": "Installation",
+  "macStep1": "Ouvrez Keyshara.dmg et faites glisser Keyshara dans le dossier « Applications ».",
+  "macStep2": "Ouvrez Keyshara. Si votre Mac indique qu’il ne peut pas vérifier l’app, cliquez sur « Terminé ».",
+  "macGroupSettings": "Dans les Réglages",
+  "macStep3": "Réglages Système → Confidentialité et sécurité → faites défiler vers le bas → « Ouvrir quand même ».",
+  "macStep4": "Cliquez à nouveau sur « Ouvrir quand même » et saisissez le mot de passe de votre Mac. Ensuite, Keyshara s’ouvre normalement.",
+  "macNote": "Nécessite macOS 11 ou version ultérieure. Le bouton « Ouvrir quand même » n’apparaît dans les Réglages qu’après une tentative d’ouverture de l’app.",
+  "macMockApps": "Applications",
+  "macMockNotOpened": "« Keyshara » n’a pas été ouvert",
+  "macMockDone": "Terminé",
+  "macMockTrash": "Placer dans la corbeille",
+  "macMockSecurity": "Sécurité",
+  "macMockBlocked": "« Keyshara » a été bloqué pour protéger votre Mac.",
+  "macMockOpenAnyway": "Ouvrir quand même"
 }

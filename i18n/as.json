@@ -129,5 +129,20 @@
   "apkMockPpTitle": "Play Protect-এ অৱৰোধ কৰিছে",
   "apkMockDetails": "অধিক বিৱৰণ",
   "apkMockOk": "ঠিক আছে",
-  "apkMockInstallAnyway": "তথাপি ইনষ্টল কৰক"
+  "apkMockInstallAnyway": "তথাপি ইনষ্টল কৰক",
+  "macLead": "আপুনি প্ৰথমবাৰ Keyshara খোলোঁতে আপোনাৰ Mac-এ নিশ্চিত কৰিবলৈ ক’ব। এইটো মাত্ৰ এবাৰ কৰিব লাগিব।",
+  "macGroupInstall": "ইনষ্টল",
+  "macStep1": "Keyshara.dmg খোলক আৰু Keyshara “এপ্লিকেচনসমূহ” ফ’ল্ডাৰলৈ টানি নিয়ক।",
+  "macStep2": "Keyshara খোলক। যদি আপোনাৰ Mac-এ কয় যে এপটো সত্যাপন কৰিব নোৱাৰি, তেন্তে “হ’ল” ক্লিক কৰক।",
+  "macGroupSettings": "ছেটিংছত",
+  "macStep3": "ছিষ্টেম ছেটিংছ → গোপনীয়তা আৰু সুৰক্ষা → তললৈ স্ক্ৰ’ল কৰক → “তথাপি খোলক”।",
+  "macStep4": "আকৌ এবাৰ “তথাপি খোলক” ক্লিক কৰক আৰু আপোনাৰ Mac-ৰ পাছৱৰ্ড দিয়ক। তাৰ পিছত Keyshara সদায়ৰ দৰে খোল খাব।",
+  "macNote": "macOS 11 বা তাতকৈ নতুন সংস্কৰণ লাগিব। এপটো খুলিবলৈ চেষ্টা কৰাৰ পিছতহে ছেটিংছত “তথাপি খোলক” বুটামটো দেখা যায়।",
+  "macMockApps": "এপ্লিকেচনসমূহ",
+  "macMockNotOpened": "“Keyshara” খোলা নহ’ল",
+  "macMockDone": "হ’ল",
+  "macMockTrash": "ট্ৰেশলৈ নিয়ক",
+  "macMockSecurity": "সুৰক্ষা",
+  "macMockBlocked": "আপোনাৰ Mac সুৰক্ষিত ৰাখিবলৈ “Keyshara” অৱৰোধ কৰা হৈছে।",
+  "macMockOpenAnyway": "তথাপি খোলক"
 }

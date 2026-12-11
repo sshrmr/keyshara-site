@@ -142,5 +142,20 @@
   "apkMockPpTitle": "Заблакіравана Play Protect",
   "apkMockDetails": "Падрабязней",
   "apkMockOk": "ОК",
-  "apkMockInstallAnyway": "Усе роўна ўсталяваць"
+  "apkMockInstallAnyway": "Усе роўна ўсталяваць",
+  "macLead": "Пры першым запуску Keyshara Mac папросіць пацвярджэнне. Гэта трэба зрабіць толькі адзін раз.",
+  "macGroupInstall": "Усталёўка",
+  "macStep1": "Адкрыйце Keyshara.dmg і перацягніце Keyshara ў папку «Праграмы».",
+  "macStep2": "Адкрыйце Keyshara. Калі Mac паведаміць, што не можа праверыць праграму, націсніце «Гатова».",
+  "macGroupSettings": "У наладах",
+  "macStep3": "Сістэмныя налады → Прыватнасць і бяспека → унізе «Усё роўна адкрыць».",
+  "macStep4": "Яшчэ раз «Усё роўна адкрыць» і пароль ад Mac. Далей Keyshara адкрываецца як звычайна.",
+  "macNote": "Патрабуецца macOS 11 або навейшая. Кнопка «Усё роўна адкрыць» з’яўляецца ў наладах толькі пасля спробы адкрыць праграму.",
+  "macMockApps": "Праграмы",
+  "macMockNotOpened": "«Keyshara» не адкрыта",
+  "macMockDone": "Гатова",
+  "macMockTrash": "Перамясціць у Сметніцу",
+  "macMockSecurity": "Бяспека",
+  "macMockBlocked": "«Keyshara» заблакіравана для абароны Mac.",
+  "macMockOpenAnyway": "Усё роўна адкрыць"
 }

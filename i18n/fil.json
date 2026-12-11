@@ -131,5 +131,20 @@
   "apkMockPpTitle": "Na-block ng Play Protect",
   "apkMockDetails": "Higit pang detalye",
   "apkMockOk": "OK",
-  "apkMockInstallAnyway": "I-install pa rin"
+  "apkMockInstallAnyway": "I-install pa rin",
+  "macLead": "Sa unang beses na bubuksan mo ang Keyshara, hihilingin ng iyong Mac na kumpirmahin mo ito. Isang beses mo lang ito kailangang gawin.",
+  "macGroupInstall": "Pag-install",
+  "macStep1": "Buksan ang Keyshara.dmg at i-drag ang Keyshara sa folder na “Applications”.",
+  "macStep2": "Buksan ang Keyshara. Kung sabihin ng iyong Mac na hindi nito ma-verify ang app, i-click ang “Tapos na”.",
+  "macGroupSettings": "Sa Settings",
+  "macStep3": "System Settings → Privacy & Security → mag-scroll pababa → “Buksan Pa Rin”.",
+  "macStep4": "I-click muli ang “Buksan Pa Rin” at ilagay ang password ng iyong Mac. Pagkatapos nito, magbubukas na ang Keyshara gaya ng dati.",
+  "macNote": "Kailangan ng macOS 11 o mas bago. Lumalabas lang ang button na “Buksan Pa Rin” sa Settings pagkatapos mong subukang buksan ang app.",
+  "macMockApps": "Applications",
+  "macMockNotOpened": "Hindi Nabuksan ang “Keyshara”",
+  "macMockDone": "Tapos na",
+  "macMockTrash": "Ilipat sa Basurahan",
+  "macMockSecurity": "Seguridad",
+  "macMockBlocked": "Na-block ang “Keyshara” para protektahan ang iyong Mac.",
+  "macMockOpenAnyway": "Buksan Pa Rin"
 }

@@ -136,5 +136,20 @@
   "apkMockPpTitle": "Užblokavo Play Protect",
   "apkMockDetails": "Daugiau informacijos",
   "apkMockOk": "Gerai",
-  "apkMockInstallAnyway": "Vis tiek įdiegti"
+  "apkMockInstallAnyway": "Vis tiek įdiegti",
+  "macLead": "Pirmą kartą atidarius Keyshara, Mac paprašys patvirtinti. Tai reikia padaryti tik vieną kartą.",
+  "macGroupInstall": "Diegimas",
+  "macStep1": "Atidarykite Keyshara.dmg ir nuvilkite Keyshara į aplanką „Programos“.",
+  "macStep2": "Atidarykite Keyshara. Jei Mac praneša, kad negali patikrinti programos, spustelėkite „Atlikta“.",
+  "macGroupSettings": "Nustatymuose",
+  "macStep3": "Sistemos nustatymai → Privatumas ir sauga → slinkite žemyn → „Vis tiek atidaryti“.",
+  "macStep4": "Dar kartą spustelėkite „Vis tiek atidaryti“ ir įveskite Mac slaptažodį. Po to Keyshara atsidarys kaip įprasta.",
+  "macNote": "Reikia macOS 11 ar naujesnės. Mygtukas „Vis tiek atidaryti“ nustatymuose atsiranda tik pabandžius atidaryti programą.",
+  "macMockApps": "Programos",
+  "macMockNotOpened": "„Keyshara“ neatidaryta",
+  "macMockDone": "Atlikta",
+  "macMockTrash": "Perkelti į šiukšliadėžę",
+  "macMockSecurity": "Sauga",
+  "macMockBlocked": "„Keyshara“ užblokuota, kad būtų apsaugotas jūsų Mac.",
+  "macMockOpenAnyway": "Vis tiek atidaryti"
 }

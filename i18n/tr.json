@@ -133,5 +133,20 @@
   "apkMockPpTitle": "Play Protect tarafından engellendi",
   "apkMockDetails": "Diğer ayrıntılar",
   "apkMockOk": "Tamam",
-  "apkMockInstallAnyway": "Yine de yükle"
+  "apkMockInstallAnyway": "Yine de yükle",
+  "macLead": "Keyshara’yı ilk kez açtığınızda Mac’iniz onay isteyecek. Bunu yalnızca bir kez yapmanız gerekir.",
+  "macGroupInstall": "Yükleme",
+  "macStep1": "Keyshara.dmg’yi açın ve Keyshara’yı “Uygulamalar” klasörüne sürükleyin.",
+  "macStep2": "Keyshara’yı açın. Mac uygulamayı doğrulayamadığını söylerse “Bitti” düğmesine tıklayın.",
+  "macGroupSettings": "Ayarlar’da",
+  "macStep3": "Sistem Ayarları → Gizlilik ve Güvenlik → aşağı kaydırın → “Yine de Aç”.",
+  "macStep4": "“Yine de Aç” düğmesine bir kez daha tıklayın ve Mac parolanızı girin. Bundan sonra Keyshara her zamanki gibi açılır.",
+  "macNote": "macOS 11 veya üstü gerekir. “Yine de Aç” düğmesi Ayarlar’da yalnızca uygulamayı açmayı denedikten sonra görünür.",
+  "macMockApps": "Uygulamalar",
+  "macMockNotOpened": "“Keyshara” açılmadı",
+  "macMockDone": "Bitti",
+  "macMockTrash": "Çöp Sepetine Taşı",
+  "macMockSecurity": "Güvenlik",
+  "macMockBlocked": "Mac’inizi korumak için “Keyshara” engellendi.",
+  "macMockOpenAnyway": "Yine de Aç"
 }

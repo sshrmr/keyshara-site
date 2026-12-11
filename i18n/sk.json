@@ -145,5 +145,20 @@
   "apkMockPpTitle": "Zablokované službou Play Protect",
   "apkMockDetails": "Ďalšie podrobnosti",
   "apkMockOk": "OK",
-  "apkMockInstallAnyway": "Napriek tomu inštalovať"
+  "apkMockInstallAnyway": "Napriek tomu inštalovať",
+  "macLead": "Pri prvom otvorení Keyshara vás Mac požiada o potvrdenie. Stačí to urobiť len raz.",
+  "macGroupInstall": "Inštalácia",
+  "macStep1": "Otvorte Keyshara.dmg a presuňte Keyshara do priečinka „Aplikácie“.",
+  "macStep2": "Otvorte Keyshara. Ak Mac oznámi, že nemôže overiť aplikáciu, kliknite na „Hotovo“.",
+  "macGroupSettings": "V Nastaveniach",
+  "macStep3": "Systémové nastavenia → Súkromie a bezpečnosť → posuňte nadol → „Napriek tomu otvoriť“.",
+  "macStep4": "Ešte raz kliknite na „Napriek tomu otvoriť“ a zadajte heslo k Macu. Potom sa Keyshara otvára ako zvyčajne.",
+  "macNote": "Vyžaduje macOS 11 alebo novší. Tlačidlo „Napriek tomu otvoriť“ sa v Nastaveniach zobrazí až po pokuse o otvorenie aplikácie.",
+  "macMockApps": "Aplikácie",
+  "macMockNotOpened": "„Keyshara“ sa neotvorila",
+  "macMockDone": "Hotovo",
+  "macMockTrash": "Presunúť do koša",
+  "macMockSecurity": "Zabezpečenie",
+  "macMockBlocked": "„Keyshara“ bola zablokovaná, aby bol váš Mac chránený.",
+  "macMockOpenAnyway": "Napriek tomu otvoriť"
 }

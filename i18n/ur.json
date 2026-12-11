@@ -136,5 +136,20 @@
   "apkMockPpTitle": "Play Protect نے مسدود کر دیا",
   "apkMockDetails": "مزید تفصیلات",
   "apkMockOk": "ٹھیک ہے",
-  "apkMockInstallAnyway": "پھر بھی انسٹال کریں"
+  "apkMockInstallAnyway": "پھر بھی انسٹال کریں",
+  "macLead": "جب آپ پہلی بار Keyshara کھولیں گے تو آپ کا Mac تصدیق کرنے کو کہے گا۔ یہ صرف ایک بار کرنا ہوتا ہے۔",
+  "macGroupInstall": "انسٹال",
+  "macStep1": "Keyshara.dmg کھولیں اور Keyshara کو ”ایپلیکیشنز“ فولڈر میں گھسیٹیں۔",
+  "macStep2": "Keyshara کھولیں۔ اگر آپ کا Mac کہے کہ وہ ایپ کی تصدیق نہیں کر سکتا تو ”ہو گیا“ پر کلک کریں۔",
+  "macGroupSettings": "سیٹنگز میں",
+  "macStep3": "سسٹم سیٹنگز → رازداری اور سیکیورٹی → نیچے اسکرول کریں → ”پھر بھی کھولیں“۔",
+  "macStep4": "ایک بار پھر ”پھر بھی کھولیں“ پر کلک کریں اور اپنے Mac کا پاس ورڈ درج کریں۔ اس کے بعد Keyshara معمول کے مطابق کھلے گا۔",
+  "macNote": "macOS 11 یا اس کے بعد کا ورژن درکار ہے۔ ”پھر بھی کھولیں“ بٹن سیٹنگز میں صرف ایپ کھولنے کی کوشش کے بعد ظاہر ہوتا ہے۔",
+  "macMockApps": "ایپلیکیشنز",
+  "macMockNotOpened": "”Keyshara“ نہیں کھلا",
+  "macMockDone": "ہو گیا",
+  "macMockTrash": "ردی کی ٹوکری میں منتقل کریں",
+  "macMockSecurity": "سیکیورٹی",
+  "macMockBlocked": "آپ کے Mac کی حفاظت کے لیے ”Keyshara“ کو بلاک کر دیا گیا۔",
+  "macMockOpenAnyway": "پھر بھی کھولیں"
 }

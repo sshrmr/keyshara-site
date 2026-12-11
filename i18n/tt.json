@@ -130,5 +130,20 @@
   "apkMockPpTitle": "Play Protect тыйды",
   "apkMockDetails": "Тулырак",
   "apkMockOk": "Ярар",
-  "apkMockInstallAnyway": "Барыбер урнаштырырга"
+  "apkMockInstallAnyway": "Барыбер урнаштырырга",
+  "macLead": "Keyshara-ны беренче тапкыр ачканда, Mac раслауны сорар. Моны бер генә тапкыр эшләргә кирәк.",
+  "macGroupInstall": "Урнаштыру",
+  "macStep1": "Keyshara.dmg-ны ачыгыз һәм Keyshara-ны «Кушымталар» папкасына күчерегез.",
+  "macStep2": "Keyshara-ны ачыгыз. Mac кушымтаны тикшерә алмавын әйтсә, «Әзер» төймәсенә басыгыз.",
+  "macGroupSettings": "Көйләүләрдә",
+  "macStep3": "Система көйләүләре → Хосусыйлык һәм куркынычсызлык → аска әйләндерегез → «Барыбер ачу».",
+  "macStep4": "Тагын бер тапкыр «Барыбер ачу» төймәсенә басыгыз һәм Mac серсүзен кертегез. Аннан соң Keyshara гадәттәгечә ачыла.",
+  "macNote": "macOS 11 яки яңарак кирәк. «Барыбер ачу» төймәсе көйләүләрдә кушымтаны ачарга тырышканнан соң гына күренә.",
+  "macMockApps": "Кушымталар",
+  "macMockNotOpened": "«Keyshara» ачылмады",
+  "macMockDone": "Әзер",
+  "macMockTrash": "Чүп савытына күчерү",
+  "macMockSecurity": "Куркынычсызлык",
+  "macMockBlocked": "«Keyshara» Mac-ыгызны саклау өчен блокланды.",
+  "macMockOpenAnyway": "Барыбер ачу"
 }

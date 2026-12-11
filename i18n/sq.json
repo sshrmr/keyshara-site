@@ -136,5 +136,20 @@
   "apkMockPpTitle": "U bllokua nga Play Protect",
   "apkMockDetails": "Më shumë detaje",
   "apkMockOk": "Në rregull",
-  "apkMockInstallAnyway": "Instalo gjithsesi"
+  "apkMockInstallAnyway": "Instalo gjithsesi",
+  "macLead": "Herën e parë që hapni Keyshara, Mac-u do t’ju kërkojë të konfirmoni. Kjo duhet bërë vetëm një herë.",
+  "macGroupInstall": "Instalimi",
+  "macStep1": "Hapni Keyshara.dmg dhe tërhiqni Keyshara te dosja “Aplikacionet”.",
+  "macStep2": "Hapni Keyshara. Nëse Mac-u thotë se nuk mund ta verifikojë aplikacionin, klikoni “U krye”.",
+  "macGroupSettings": "Te Cilësimet",
+  "macStep3": "Cilësimet e sistemit → Privatësia dhe siguria → lëvizni poshtë → “Hape gjithsesi”.",
+  "macStep4": "Klikoni edhe një herë “Hape gjithsesi” dhe futni fjalëkalimin e Mac-ut. Pas kësaj, Keyshara hapet si zakonisht.",
+  "macNote": "Kërkon macOS 11 ose më të ri. Butoni “Hape gjithsesi” shfaqet te Cilësimet vetëm pasi të keni provuar ta hapni aplikacionin.",
+  "macMockApps": "Aplikacionet",
+  "macMockNotOpened": "“Keyshara” nuk u hap",
+  "macMockDone": "U krye",
+  "macMockTrash": "Zhvendose te koshi",
+  "macMockSecurity": "Siguria",
+  "macMockBlocked": "“Keyshara” u bllokua për të mbrojtur Mac-un tuaj.",
+  "macMockOpenAnyway": "Hape gjithsesi"
 }

@@ -131,5 +131,20 @@
   "apkMockPpTitle": "በPlay Protect ታግዷል",
   "apkMockDetails": "ተጨማሪ ዝርዝሮች",
   "apkMockOk": "እሺ",
-  "apkMockInstallAnyway": "ለማንኛውም ጫን"
+  "apkMockInstallAnyway": "ለማንኛውም ጫን",
+  "macLead": "Keysharaን ለመጀመሪያ ጊዜ ሲከፍቱ Mac እንዲያረጋግጡ ይጠይቅዎታል። ይህን አንድ ጊዜ ብቻ ማድረግ ያስፈልግዎታል።",
+  "macGroupInstall": "ጭነት",
+  "macStep1": "Keyshara.dmgን ይክፈቱ እና Keysharaን ወደ «መተግበሪያዎች» አቃፊ ይጎትቱ።",
+  "macStep2": "Keysharaን ይክፈቱ። Mac መተግበሪያውን ማረጋገጥ አልቻልኩም ካለ «ተከናውኗል» የሚለውን ጠቅ ያድርጉ።",
+  "macGroupSettings": "በቅንብሮች ውስጥ",
+  "macStep3": "የስርዓት ቅንብሮች → ግላዊነት እና ደህንነት → ወደ ታች ያሸብልሉ → «ለማንኛውም ክፈት»።",
+  "macStep4": "«ለማንኛውም ክፈት» የሚለውን እንደገና ጠቅ ያድርጉ እና የMac የይለፍ ቃልዎን ያስገቡ። ከዚያ በኋላ Keyshara እንደተለመደው ይከፈታል።",
+  "macNote": "macOS 11 ወይም ከዚያ በኋላ ያስፈልጋል። የ«ለማንኛውም ክፈት» አዝራር በቅንብሮች ውስጥ የሚታየው መተግበሪያውን ለመክፈት ከሞከሩ በኋላ ብቻ ነው።",
+  "macMockApps": "መተግበሪያዎች",
+  "macMockNotOpened": "«Keyshara» አልተከፈተም",
+  "macMockDone": "ተከናውኗል",
+  "macMockTrash": "ወደ መጣያ አንቀሳቅስ",
+  "macMockSecurity": "ደህንነት",
+  "macMockBlocked": "Macዎን ለመጠበቅ «Keyshara» ታግዷል።",
+  "macMockOpenAnyway": "ለማንኛውም ክፈት"
 }

@@ -130,5 +130,20 @@
   "apkMockPpTitle": "Play Protect ਵੱਲੋਂ ਬਲੌਕ ਕੀਤਾ ਗਿਆ",
   "apkMockDetails": "ਹੋਰ ਵੇਰਵੇ",
   "apkMockOk": "ਠੀਕ ਹੈ",
-  "apkMockInstallAnyway": "ਫਿਰ ਵੀ ਸਥਾਪਤ ਕਰੋ"
+  "apkMockInstallAnyway": "ਫਿਰ ਵੀ ਸਥਾਪਤ ਕਰੋ",
+  "macLead": "ਜਦੋਂ ਤੁਸੀਂ ਪਹਿਲੀ ਵਾਰ Keyshara ਖੋਲ੍ਹੋਗੇ, ਤਾਂ ਤੁਹਾਡਾ Mac ਪੁਸ਼ਟੀ ਕਰਨ ਲਈ ਕਹੇਗਾ। ਇਹ ਸਿਰਫ਼ ਇੱਕ ਵਾਰ ਕਰਨਾ ਪੈਂਦਾ ਹੈ।",
+  "macGroupInstall": "ਇੰਸਟਾਲ",
+  "macStep1": "Keyshara.dmg ਖੋਲ੍ਹੋ ਅਤੇ Keyshara ਨੂੰ “ਐਪਲੀਕੇਸ਼ਨਾਂ” ਫੋਲਡਰ ਵਿੱਚ ਘਸੀਟੋ।",
+  "macStep2": "Keyshara ਖੋਲ੍ਹੋ। ਜੇ ਤੁਹਾਡਾ Mac ਕਹੇ ਕਿ ਉਹ ਐਪ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ ਕਰ ਸਕਦਾ, ਤਾਂ “ਹੋ ਗਿਆ” ’ਤੇ ਕਲਿੱਕ ਕਰੋ।",
+  "macGroupSettings": "ਸੈਟਿੰਗਾਂ ਵਿੱਚ",
+  "macStep3": "ਸਿਸਟਮ ਸੈਟਿੰਗਾਂ → ਪਰਦੇਦਾਰੀ ਅਤੇ ਸੁਰੱਖਿਆ → ਹੇਠਾਂ ਸਕ੍ਰੋਲ ਕਰੋ → “ਫਿਰ ਵੀ ਖੋਲ੍ਹੋ”।",
+  "macStep4": "ਇੱਕ ਵਾਰ ਫਿਰ “ਫਿਰ ਵੀ ਖੋਲ੍ਹੋ” ’ਤੇ ਕਲਿੱਕ ਕਰੋ ਅਤੇ ਆਪਣੇ Mac ਦਾ ਪਾਸਵਰਡ ਦਾਖਲ ਕਰੋ। ਇਸ ਤੋਂ ਬਾਅਦ Keyshara ਆਮ ਵਾਂਗ ਖੁੱਲ੍ਹੇਗਾ।",
+  "macNote": "macOS 11 ਜਾਂ ਇਸ ਤੋਂ ਬਾਅਦ ਵਾਲਾ ਲੋੜੀਂਦਾ ਹੈ। “ਫਿਰ ਵੀ ਖੋਲ੍ਹੋ” ਬਟਨ ਐਪ ਖੋਲ੍ਹਣ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰਨ ਤੋਂ ਬਾਅਦ ਹੀ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਦਿਸਦਾ ਹੈ।",
+  "macMockApps": "ਐਪਲੀਕੇਸ਼ਨਾਂ",
+  "macMockNotOpened": "“Keyshara” ਨਹੀਂ ਖੁੱਲ੍ਹਿਆ",
+  "macMockDone": "ਹੋ ਗਿਆ",
+  "macMockTrash": "ਰੱਦੀ ਵਿੱਚ ਭੇਜੋ",
+  "macMockSecurity": "ਸੁਰੱਖਿਆ",
+  "macMockBlocked": "ਤੁਹਾਡੇ Mac ਦੀ ਸੁਰੱਖਿਆ ਲਈ “Keyshara” ਨੂੰ ਬਲੌਕ ਕੀਤਾ ਗਿਆ।",
+  "macMockOpenAnyway": "ਫਿਰ ਵੀ ਖੋਲ੍ਹੋ"
 }

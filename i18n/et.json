@@ -130,5 +130,20 @@
   "apkMockPpTitle": "Play Protect blokeeris",
   "apkMockDetails": "Rohkem üksikasju",
   "apkMockOk": "OK",
-  "apkMockInstallAnyway": "Installi ikkagi"
+  "apkMockInstallAnyway": "Installi ikkagi",
+  "macLead": "Kui avate Keyshara esimest korda, palub Mac teil seda kinnitada. Seda on vaja teha vaid üks kord.",
+  "macGroupInstall": "Installimine",
+  "macStep1": "Avage Keyshara.dmg ja lohistage Keyshara kausta „Rakendused“.",
+  "macStep2": "Avage Keyshara. Kui Mac ütleb, et ei saa rakendust kontrollida, klõpsake „Valmis“.",
+  "macGroupSettings": "Seadetes",
+  "macStep3": "Süsteemiseaded → Privaatsus ja turvalisus → kerige alla → „Ava siiski“.",
+  "macStep4": "Klõpsake veel kord „Ava siiski“ ja sisestage Maci parool. Pärast seda avaneb Keyshara tavapäraselt.",
+  "macNote": "Vajab macOS 11 või uuemat. Nupp „Ava siiski“ ilmub seadetesse alles pärast seda, kui olete proovinud rakendust avada.",
+  "macMockApps": "Rakendused",
+  "macMockNotOpened": "„Keyshara“ ei avatud",
+  "macMockDone": "Valmis",
+  "macMockTrash": "Teisalda prügikasti",
+  "macMockSecurity": "Turvalisus",
+  "macMockBlocked": "„Keyshara“ blokeeriti teie Maci kaitsmiseks.",
+  "macMockOpenAnyway": "Ava siiski"
 }
