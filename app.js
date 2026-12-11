@@ -19,7 +19,8 @@ const RTL = new Set(['ar', 'he', 'fa', 'ur', 'ps', 'sd', 'yi', 'ug']);
 const FILES = 'https://github.com/sshrmr/keyshara-site/releases/latest/download/';
 const STORES = [
   { icon: 'i-apple', top: 'downloadOn', name: 'iOS', url: null },
-  { icon: 'i-apple', top: 'downloadOn', name: 'macOS', url: null },
+  // Mac — файл .dmg с сайта (без App Store), после нажатия — подсказка #macModal.
+  { icon: 'i-apple', top: null, name: 'macOS', sub: '.dmg', url: FILES + 'Keyshara.dmg', hint: 'macModal' },
 ];
 const DIRECT = [
   { icon: 'i-android', top: null, name: 'Android', sub: '.apk', url: FILES + 'Keyshara.apk', hint: 'apkModal' },
@@ -155,7 +156,7 @@ function render() {
   document.querySelectorAll('[data-t]').forEach((el) => { el.textContent = typo(T[el.dataset.t] ?? ''); });
   document.querySelectorAll('[data-t-placeholder]').forEach((el) => { el.placeholder = T[el.dataset.tPlaceholder] ?? ''; });
   document.querySelectorAll('[data-stores]').forEach((box) => {
-    // На первом экране — все четыре: App Store, Mac App Store, Android, Windows.
+    // На первом экране — все четыре: App Store, Mac (.dmg), Android, Windows.
     const list = box.dataset.stores === 'all' ? [...STORES, ...DIRECT] : STORES;
     box.replaceChildren(...list.map(storeButton));
   });
