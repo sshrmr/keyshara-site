@@ -42,15 +42,27 @@
 
 <script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
 <script>
-  // Оплата Pro для Windows и Android-файла с сайта. Приложение открывает
+  // Оплата Pro для Windows, Mac и Android-файла с сайта. Приложение открывает
   // buy.html?plan=monthly|yearly|lifetime&uid=ks_g_<SHA-256>. uid уходит в Paddle
   // как custom data «app_user_id» — по нему RevenueCat привязывает покупку.
-  const SANDBOX = true; // тестовый режим Paddle; перед выпуском — false и боевой токен
-  const TOKEN = 'test_d94d1a6f05ca7edaecae27fb97e'; // публичный client-side token
-  const PLANS = {
+  //
+  // OPEN — оплата включена. Пока Paddle не одобрил боевой режим, false:
+  // страница пишет «Покупка Pro появится совсем скоро». После одобрения —
+  // поставить true, и покупка заработает во всех приложениях без пересборки
+  // (в них уже боевой ключ RevenueCat).
+  // ?sandbox=1 — тестовый режим Paddle для проверки страницы (тестовая карта
+  // 4242 4242 4242 4242). Pro в приложениях он не дает: там боевой ключ.
+  const OPEN = false;
+  const SANDBOX = new URLSearchParams(location.search).get('sandbox') === '1';
+  const TOKEN = SANDBOX ? 'test_d94d1a6f05ca7edaecae27fb97e' : 'live_5c795b1dcea3dd8d08cd442dfba'; // публичные client-side token
+  const PLANS = SANDBOX ? {
     monthly: { price: 'pri_01m9efpyg3jar8xp78kf30648b', amount: '$2.99' },
     yearly: { price: 'pri_01m9efrvc5ae0p9zdgj2psec3q', amount: '$19.99' },
     lifetime: { price: 'pri_01m9efspmf6jgr9psxhhcysc6x', amount: '$39.99' },
+  } : {
+    monthly: { price: 'pri_01m9ekh229r3kv0n7qfrzaxen1', amount: '$2.99' },
+    yearly: { price: 'pri_01m9ekhvdr3yzw4yn861xg210d', amount: '$19.99' },
+    lifetime: { price: 'pri_01m9ekjf68tp3ty7zzf5z779pp', amount: '$39.99' },
   };
   const TEXT = {
     en: {
@@ -60,6 +72,7 @@
       closed: 'Payment was not completed. You can try again.',
       bad: 'Open this page from the Keyshara app: Settings → Pro.',
       failed: 'Could not open checkout. Check your connection and refresh the page.',
+      soon: 'Pro purchase is coming very soon. Thank you for waiting!',
       terms: 'Terms of Use', refund: 'Refund Policy', privacy: 'Privacy Policy',
     },
     ru: {
@@ -69,6 +82,7 @@
       closed: 'Оплата не завершена. Можно попробовать еще раз.',
       bad: 'Откройте эту страницу из приложения Keyshara: Настройки → Pro.',
       failed: 'Не удалось открыть оплату. Проверьте интернет и обновите страницу.',
+      soon: 'Покупка Pro появится совсем скоро. Спасибо, что ждете!',
       terms: 'Условия использования', refund: 'Возврат денег', privacy: 'Политика конфиденциальности',
     },
   };
@@ -107,6 +121,10 @@
 
   if (!plan || !/^ks_g_[0-9a-f]{64}$/.test(uid)) {
     msg.textContent = t.bad;
+  } else if (!OPEN && !SANDBOX) {
+    document.getElementById('plan').textContent = t[kind];
+    document.getElementById('price').textContent = plan.amount;
+    msg.textContent = t.soon;
   } else {
     document.getElementById('plan').textContent = t[kind];
     document.getElementById('price').textContent = plan.amount;
