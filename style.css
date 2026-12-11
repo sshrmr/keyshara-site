@@ -486,3 +486,20 @@ body.top { background: #2b1d63; }
   #dlModal { padding: 6px 20px; }
   .sheet.dl { max-height: calc(100vh - 12px); }
 }
+/* Телефон: окно выше, текст и картинки мельче — чтобы было видно, что ниже
+   есть второй блок «При запуске». */
+@media (max-width: 859px) {
+  #dlModal { padding: 10px 12px; }
+  .sheet.dl { max-height: calc(100vh - 20px); max-height: calc(100dvh - 20px); gap: 10px; padding: 10px 14px 14px; }
+  .dl .sheet-head { padding-bottom: 2px; font-size: 17px; }
+  .dl-lead { font-size: 13.5px; line-height: 1.45; }
+  .dl-cols { gap: 10px; }
+  .dl-group { gap: 7px; padding: 11px 12px; }
+  .dl-gh { font-size: 12px; }
+  .dl-group > p { font-size: 14px; line-height: 1.45; }
+  .dl .mock { font-size: 11.5px; padding: 10px 11px; gap: 6px; }
+  .dl .mock.mk-edge { padding-bottom: 68px; }
+  .dl .mock.mk-confirm { padding-bottom: 44px; }
+  .dl .mk-menu { min-width: 112px; }
+  .dl-note { font-size: 12.5px; }
+}
