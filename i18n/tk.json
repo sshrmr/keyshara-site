@@ -120,5 +120,18 @@
   "dlMockRun": "Her niçigem bolsa işlet",
   "dlMockDontRun": "Işletme",
   "dlOk": "Düşnükli",
-  "dlSheetTitle": "Ýükläp almak başlandy"
+  "dlSheetTitle": "Ýükläp almak başlandy",
+  "apkLead": "Faýl Google Play-den bolmansoň, Android duýduryş berip biler. Saýtdan alnan programmalar üçin bu adaty ýagdaý.",
+  "apkStep1": "Brauzer sorasa, “Her niçigem bolsa ýükle” düwmesine basyň.",
+  "apkGroupInstall": "Gurnanyňyzda",
+  "apkStep2": "Gurnamak gadagan bolsa: “Sazlamalar” → “Bu çeşmeden rugsat ber” açyň → yza.",
+  "apkStep3": "Play Protect duýdursa: “Has giňişleýin” → “Her niçigem bolsa gurna”.",
+  "apkNote": "Telefonlarda ekranlar biraz tapawutlanýar. Samsung: hiç zat bolmasa, howpsuzlyk sazlamalarynda Auto Blocker-i öçüriň. Xiaomi birnäçe sekunt garaşmagy haýyş edip biler.",
+  "apkMockHarm": "Bu faýl zyýanly bolup biler",
+  "apkMockDownload": "Her niçigem bolsa ýükle",
+  "apkMockAllow": "Bu çeşmeden rugsat ber",
+  "apkMockPpTitle": "Play Protect tarapyndan petiklendi",
+  "apkMockDetails": "Has giňişleýin",
+  "apkMockOk": "Bolýar",
+  "apkMockInstallAnyway": "Her niçigem bolsa gurna"
 }

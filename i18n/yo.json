@@ -121,5 +121,18 @@
   "dlMockRun": "Ṣí i bákan náà",
   "dlMockDontRun": "Má ṣe ṣí i",
   "dlOk": "Ó yé mi",
-  "dlSheetTitle": "Ìgbàsílẹ̀ ti bẹ̀rẹ̀"
+  "dlSheetTitle": "Ìgbàsílẹ̀ ti bẹ̀rẹ̀",
+  "apkLead": "Android lè kìlọ̀ fún ọ nítorí pé fáìlì náà kò wá láti Google Play. Èyí jẹ́ déédé fún àwọn áàpù láti ojú òpó wẹ́ẹ̀bù.",
+  "apkStep1": "Bí aṣàwákiri bá béèrè, tẹ “Ṣe ìgbàsílẹ̀ bákan náà”.",
+  "apkGroupInstall": "Nígbà tí o bá ń fi sórí ẹ̀rọ",
+  "apkStep2": "Bí fífi sórí ẹ̀rọ bá dí: “Ààtò” → tan “Gbà láàyè láti orísun yìí” → padà.",
+  "apkStep3": "Bí Play Protect bá kìlọ̀: “Àlàyé síwájú sí i” → “Fi sórí ẹ̀rọ bákan náà”.",
+  "apkNote": "Àwọn ojú-ìbòjú yàtọ̀ díẹ̀ láàrin àwọn fóònù. Samsung: bí kò bá sí ohun tó ṣẹlẹ̀, pa Auto Blocker nínú ààtò ààbò. Xiaomi lè ní kí o dúró fún ìṣẹ́jú-àáyá díẹ̀.",
+  "apkMockHarm": "Fáìlì yìí lè ṣe ìpalára",
+  "apkMockDownload": "Ṣe ìgbàsílẹ̀ bákan náà",
+  "apkMockAllow": "Gbà láàyè láti orísun yìí",
+  "apkMockPpTitle": "Play Protect ti dí i",
+  "apkMockDetails": "Àlàyé síwájú sí i",
+  "apkMockOk": "Ó dáa",
+  "apkMockInstallAnyway": "Fi sórí ẹ̀rọ bákan náà"
 }

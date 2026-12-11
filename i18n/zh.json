@@ -102,5 +102,18 @@
   "dlMockRun": "仍要运行",
   "dlMockDontRun": "不运行",
   "dlOk": "知道了",
-  "dlSheetTitle": "已开始下载"
+  "dlSheetTitle": "已开始下载",
+  "apkLead": "由于文件并非来自 Google Play，Android 可能会发出警告。对于从网站下载的应用来说，这很正常。",
+  "apkStep1": "如果浏览器询问，请点按“仍然下载”。",
+  "apkGroupInstall": "安装时",
+  "apkStep2": "如果安装被阻止：“设置”→开启“允许来自此来源的应用”→返回。",
+  "apkStep3": "如果 Play Protect 发出警告：“更多详情”→“仍然安装”。",
+  "apkNote": "不同手机的界面略有不同。Samsung：如果没有任何反应，请在安全设置中关闭 Auto Blocker。Xiaomi 可能会要求您等待几秒钟。",
+  "apkMockHarm": "此文件可能有害",
+  "apkMockDownload": "仍然下载",
+  "apkMockAllow": "允许来自此来源的应用",
+  "apkMockPpTitle": "已被 Play Protect 拦截",
+  "apkMockDetails": "更多详情",
+  "apkMockOk": "确定",
+  "apkMockInstallAnyway": "仍然安装"
 }

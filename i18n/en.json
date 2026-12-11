@@ -101,5 +101,18 @@
   "dlMockRun": "Run anyway",
   "dlMockDontRun": "Don’t run",
   "dlOk": "Got it",
-  "dlSheetTitle": "Download started"
+  "dlSheetTitle": "Download started",
+  "apkLead": "Android may warn you because the file is not from Google Play. That's normal for apps from a website.",
+  "apkStep1": "If the browser asks, tap “Download anyway”.",
+  "apkGroupInstall": "When you install",
+  "apkStep2": "If installing is blocked: “Settings” → turn on “Allow from this source” → back.",
+  "apkStep3": "If Play Protect warns you: “More details” → “Install anyway”.",
+  "apkNote": "Screens differ a little between phones. Samsung: if nothing happens, turn off Auto Blocker in security settings. Xiaomi may ask you to wait a few seconds.",
+  "apkMockHarm": "This file might be harmful",
+  "apkMockDownload": "Download anyway",
+  "apkMockAllow": "Allow from this source",
+  "apkMockPpTitle": "Blocked by Play Protect",
+  "apkMockDetails": "More details",
+  "apkMockOk": "OK",
+  "apkMockInstallAnyway": "Install anyway"
 }

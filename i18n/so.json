@@ -123,5 +123,18 @@
   "dlMockRun": "Si kasta ha u shaqeeyo",
   "dlMockDontRun": "Ha shaqeyn",
   "dlOk": "Waan fahmay",
-  "dlSheetTitle": "Soo dejintu way bilaabatay"
+  "dlSheetTitle": "Soo dejintu way bilaabatay",
+  "apkLead": "Android ayaa laga yaabaa inay kaa digto sababtoo ah faylku kama imaan Google Play. Taasi waa caadi abka laga soo dejiyo website.",
+  "apkStep1": "Haddii browser-ku weydiiyo, taabo “Si kasta ha u soo dejiyo”.",
+  "apkGroupInstall": "Marka aad rakibayso",
+  "apkStep2": "Haddii rakibiddu xannibantahay: “Dejinta” → shid “Oggolow isha tan” → dib u noqo.",
+  "apkStep3": "Haddii Play Protect uu kaa digo: “Faahfaahin dheeraad ah” → “Si kasta ha u rakibo”.",
+  "apkNote": "Shaashadaha way kala duwan yihiin wax yar taleefan ilaa taleefan. Samsung: haddii aanay waxba dhicin, dami Auto Blocker ee dejinta amniga. Xiaomi waxa laga yaabaa inay kaa codsato inaad sugto dhowr ilbiriqsi.",
+  "apkMockHarm": "Faylkan waxa laga yaabaa inuu waxyeello leeyahay",
+  "apkMockDownload": "Si kasta ha u soo dejiyo",
+  "apkMockAllow": "Oggolow isha tan",
+  "apkMockPpTitle": "Waxaa xannibay Play Protect",
+  "apkMockDetails": "Faahfaahin dheeraad ah",
+  "apkMockOk": "OK",
+  "apkMockInstallAnyway": "Si kasta ha u rakibo"
 }

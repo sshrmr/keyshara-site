@@ -129,5 +129,18 @@
   "dlMockRun": "Vẫn chạy",
   "dlMockDontRun": "Không chạy",
   "dlOk": "Đã hiểu",
-  "dlSheetTitle": "Đã bắt đầu tải xuống"
+  "dlSheetTitle": "Đã bắt đầu tải xuống",
+  "apkLead": "Android có thể cảnh báo vì tệp không đến từ Google Play. Điều này là bình thường với ứng dụng tải từ trang web.",
+  "apkStep1": "Nếu trình duyệt hỏi, hãy nhấn “Vẫn tải xuống”.",
+  "apkGroupInstall": "Khi cài đặt",
+  "apkStep2": "Nếu việc cài đặt bị chặn: “Cài đặt” → bật “Cho phép từ nguồn này” → quay lại.",
+  "apkStep3": "Nếu Play Protect cảnh báo: “Thông tin chi tiết khác” → “Vẫn cài đặt”.",
+  "apkNote": "Màn hình hơi khác nhau giữa các điện thoại. Samsung: nếu không có gì xảy ra, hãy tắt Auto Blocker trong cài đặt bảo mật. Xiaomi có thể yêu cầu bạn chờ vài giây.",
+  "apkMockHarm": "Tệp này có thể gây hại",
+  "apkMockDownload": "Vẫn tải xuống",
+  "apkMockAllow": "Cho phép từ nguồn này",
+  "apkMockPpTitle": "Đã bị Play Protect chặn",
+  "apkMockDetails": "Thông tin chi tiết khác",
+  "apkMockOk": "OK",
+  "apkMockInstallAnyway": "Vẫn cài đặt"
 }

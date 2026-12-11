@@ -123,5 +123,18 @@
   "dlMockRun": "Ekzekuto gjithsesi",
   "dlMockDontRun": "Mos e ekzekuto",
   "dlOk": "E kuptova",
-  "dlSheetTitle": "Shkarkimi filloi"
+  "dlSheetTitle": "Shkarkimi filloi",
+  "apkLead": "Android mund t’ju paralajmërojë sepse skedari nuk është nga Google Play. Kjo është normale për aplikacionet nga një sajt.",
+  "apkStep1": "Nëse shfletuesi pyet, trokitni “Shkarko gjithsesi”.",
+  "apkGroupInstall": "Gjatë instalimit",
+  "apkStep2": "Nëse instalimi është bllokuar: “Cilësimet” → aktivizoni “Lejo nga ky burim” → prapa.",
+  "apkStep3": "Nëse Play Protect ju paralajmëron: “Më shumë detaje” → “Instalo gjithsesi”.",
+  "apkNote": "Ekranet ndryshojnë pak nga një telefon në tjetrin. Samsung: nëse nuk ndodh asgjë, çaktivizoni Auto Blocker te cilësimet e sigurisë. Xiaomi mund t’ju kërkojë të prisni disa sekonda.",
+  "apkMockHarm": "Ky skedar mund të jetë i dëmshëm",
+  "apkMockDownload": "Shkarko gjithsesi",
+  "apkMockAllow": "Lejo nga ky burim",
+  "apkMockPpTitle": "U bllokua nga Play Protect",
+  "apkMockDetails": "Më shumë detaje",
+  "apkMockOk": "Në rregull",
+  "apkMockInstallAnyway": "Instalo gjithsesi"
 }

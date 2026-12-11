@@ -125,5 +125,18 @@
   "dlMockRun": "Gudanar da ita duk da haka",
   "dlMockDontRun": "Kada a gudanar",
   "dlOk": "Na gane",
-  "dlSheetTitle": "An fara saukewa"
+  "dlSheetTitle": "An fara saukewa",
+  "apkLead": "Android na iya yi muku gargaɗi saboda fayil ɗin ba daga Google Play yake ba. Wannan al'ada ce ga manhajoji daga gidan yanar gizo.",
+  "apkStep1": "Idan burauza ta tambaya, taɓa “Sauke duk da haka”.",
+  "apkGroupInstall": "Lokacin shigarwa",
+  "apkStep2": "Idan an toshe shigarwa: “Saituna” → kunna “Ba da izini daga wannan tushe” → koma baya.",
+  "apkStep3": "Idan Play Protect ya yi muku gargaɗi: “Ƙarin bayani” → “Shigar duk da haka”.",
+  "apkNote": "Allon ya ɗan bambanta tsakanin wayoyi. Samsung: idan babu abin da ya faru, kashe Auto Blocker a saitunan tsaro. Xiaomi na iya neman ku jira 'yan daƙiƙoƙi.",
+  "apkMockHarm": "Wannan fayil na iya zama mai cutarwa",
+  "apkMockDownload": "Sauke duk da haka",
+  "apkMockAllow": "Ba da izini daga wannan tushe",
+  "apkMockPpTitle": "Play Protect ya toshe",
+  "apkMockDetails": "Ƙarin bayani",
+  "apkMockOk": "To",
+  "apkMockInstallAnyway": "Shigar duk da haka"
 }

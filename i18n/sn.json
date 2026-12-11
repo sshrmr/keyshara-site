@@ -123,5 +123,18 @@
   "dlMockRun": "Ivhura zvakadaro",
   "dlMockDontRun": "Usaivhure",
   "dlOk": "Ndanzwisisa",
-  "dlSheetTitle": "Kudhawunirodha kwatanga"
+  "dlSheetTitle": "Kudhawunirodha kwatanga",
+  "apkLead": "Android inogona kukunyevera nekuti faira harisi kubva kuGoogle Play. Izvi zvakajairika kumaapp anobva pawebhusaiti.",
+  "apkStep1": "Kana browser ikabvunza, baya “Dhaunirodha zvakadaro”.",
+  "apkGroupInstall": "Paunenge uchiisa",
+  "apkStep2": "Kana kuisa kwavharwa: “Zvirongwa” → batidza “Bvumira kubva kune iyi sosi” → dzokera.",
+  "apkStep3": "Kana Play Protect ikakunyevera: “Rumwe ruzivo” → “Isa zvakadaro”.",
+  "apkNote": "Masikirini anosiyana zvishoma pamafoni. Samsung: kana pasina chinoitika, dzima Auto Blocker muzvirongwa zvekuchengetedza. Xiaomi inogona kukukumbira kuti umirire masekondi mashoma.",
+  "apkMockHarm": "Faira iri ringave nengozi",
+  "apkMockDownload": "Dhaunirodha zvakadaro",
+  "apkMockAllow": "Bvumira kubva kune iyi sosi",
+  "apkMockPpTitle": "Yavharwa nePlay Protect",
+  "apkMockDetails": "Rumwe ruzivo",
+  "apkMockOk": "OK",
+  "apkMockInstallAnyway": "Isa zvakadaro"
 }

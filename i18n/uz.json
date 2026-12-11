@@ -119,5 +119,18 @@
   "dlMockRun": "Baribir ishga tushirish",
   "dlMockDontRun": "Ishga tushirmaslik",
   "dlOk": "Tushunarli",
-  "dlSheetTitle": "Yuklab olish boshlandi"
+  "dlSheetTitle": "Yuklab olish boshlandi",
+  "apkLead": "Fayl Google Play orqali olinmagani uchun Android ogohlantirishi mumkin. Saytdan olingan ilovalar uchun bu odatiy holat.",
+  "apkStep1": "Brauzer soʻrasa, “Baribir yuklab olish” tugmasini bosing.",
+  "apkGroupInstall": "Oʻrnatishda",
+  "apkStep2": "Oʻrnatish bloklangan boʻlsa: “Sozlamalar” → “Bu manbadan ruxsat berish” parametrini yoqing → orqaga.",
+  "apkStep3": "Play Protect ogohlantirsa: “Batafsil” → “Baribir oʻrnatish”.",
+  "apkNote": "Ekranlar telefonga qarab biroz farq qiladi. Samsung: hech narsa boʻlmasa, xavfsizlik sozlamalarida Auto Blocker funksiyasini oʻchiring. Xiaomi bir necha soniya kutishni soʻrashi mumkin.",
+  "apkMockHarm": "Bu fayl zararli boʻlishi mumkin",
+  "apkMockDownload": "Baribir yuklab olish",
+  "apkMockAllow": "Bu manbadan ruxsat berish",
+  "apkMockPpTitle": "Play Protect tomonidan bloklandi",
+  "apkMockDetails": "Batafsil",
+  "apkMockOk": "OK",
+  "apkMockInstallAnyway": "Baribir oʻrnatish"
 }

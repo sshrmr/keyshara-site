@@ -102,5 +102,18 @@
   "dlMockRun": "実行",
   "dlMockDontRun": "実行しない",
   "dlOk": "OK",
-  "dlSheetTitle": "ダウンロードを開始しました"
+  "dlSheetTitle": "ダウンロードを開始しました",
+  "apkLead": "ファイルが Google Play からではないため、Android で警告が表示されることがあります。ウェブサイトから入手したアプリでは通常のことです。",
+  "apkStep1": "ブラウザーで確認された場合は、「ダウンロードを続行」をタップします。",
+  "apkGroupInstall": "インストール時",
+  "apkStep2": "インストールがブロックされた場合：「設定」→「この提供元のアプリを許可」をオン→戻る",
+  "apkStep3": "Play Protect の警告が表示された場合：「詳細」→「このままインストール」",
+  "apkNote": "画面は機種によって少し異なります。Samsung：何も起こらない場合は、セキュリティ設定で Auto Blocker をオフにしてください。Xiaomi では数秒待つよう求められることがあります。",
+  "apkMockHarm": "このファイルは有害な可能性があります",
+  "apkMockDownload": "ダウンロードを続行",
+  "apkMockAllow": "この提供元のアプリを許可",
+  "apkMockPpTitle": "Play Protect によりブロックされました",
+  "apkMockDetails": "詳細",
+  "apkMockOk": "OK",
+  "apkMockInstallAnyway": "このままインストール"
 }

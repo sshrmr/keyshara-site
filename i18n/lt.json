@@ -123,5 +123,18 @@
   "dlMockRun": "Vis tiek vykdyti",
   "dlMockDontRun": "Nevykdyti",
   "dlOk": "Supratau",
-  "dlSheetTitle": "Atsisiuntimas pradėtas"
+  "dlSheetTitle": "Atsisiuntimas pradėtas",
+  "apkLead": "Android gali jus įspėti, nes failas gautas ne iš Google Play. Programoms iš svetainės tai įprasta.",
+  "apkStep1": "Jei naršyklė paklaus, palieskite „Vis tiek atsisiųsti“.",
+  "apkGroupInstall": "Diegiant",
+  "apkStep2": "Jei diegimas užblokuotas: „Nustatymai“ → įjunkite „Leisti iš šio šaltinio“ → atgal.",
+  "apkStep3": "Jei įspėja Play Protect: „Daugiau informacijos“ → „Vis tiek įdiegti“.",
+  "apkNote": "Ekranai skirtinguose telefonuose šiek tiek skiriasi. Samsung: jei nieko nevyksta, saugos nustatymuose išjunkite Auto Blocker. Xiaomi gali paprašyti palaukti kelias sekundes.",
+  "apkMockHarm": "Šis failas gali būti žalingas",
+  "apkMockDownload": "Vis tiek atsisiųsti",
+  "apkMockAllow": "Leisti iš šio šaltinio",
+  "apkMockPpTitle": "Užblokavo Play Protect",
+  "apkMockDetails": "Daugiau informacijos",
+  "apkMockOk": "Gerai",
+  "apkMockInstallAnyway": "Vis tiek įdiegti"
 }

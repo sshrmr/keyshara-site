@@ -123,5 +123,18 @@
   "dlMockRun": "Tomēr palaist",
   "dlMockDontRun": "Nepalaist",
   "dlOk": "Skaidrs",
-  "dlSheetTitle": "Lejupielāde sākta"
+  "dlSheetTitle": "Lejupielāde sākta",
+  "apkLead": "Android var jūs brīdināt, jo fails nav no Google Play. Lietotnēm no vietnes tas ir normāli.",
+  "apkStep1": "Ja pārlūks jautā, pieskarieties “Tomēr lejupielādēt”.",
+  "apkGroupInstall": "Instalējot",
+  "apkStep2": "Ja instalēšana ir bloķēta: “Iestatījumi” → ieslēdziet “Atļaut no šī avota” → atpakaļ.",
+  "apkStep3": "Ja Play Protect brīdina: “Plašāka informācija” → “Tomēr instalēt”.",
+  "apkNote": "Ekrāni dažādos tālruņos nedaudz atšķiras. Samsung: ja nekas nenotiek, drošības iestatījumos izslēdziet Auto Blocker. Xiaomi var lūgt pagaidīt dažas sekundes.",
+  "apkMockHarm": "Šis fails var būt kaitīgs",
+  "apkMockDownload": "Tomēr lejupielādēt",
+  "apkMockAllow": "Atļaut no šī avota",
+  "apkMockPpTitle": "Bloķēja Play Protect",
+  "apkMockDetails": "Plašāka informācija",
+  "apkMockOk": "Labi",
+  "apkMockInstallAnyway": "Tomēr instalēt"
 }

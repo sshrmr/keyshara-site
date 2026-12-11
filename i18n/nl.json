@@ -128,5 +128,18 @@
   "dlMockRun": "Toch uitvoeren",
   "dlMockDontRun": "Niet uitvoeren",
   "dlOk": "Begrepen",
-  "dlSheetTitle": "Download gestart"
+  "dlSheetTitle": "Download gestart",
+  "apkLead": "Android kan je waarschuwen omdat het bestand niet uit Google Play komt. Dat is normaal voor apps van een website.",
+  "apkStep1": "Als de browser het vraagt, tik je op ‘Toch downloaden’.",
+  "apkGroupInstall": "Bij het installeren",
+  "apkStep2": "Als installeren is geblokkeerd: ‘Instellingen’ → zet ‘Toestaan van deze bron’ aan → terug.",
+  "apkStep3": "Als Play Protect waarschuwt: ‘Meer details’ → ‘Toch installeren’.",
+  "apkNote": "Schermen verschillen een beetje per telefoon. Samsung: gebeurt er niets, zet dan Auto Blocker uit in de beveiligingsinstellingen. Xiaomi kan je vragen een paar seconden te wachten.",
+  "apkMockHarm": "Dit bestand kan schadelijk zijn",
+  "apkMockDownload": "Toch downloaden",
+  "apkMockAllow": "Toestaan van deze bron",
+  "apkMockPpTitle": "Geblokkeerd door Play Protect",
+  "apkMockDetails": "Meer details",
+  "apkMockOk": "OK",
+  "apkMockInstallAnyway": "Toch installeren"
 }

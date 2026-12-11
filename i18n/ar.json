@@ -123,5 +123,18 @@
   "dlMockRun": "تشغيل على أي حال",
   "dlMockDontRun": "عدم التشغيل",
   "dlOk": "حسنًا",
-  "dlSheetTitle": "بدأ التنزيل"
+  "dlSheetTitle": "بدأ التنزيل",
+  "apkLead": "قد يحذّرك Android لأن الملف ليس من Google Play. هذا أمر طبيعي للتطبيقات المنزّلة من موقع ويب.",
+  "apkStep1": "إذا سألك المتصفح، انقر على «التنزيل على أي حال».",
+  "apkGroupInstall": "عند التثبيت",
+  "apkStep2": "إذا تم حظر التثبيت: «الإعدادات» → فعّل «السماح من هذا المصدر» → رجوع.",
+  "apkStep3": "إذا حذّرك Play Protect: «مزيد من التفاصيل» → «التثبيت على أي حال».",
+  "apkNote": "تختلف الشاشات قليلًا من هاتف لآخر. Samsung: إذا لم يحدث شيء، أوقف Auto Blocker في إعدادات الأمان. قد يطلب منك Xiaomi الانتظار بضع ثوانٍ.",
+  "apkMockHarm": "قد يكون هذا الملف ضارًا",
+  "apkMockDownload": "التنزيل على أي حال",
+  "apkMockAllow": "السماح من هذا المصدر",
+  "apkMockPpTitle": "تم الحظر بواسطة Play Protect",
+  "apkMockDetails": "مزيد من التفاصيل",
+  "apkMockOk": "حسنًا",
+  "apkMockInstallAnyway": "التثبيت على أي حال"
 }

@@ -17,7 +17,7 @@
   document.documentElement.dataset.theme = localStorage.getItem('theme') ||
     (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
 </script>
-<link rel="stylesheet" href="style.css?v=54">
+<link rel="stylesheet" href="style.css?v=55">
 </head>
 <body>
 <!-- Значки (как в приложении — Material Icons). -->
@@ -290,6 +290,40 @@
   </div>
 </div>
 
-<script src="app.js?v=54"></script>
+<!-- Android: файл начал скачиваться — подсказка про предупреждения Android. -->
+<div class="modal" id="apkModal" hidden>
+  <div class="sheet glass-strong dl" role="dialog" aria-modal="true">
+    <div class="sheet-head"><b data-t="dlSheetTitle"></b><button class="icon-btn" id="apkClose" type="button" aria-label="Close"><svg><use href="#i-close"/></svg></button></div>
+    <p class="dl-lead" data-t="apkLead"></p>
+    <div class="dl-cols">
+    <section class="dl-group glass-soft">
+      <h3 class="dl-gh"><svg><use href="#i-download"/></svg><span data-t="dlGroupBrowser"></span></h3>
+      <p data-t="apkStep1"></p>
+        <div class="mock mk-and" aria-hidden="true">
+          <div class="mk-and-row"><span class="mk-warn">!</span><span data-t="apkMockHarm"></span></div>
+          <div class="mk-and-btns"><span data-t="dlMockCancel"></span><span class="mk-and-btn hit"><span data-t="apkMockDownload"></span><svg class="cur" viewBox="0 0 14 20"><path d="M1 1v15.5l4-3.6 2.9 6.4 2.6-1.1-2.9-6.3H13z"/></svg></span></div>
+        </div>
+    </section>
+    <section class="dl-group glass-soft">
+      <h3 class="dl-gh"><svg><use href="#i-android"/></svg><span data-t="apkGroupInstall"></span></h3>
+      <p data-t="apkStep2"></p>
+        <div class="mock mk-and" aria-hidden="true">
+          <div class="mk-and-row mk-and-set"><span data-t="apkMockAllow"></span><span class="mk-sw hit"><i></i><svg class="cur" viewBox="0 0 14 20"><path d="M1 1v15.5l4-3.6 2.9 6.4 2.6-1.1-2.9-6.3H13z"/></svg></span></div>
+        </div>
+      <p data-t="apkStep3"></p>
+        <div class="mock mk-and" aria-hidden="true">
+          <b class="mk-and-title" data-t="apkMockPpTitle"></b>
+          <i class="ln w80"></i>
+          <span class="mk-and-link hit"><span class="mk-num">1</span><span data-t="apkMockDetails"></span></span>
+          <div class="mk-and-btns"><span data-t="apkMockOk"></span><span class="mk-and-btn hit"><span class="mk-num">2</span><span data-t="apkMockInstallAnyway"></span><svg class="cur" viewBox="0 0 14 20"><path d="M1 1v15.5l4-3.6 2.9 6.4 2.6-1.1-2.9-6.3H13z"/></svg></span></div>
+        </div>
+    </section>
+    <p class="dl-note" data-t="apkNote"></p>
+    <button class="pill-btn dl-ok" id="apkOk" type="button" data-t="dlOk"></button>
+    </div>
+  </div>
+</div>
+
+<script src="app.js?v=55"></script>
 </body>
 </html>

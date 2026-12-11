@@ -126,5 +126,18 @@
   "dlMockRun": "Executa igualment",
   "dlMockDontRun": "No l’executis",
   "dlOk": "Entesos",
-  "dlSheetTitle": "La baixada ha començat"
+  "dlSheetTitle": "La baixada ha començat",
+  "apkLead": "Android pot avisar-te perquè el fitxer no és de Google Play. És normal en les aplicacions baixades d’un lloc web.",
+  "apkStep1": "Si el navegador ho demana, toca «Baixa igualment».",
+  "apkGroupInstall": "En instal·lar",
+  "apkStep2": "Si la instal·lació està bloquejada: «Configuració» → activa «Permet d’aquesta font» → enrere.",
+  "apkStep3": "Si Play Protect t’avisa: «Més detalls» → «Instal·la igualment».",
+  "apkNote": "Les pantalles varien una mica segons el telèfon. Samsung: si no passa res, desactiva Auto Blocker a la configuració de seguretat. Xiaomi pot demanar-te que esperis uns segons.",
+  "apkMockHarm": "Aquest fitxer pot ser perillós",
+  "apkMockDownload": "Baixa igualment",
+  "apkMockAllow": "Permet d’aquesta font",
+  "apkMockPpTitle": "Bloquejada per Play Protect",
+  "apkMockDetails": "Més detalls",
+  "apkMockOk": "D’acord",
+  "apkMockInstallAnyway": "Instal·la igualment"
 }

@@ -123,5 +123,18 @@
   "dlMockRun": "Alefa ihany",
   "dlMockDontRun": "Aza alefa",
   "dlOk": "Azoko",
-  "dlSheetTitle": "Nanomboka ny fakana"
+  "dlSheetTitle": "Nanomboka ny fakana",
+  "apkLead": "Mety hampitandrina anao ny Android satria tsy avy amin’ny Google Play ilay rakitra. Ara-dalàna izany ho an’ny fampiharana avy amin’ny tranonkala.",
+  "apkStep1": "Raha manontany ny navigateur, tsindrio ny “Alaina ihany”.",
+  "apkGroupInstall": "Rehefa mametraka",
+  "apkStep2": "Raha voasakana ny fametrahana: “Fikirana” → alefaso ny “Avelao avy amin’ity loharano ity” → miverina.",
+  "apkStep3": "Raha mampitandrina ny Play Protect: “Antsipiriany fanampiny” → “Apetraho ihany”.",
+  "apkNote": "Somary samy hafa kely ny efijery isaky ny finday. Samsung: raha tsy misy mitranga, vonoy ny Auto Blocker ao amin’ny fikirana fiarovana. Mety hangataka anao hiandry segondra vitsivitsy ny Xiaomi.",
+  "apkMockHarm": "Mety hanimba ity rakitra ity",
+  "apkMockDownload": "Alaina ihany",
+  "apkMockAllow": "Avelao avy amin’ity loharano ity",
+  "apkMockPpTitle": "Nosakanan’ny Play Protect",
+  "apkMockDetails": "Antsipiriany fanampiny",
+  "apkMockOk": "OK",
+  "apkMockInstallAnyway": "Apetraho ihany"
 }

@@ -122,5 +122,18 @@
   "dlMockRun": "Suorita silti",
   "dlMockDontRun": "Älä suorita",
   "dlOk": "Selvä",
-  "dlSheetTitle": "Lataus alkoi"
+  "dlSheetTitle": "Lataus alkoi",
+  "apkLead": "Android voi varoittaa sinua, koska tiedosto ei ole Google Play -kaupasta. Se on normaalia verkkosivustolta ladatuille sovelluksille.",
+  "apkStep1": "Jos selain kysyy, napauta ”Lataa silti”.",
+  "apkGroupInstall": "Asennettaessa",
+  "apkStep2": "Jos asennus estetään: ”Asetukset” → ota käyttöön ”Salli tästä lähteestä” → takaisin.",
+  "apkStep3": "Jos Play Protect varoittaa: ”Lisätietoja” → ”Asenna silti”.",
+  "apkNote": "Näkymät vaihtelevat hieman puhelimesta toiseen. Samsung: jos mitään ei tapahdu, poista Auto Blocker käytöstä suojausasetuksista. Xiaomi voi pyytää odottamaan muutaman sekunnin.",
+  "apkMockHarm": "Tämä tiedosto voi olla haitallinen",
+  "apkMockDownload": "Lataa silti",
+  "apkMockAllow": "Salli tästä lähteestä",
+  "apkMockPpTitle": "Play Protect esti asennuksen",
+  "apkMockDetails": "Lisätietoja",
+  "apkMockOk": "OK",
+  "apkMockInstallAnyway": "Asenna silti"
 }

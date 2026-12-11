@@ -127,5 +127,18 @@
   "dlMockRun": "Futtatás mindenképp",
   "dlMockDontRun": "Nincs futtatás",
   "dlOk": "Értem",
-  "dlSheetTitle": "A letöltés elindult"
+  "dlSheetTitle": "A letöltés elindult",
+  "apkLead": "Az Android figyelmeztethet, mert a fájl nem a Google Play áruházból származik. Weboldalról letöltött alkalmazásoknál ez normális.",
+  "apkStep1": "Ha a böngésző rákérdez, koppints erre: „Letöltés mégis”.",
+  "apkGroupInstall": "Telepítéskor",
+  "apkStep2": "Ha a telepítés le van tiltva: „Beállítások” → kapcsold be: „Engedélyezés ebből a forrásból” → vissza.",
+  "apkStep3": "Ha a Play Protect figyelmeztet: „További részletek” → „Telepítés mégis”.",
+  "apkNote": "A képernyők telefononként kicsit eltérnek. Samsung: ha semmi sem történik, kapcsold ki az Auto Blocker funkciót a biztonsági beállításokban. A Xiaomi kérheti, hogy várj néhány másodpercet.",
+  "apkMockHarm": "Ez a fájl ártalmas lehet",
+  "apkMockDownload": "Letöltés mégis",
+  "apkMockAllow": "Engedélyezés ebből a forrásból",
+  "apkMockPpTitle": "A Play Protect letiltotta",
+  "apkMockDetails": "További részletek",
+  "apkMockOk": "OK",
+  "apkMockInstallAnyway": "Telepítés mégis"
 }

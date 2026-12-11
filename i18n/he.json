@@ -126,5 +126,18 @@
   "dlMockRun": "הפעל בכל זאת",
   "dlMockDontRun": "אל תפעיל",
   "dlOk": "הבנתי",
-  "dlSheetTitle": "ההורדה התחילה"
+  "dlSheetTitle": "ההורדה התחילה",
+  "apkLead": "ייתכן ש-Android יציג אזהרה כי הקובץ לא הגיע מ-Google Play. זה רגיל באפליקציות מאתר אינטרנט.",
+  "apkStep1": "אם הדפדפן שואל, הקישו על ”להוריד בכל זאת”.",
+  "apkGroupInstall": "בזמן ההתקנה",
+  "apkStep2": "אם ההתקנה חסומה: ”הגדרות” → הפעילו את ”התרה ממקור זה” → חזרה.",
+  "apkStep3": "אם Play Protect מזהיר: ”פרטים נוספים” → ”להתקין בכל זאת”.",
+  "apkNote": "המסכים שונים מעט בין טלפונים. Samsung: אם שום דבר לא קורה, כבו את Auto Blocker בהגדרות האבטחה. ב-Xiaomi ייתכן שתתבקשו להמתין כמה שניות.",
+  "apkMockHarm": "הקובץ הזה עלול להזיק",
+  "apkMockDownload": "להוריד בכל זאת",
+  "apkMockAllow": "התרה ממקור זה",
+  "apkMockPpTitle": "נחסם על ידי Play Protect",
+  "apkMockDetails": "פרטים נוספים",
+  "apkMockOk": "אישור",
+  "apkMockInstallAnyway": "להתקין בכל זאת"
 }

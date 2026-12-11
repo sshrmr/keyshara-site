@@ -113,5 +113,18 @@
   "dlMockRun": "Tetap jalankan",
   "dlMockDontRun": "Jangan jalankan",
   "dlOk": "Mengerti",
-  "dlSheetTitle": "Unduhan dimulai"
+  "dlSheetTitle": "Unduhan dimulai",
+  "apkLead": "Android mungkin memberi peringatan karena file tidak berasal dari Google Play. Ini normal untuk aplikasi dari situs web.",
+  "apkStep1": "Jika browser bertanya, ketuk “Tetap download”.",
+  "apkGroupInstall": "Saat menginstal",
+  "apkStep2": "Jika penginstalan diblokir: “Setelan” → aktifkan “Izinkan dari sumber ini” → kembali.",
+  "apkStep3": "Jika Play Protect memberi peringatan: “Detail selengkapnya” → “Tetap instal”.",
+  "apkNote": "Tampilan layar sedikit berbeda di tiap ponsel. Samsung: jika tidak terjadi apa-apa, nonaktifkan Auto Blocker di setelan keamanan. Xiaomi mungkin meminta Anda menunggu beberapa detik.",
+  "apkMockHarm": "File ini mungkin berbahaya",
+  "apkMockDownload": "Tetap download",
+  "apkMockAllow": "Izinkan dari sumber ini",
+  "apkMockPpTitle": "Diblokir oleh Play Protect",
+  "apkMockDetails": "Detail selengkapnya",
+  "apkMockOk": "OK",
+  "apkMockInstallAnyway": "Tetap instal"
 }

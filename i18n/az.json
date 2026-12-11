@@ -118,5 +118,18 @@
   "dlMockRun": "Hər halda işə sal",
   "dlMockDontRun": "İşə salma",
   "dlOk": "Aydındır",
-  "dlSheetTitle": "Yükləmə başladı"
+  "dlSheetTitle": "Yükləmə başladı",
+  "apkLead": "Fayl Google Play-dən olmadığı üçün Android xəbərdarlıq edə bilər. Saytdan yüklənən tətbiqlər üçün bu normaldır.",
+  "apkStep1": "Brauzer soruşsa, “Hər halda endirin” düyməsinə toxunun.",
+  "apkGroupInstall": "Quraşdırarkən",
+  "apkStep2": "Quraşdırma bloklanıbsa: “Ayarlar” → “Bu mənbədən icazə verin” seçimini aktiv edin → geri.",
+  "apkStep3": "Play Protect xəbərdarlıq etsə: “Ətraflı məlumat” → “Hər halda quraşdırın”.",
+  "apkNote": "Ekranlar telefondan telefona bir az fərqlənir. Samsung: heç nə baş vermirsə, təhlükəsizlik ayarlarında Auto Blocker-i söndürün. Xiaomi bir neçə saniyə gözləməyi xahiş edə bilər.",
+  "apkMockHarm": "Bu fayl zərərli ola bilər",
+  "apkMockDownload": "Hər halda endirin",
+  "apkMockAllow": "Bu mənbədən icazə verin",
+  "apkMockPpTitle": "Play Protect tərəfindən bloklanıb",
+  "apkMockDetails": "Ətraflı məlumat",
+  "apkMockOk": "OK",
+  "apkMockInstallAnyway": "Hər halda quraşdırın"
 }

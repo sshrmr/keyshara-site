@@ -22,9 +22,9 @@ const STORES = [
   { icon: 'i-apple', top: 'downloadOn', name: 'macOS', url: null },
 ];
 const DIRECT = [
-  { icon: 'i-android', top: null, name: 'Android', sub: '.apk', url: FILES + 'Keyshara.apk' },
-  // hint — после нажатия показать подсказку про предупреждение Windows (#dlModal).
-  { icon: 'i-windows', top: null, name: 'Windows', sub: '.exe', url: FILES + 'Keyshara-Setup.exe', hint: true },
+  { icon: 'i-android', top: null, name: 'Android', sub: '.apk', url: FILES + 'Keyshara.apk', hint: 'apkModal' },
+  // hint — какое окно-подсказку показать после нажатия: предупреждения Android (#apkModal) или Windows (#dlModal).
+  { icon: 'i-windows', top: null, name: 'Windows', sub: '.exe', url: FILES + 'Keyshara-Setup.exe', hint: 'dlModal' },
 ];
 
 let T = {};
@@ -65,7 +65,7 @@ function storeButton(b) {
   a.querySelector('small').textContent = !b.url ? T.soon : b.top ? T[b.top] : b.sub;
   a.querySelector('b').textContent = b.name;
   // Файл скачивается как обычно, а поверх страницы — подсказка.
-  if (b.url && b.hint) a.addEventListener('click', () => setTimeout(() => { $('#dlModal').hidden = false; }, 400));
+  if (b.url && b.hint) a.addEventListener('click', () => setTimeout(() => { $('#' + b.hint).hidden = false; }, 400));
   return a;
 }
 
@@ -311,10 +311,12 @@ $('#langBtn2').onclick = openLanguages;
 $('#langClose').onclick = closeLanguages;
 $('#langModal').onclick = (e) => { if (e.target.id === 'langModal') closeLanguages(); };
 $('#langSearch').oninput = (e) => fillLanguages(e.target.value);
-const closeDl = () => { $('#dlModal').hidden = true; };
-$('#dlClose').onclick = closeDl;
-$('#dlOk').onclick = closeDl;
-$('#dlModal').onclick = (e) => { if (e.target.id === 'dlModal') closeDl(); };
+const closeDl = () => { $('#dlModal').hidden = true; $('#apkModal').hidden = true; };
+for (const id of ['dl', 'apk']) {
+  $(`#${id}Close`).onclick = closeDl;
+  $(`#${id}Ok`).onclick = closeDl;
+  $(`#${id}Modal`).onclick = (e) => { if (e.target.id === `${id}Modal`) closeDl(); };
+}
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { closeLanguages(); closeDl(); } });
 
 // Шапка становится светлой, когда уехали с фиолетового экрана.

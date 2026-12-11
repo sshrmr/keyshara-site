@@ -131,5 +131,18 @@
   "dlMockRun": "Executar de todos os xeitos",
   "dlMockDontRun": "Non executar",
   "dlOk": "Entendido",
-  "dlSheetTitle": "A descarga comezou"
+  "dlSheetTitle": "A descarga comezou",
+  "apkLead": "Android pode avisarte porque o ficheiro non vén de Google Play. É normal nas aplicacións descargadas dun sitio web.",
+  "apkStep1": "Se o navegador o pregunta, toca «Descargar igualmente».",
+  "apkGroupInstall": "Ao instalar",
+  "apkStep2": "Se a instalación está bloqueada: «Configuración» → activa «Permitir desta fonte» → atrás.",
+  "apkStep3": "Se Play Protect te avisa: «Máis detalles» → «Instalar igualmente».",
+  "apkNote": "As pantallas varían un pouco segundo o teléfono. Samsung: se non pasa nada, desactiva Auto Blocker na configuración de seguranza. Xiaomi pode pedirche que agardes uns segundos.",
+  "apkMockHarm": "Este ficheiro pode ser prexudicial",
+  "apkMockDownload": "Descargar igualmente",
+  "apkMockAllow": "Permitir desta fonte",
+  "apkMockPpTitle": "Bloqueada por Play Protect",
+  "apkMockDetails": "Máis detalles",
+  "apkMockOk": "Aceptar",
+  "apkMockInstallAnyway": "Instalar igualmente"
 }

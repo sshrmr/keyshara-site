@@ -120,5 +120,18 @@
   "dlMockRun": "Yine de çalıştır",
   "dlMockDontRun": "Çalıştırma",
   "dlOk": "Anladım",
-  "dlSheetTitle": "İndirme başladı"
+  "dlSheetTitle": "İndirme başladı",
+  "apkLead": "Dosya Google Play’den gelmediği için Android sizi uyarabilir. Bir web sitesinden indirilen uygulamalar için bu normaldir.",
+  "apkStep1": "Tarayıcı sorarsa “Yine de indir” seçeneğine dokunun.",
+  "apkGroupInstall": "Yüklerken",
+  "apkStep2": "Yükleme engellenirse: “Ayarlar” → “Bu kaynaktan izin ver” seçeneğini açın → geri.",
+  "apkStep3": "Play Protect uyarırsa: “Diğer ayrıntılar” → “Yine de yükle”.",
+  "apkNote": "Ekranlar telefondan telefona biraz farklıdır. Samsung: Hiçbir şey olmazsa güvenlik ayarlarından Auto Blocker özelliğini kapatın. Xiaomi birkaç saniye beklemenizi isteyebilir.",
+  "apkMockHarm": "Bu dosya zararlı olabilir",
+  "apkMockDownload": "Yine de indir",
+  "apkMockAllow": "Bu kaynaktan izin ver",
+  "apkMockPpTitle": "Play Protect tarafından engellendi",
+  "apkMockDetails": "Diğer ayrıntılar",
+  "apkMockOk": "Tamam",
+  "apkMockInstallAnyway": "Yine de yükle"
 }

@@ -132,5 +132,18 @@
   "dlMockRun": "Exécuter quand même",
   "dlMockDontRun": "Ne pas exécuter",
   "dlOk": "Compris",
-  "dlSheetTitle": "Téléchargement lancé"
+  "dlSheetTitle": "Téléchargement lancé",
+  "apkLead": "Android peut vous avertir, car le fichier ne vient pas de Google Play. C’est normal pour les applis téléchargées depuis un site web.",
+  "apkStep1": "Si le navigateur le demande, appuyez sur « Télécharger quand même ».",
+  "apkGroupInstall": "Lors de l’installation",
+  "apkStep2": "Si l’installation est bloquée : « Paramètres » → activez « Autoriser cette source » → retour.",
+  "apkStep3": "Si Play Protect vous avertit : « Plus de détails » → « Installer quand même ».",
+  "apkNote": "Les écrans varient un peu d’un téléphone à l’autre. Samsung : si rien ne se passe, désactivez Auto Blocker dans les paramètres de sécurité. Xiaomi peut vous demander de patienter quelques secondes.",
+  "apkMockHarm": "Ce fichier peut être dangereux",
+  "apkMockDownload": "Télécharger quand même",
+  "apkMockAllow": "Autoriser cette source",
+  "apkMockPpTitle": "Bloquée par Play Protect",
+  "apkMockDetails": "Plus de détails",
+  "apkMockOk": "OK",
+  "apkMockInstallAnyway": "Installer quand même"
 }

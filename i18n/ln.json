@@ -115,5 +115,18 @@
   "dlMockRun": "Fungola kaka",
   "dlMockDontRun": "Kofungola te",
   "dlOk": "Nasosoli",
-  "dlSheetTitle": "Bokitisi ebandi"
+  "dlSheetTitle": "Bokitisi ebandi",
+  "apkLead": "Android ekoki kokebisa yo mpo fisye euti na Google Play te. Ezali likambo ya momesano mpo na ba application oyo euti na site internet.",
+  "apkStep1": "Soki navigatɛ etuni, finá “Kitisa kaka”.",
+  "apkGroupInstall": "Ntango ozali ko-installer",
+  "apkStep2": "Soki ko-installer epekisami: “Paramètre” → fungola “Pesa ndingisa na source oyo” → zonga.",
+  "apkStep3": "Soki Play Protect ekebisi yo: “Makambo mosusu” → “Installer kaka”.",
+  "apkNote": "Ba écran ekeseni moke na ba telefone. Samsung: soki eloko moko te esalemi, kanga Auto Blocker na ba paramètre ya sécurité. Xiaomi ekoki kosenga yo ozela ba seconde moke.",
+  "apkMockHarm": "Fisye oyo ekoki kozala na likama",
+  "apkMockDownload": "Kitisa kaka",
+  "apkMockAllow": "Pesa ndingisa na source oyo",
+  "apkMockPpTitle": "Play Protect epekisi yango",
+  "apkMockDetails": "Makambo mosusu",
+  "apkMockOk": "OK",
+  "apkMockInstallAnyway": "Installer kaka"
 }

@@ -127,5 +127,18 @@
   "dlMockRun": "Rhedeg beth bynnag",
   "dlMockDontRun": "Peidio â rhedeg",
   "dlOk": "Iawn",
-  "dlSheetTitle": "Mae’r lawrlwytho wedi dechrau"
+  "dlSheetTitle": "Mae’r lawrlwytho wedi dechrau",
+  "apkLead": "Efallai y bydd Android yn eich rhybuddio gan nad yw'r ffeil o Google Play. Mae hyn yn arferol ar gyfer apiau o wefan.",
+  "apkStep1": "Os bydd y porwr yn gofyn, tapiwch “Lawrlwytho beth bynnag”.",
+  "apkGroupInstall": "Wrth osod",
+  "apkStep2": "Os yw gosod wedi'i rwystro: “Gosodiadau” → trowch “Caniatáu o'r ffynhonnell hon” ymlaen → yn ôl.",
+  "apkStep3": "Os bydd Play Protect yn eich rhybuddio: “Rhagor o fanylion” → “Gosod beth bynnag”.",
+  "apkNote": "Mae'r sgriniau ychydig yn wahanol ar wahanol ffonau. Samsung: os nad oes dim yn digwydd, diffoddwch Auto Blocker yn y gosodiadau diogelwch. Efallai y bydd Xiaomi yn gofyn i chi aros ychydig eiliadau.",
+  "apkMockHarm": "Gall y ffeil hon fod yn niweidiol",
+  "apkMockDownload": "Lawrlwytho beth bynnag",
+  "apkMockAllow": "Caniatáu o'r ffynhonnell hon",
+  "apkMockPpTitle": "Wedi'i rwystro gan Play Protect",
+  "apkMockDetails": "Rhagor o fanylion",
+  "apkMockOk": "Iawn",
+  "apkMockInstallAnyway": "Gosod beth bynnag"
 }

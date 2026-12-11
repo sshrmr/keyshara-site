@@ -127,5 +127,18 @@
   "dlMockRun": "Kør alligevel",
   "dlMockDontRun": "Kør ikke",
   "dlOk": "Forstået",
-  "dlSheetTitle": "Downloaden er startet"
+  "dlSheetTitle": "Downloaden er startet",
+  "apkLead": "Android advarer dig måske, fordi filen ikke er fra Google Play. Det er normalt for apps fra et website.",
+  "apkStep1": "Hvis browseren spørger, så tryk på “Download alligevel”.",
+  "apkGroupInstall": "Når du installerer",
+  "apkStep2": "Hvis installationen er blokeret: “Indstillinger” → slå “Tillad fra denne kilde” til → tilbage.",
+  "apkStep3": "Hvis Play Protect advarer dig: “Flere oplysninger” → “Installer alligevel”.",
+  "apkNote": "Skærmbillederne er lidt forskellige fra telefon til telefon. Samsung: Hvis der ikke sker noget, så slå Auto Blocker fra i sikkerhedsindstillingerne. Xiaomi beder dig måske vente et par sekunder.",
+  "apkMockHarm": "Denne fil kan være skadelig",
+  "apkMockDownload": "Download alligevel",
+  "apkMockAllow": "Tillad fra denne kilde",
+  "apkMockPpTitle": "Blokeret af Play Protect",
+  "apkMockDetails": "Flere oplysninger",
+  "apkMockOk": "OK",
+  "apkMockInstallAnyway": "Installer alligevel"
 }

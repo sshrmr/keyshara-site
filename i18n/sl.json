@@ -128,5 +128,18 @@
   "dlMockRun": "Vseeno zaženi",
   "dlMockDontRun": "Ne zaženi",
   "dlOk": "Razumem",
-  "dlSheetTitle": "Prenos se je začel"
+  "dlSheetTitle": "Prenos se je začel",
+  "apkLead": "Android vas lahko opozori, ker datoteka ni iz Google Play. To je običajno za aplikacije s spletnega mesta.",
+  "apkStep1": "Če brskalnik vpraša, se dotaknite »Vseeno prenesi«.",
+  "apkGroupInstall": "Pri namestitvi",
+  "apkStep2": "Če je nameščanje blokirano: »Nastavitve« → vklopite »Dovoli iz tega vira« → nazaj.",
+  "apkStep3": "Če vas Play Protect opozori: »Več podrobnosti« → »Vseeno namesti«.",
+  "apkNote": "Zasloni se med telefoni nekoliko razlikujejo. Samsung: če se nič ne zgodi, v varnostnih nastavitvah izklopite Auto Blocker. Xiaomi vas lahko prosi, da počakate nekaj sekund.",
+  "apkMockHarm": "Ta datoteka je morda škodljiva",
+  "apkMockDownload": "Vseeno prenesi",
+  "apkMockAllow": "Dovoli iz tega vira",
+  "apkMockPpTitle": "Blokiral Play Protect",
+  "apkMockDetails": "Več podrobnosti",
+  "apkMockOk": "V redu",
+  "apkMockInstallAnyway": "Vseeno namesti"
 }

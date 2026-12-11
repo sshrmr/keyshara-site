@@ -117,5 +117,18 @@
   "dlMockRun": "Käivita siiski",
   "dlMockDontRun": "Ära käivita",
   "dlOk": "Selge",
-  "dlSheetTitle": "Allalaadimine algas"
+  "dlSheetTitle": "Allalaadimine algas",
+  "apkLead": "Android võib teid hoiatada, sest fail ei ole pärit Google Play poest. Veebisaidilt laaditud rakenduste puhul on see tavaline.",
+  "apkStep1": "Kui brauser küsib, puudutage valikut „Laadi ikkagi alla“.",
+  "apkGroupInstall": "Installimisel",
+  "apkStep2": "Kui installimine on blokeeritud: „Seaded“ → lülitage sisse „Luba sellest allikast“ → tagasi.",
+  "apkStep3": "Kui Play Protect hoiatab: „Rohkem üksikasju“ → „Installi ikkagi“.",
+  "apkNote": "Ekraanid on telefoniti veidi erinevad. Samsung: kui midagi ei juhtu, lülitage turvaseadetes välja Auto Blocker. Xiaomi võib paluda paar sekundit oodata.",
+  "apkMockHarm": "See fail võib olla kahjulik",
+  "apkMockDownload": "Laadi ikkagi alla",
+  "apkMockAllow": "Luba sellest allikast",
+  "apkMockPpTitle": "Play Protect blokeeris",
+  "apkMockDetails": "Rohkem üksikasju",
+  "apkMockOk": "OK",
+  "apkMockInstallAnyway": "Installi ikkagi"
 }

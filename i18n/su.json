@@ -127,5 +127,18 @@
   "dlMockRun": "Tetep jalankeun",
   "dlMockDontRun": "Ulah dijalankeun",
   "dlOk": "Ngartos",
-  "dlSheetTitle": "Undeuran parantos dimimitian"
+  "dlSheetTitle": "Undeuran parantos dimimitian",
+  "apkLead": "Android tiasa masihan peringatan sabab file-na sanés ti Google Play. Ieu biasa pikeun aplikasi ti situs wéb.",
+  "apkStep1": "Upami browser naros, toél “Tetep unduh”.",
+  "apkGroupInstall": "Nalika masang",
+  "apkStep2": "Upami pamasangan diblokir: “Setélan” → hurungkeun “Idinan ti sumber ieu” → balik deui.",
+  "apkStep3": "Upami Play Protect masihan peringatan: “Rincian salengkepna” → “Tetep pasang”.",
+  "apkNote": "Tampilan layar rada béda dina unggal telepon. Samsung: upami teu aya nanaon, pareuman Auto Blocker dina setélan kaamanan. Xiaomi tiasa naroskeun anjeun ngantosan sababaraha detik.",
+  "apkMockHarm": "File ieu tiasa ngabahayakeun",
+  "apkMockDownload": "Tetep unduh",
+  "apkMockAllow": "Idinan ti sumber ieu",
+  "apkMockPpTitle": "Diblokir ku Play Protect",
+  "apkMockDetails": "Rincian salengkepna",
+  "apkMockOk": "OK",
+  "apkMockInstallAnyway": "Tetep pasang"
 }

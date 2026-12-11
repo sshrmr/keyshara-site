@@ -127,5 +127,18 @@
   "dlMockRun": "Rulați oricum",
   "dlMockDontRun": "Nu rulați",
   "dlOk": "Am înțeles",
-  "dlSheetTitle": "Descărcarea a început"
+  "dlSheetTitle": "Descărcarea a început",
+  "apkLead": "Android vă poate avertiza deoarece fișierul nu provine din Google Play. Este normal pentru aplicațiile de pe un site.",
+  "apkStep1": "Dacă browserul întreabă, atingeți „Descarcă oricum”.",
+  "apkGroupInstall": "La instalare",
+  "apkStep2": "Dacă instalarea este blocată: „Setări” → activați „Permite din această sursă” → înapoi.",
+  "apkStep3": "Dacă Play Protect vă avertizează: „Mai multe detalii” → „Instalează oricum”.",
+  "apkNote": "Ecranele diferă puțin de la un telefon la altul. Samsung: dacă nu se întâmplă nimic, dezactivați Auto Blocker din setările de securitate. Xiaomi vă poate cere să așteptați câteva secunde.",
+  "apkMockHarm": "Acest fișier poate fi dăunător",
+  "apkMockDownload": "Descarcă oricum",
+  "apkMockAllow": "Permite din această sursă",
+  "apkMockPpTitle": "Blocată de Play Protect",
+  "apkMockDetails": "Mai multe detalii",
+  "apkMockOk": "OK",
+  "apkMockInstallAnyway": "Instalează oricum"
 }

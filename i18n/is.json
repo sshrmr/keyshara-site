@@ -122,5 +122,18 @@
   "dlMockRun": "Keyra samt",
   "dlMockDontRun": "Ekki keyra",
   "dlOk": "Skilið",
-  "dlSheetTitle": "Niðurhal hafið"
+  "dlSheetTitle": "Niðurhal hafið",
+  "apkLead": "Android gæti varað þig við því skráin er ekki frá Google Play. Það er eðlilegt fyrir forrit af vefsvæði.",
+  "apkStep1": "Ef vafrinn spyr skaltu ýta á „Sækja samt“.",
+  "apkGroupInstall": "Við uppsetningu",
+  "apkStep2": "Ef uppsetning er læst: „Stillingar“ → kveiktu á „Leyfa frá þessum uppruna“ → til baka.",
+  "apkStep3": "Ef Play Protect varar þig við: „Nánari upplýsingar“ → „Setja upp samt“.",
+  "apkNote": "Skjáirnir eru örlítið mismunandi eftir símum. Samsung: ef ekkert gerist skaltu slökkva á Auto Blocker í öryggisstillingum. Xiaomi gæti beðið þig að bíða í nokkrar sekúndur.",
+  "apkMockHarm": "Þessi skrá gæti verið skaðleg",
+  "apkMockDownload": "Sækja samt",
+  "apkMockAllow": "Leyfa frá þessum uppruna",
+  "apkMockPpTitle": "Play Protect lokaði á þetta",
+  "apkMockDetails": "Nánari upplýsingar",
+  "apkMockOk": "Í lagi",
+  "apkMockInstallAnyway": "Setja upp samt"
 }

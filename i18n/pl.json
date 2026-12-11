@@ -129,5 +129,18 @@
   "dlMockRun": "Uruchom mimo to",
   "dlMockDontRun": "Nie uruchamiaj",
   "dlOk": "Rozumiem",
-  "dlSheetTitle": "Pobieranie rozpoczęte"
+  "dlSheetTitle": "Pobieranie rozpoczęte",
+  "apkLead": "Android może ostrzec, że plik nie pochodzi z Google Play. To normalne w przypadku aplikacji ze strony internetowej.",
+  "apkStep1": "Jeśli przeglądarka zapyta, dotknij „Pobierz mimo to”.",
+  "apkGroupInstall": "Podczas instalacji",
+  "apkStep2": "Jeśli instalacja jest zablokowana: „Ustawienia” → włącz „Zezwalaj z tego źródła” → wstecz.",
+  "apkStep3": "Jeśli Play Protect ostrzeże: „Więcej szczegółów” → „Zainstaluj mimo to”.",
+  "apkNote": "Ekrany różnią się nieco w zależności od telefonu. Samsung: jeśli nic się nie dzieje, wyłącz Auto Blocker w ustawieniach zabezpieczeń. Xiaomi może poprosić o odczekanie kilku sekund.",
+  "apkMockHarm": "Ten plik może być szkodliwy",
+  "apkMockDownload": "Pobierz mimo to",
+  "apkMockAllow": "Zezwalaj z tego źródła",
+  "apkMockPpTitle": "Zablokowane przez Play Protect",
+  "apkMockDetails": "Więcej szczegółów",
+  "apkMockOk": "OK",
+  "apkMockInstallAnyway": "Zainstaluj mimo to"
 }

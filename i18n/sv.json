@@ -123,5 +123,18 @@
   "dlMockRun": "Kör ändå",
   "dlMockDontRun": "Kör inte",
   "dlOk": "Uppfattat",
-  "dlSheetTitle": "Nedladdningen har startat"
+  "dlSheetTitle": "Nedladdningen har startat",
+  "apkLead": "Android kan varna dig eftersom filen inte kommer från Google Play. Det är normalt för appar från en webbplats.",
+  "apkStep1": "Om webbläsaren frågar trycker du på ”Ladda ned ändå”.",
+  "apkGroupInstall": "När du installerar",
+  "apkStep2": "Om installationen blockeras: ”Inställningar” → aktivera ”Tillåt från den här källan” → tillbaka.",
+  "apkStep3": "Om Play Protect varnar dig: ”Mer information” → ”Installera ändå”.",
+  "apkNote": "Skärmarna skiljer sig lite mellan telefoner. Samsung: om inget händer stänger du av Auto Blocker i säkerhetsinställningarna. Xiaomi kan be dig vänta några sekunder.",
+  "apkMockHarm": "Filen kan vara skadlig",
+  "apkMockDownload": "Ladda ned ändå",
+  "apkMockAllow": "Tillåt från den här källan",
+  "apkMockPpTitle": "Blockerades av Play Protect",
+  "apkMockDetails": "Mer information",
+  "apkMockOk": "OK",
+  "apkMockInstallAnyway": "Installera ändå"
 }

@@ -123,5 +123,18 @@
   "dlMockRun": "Hardloop in elk geval",
   "dlMockDontRun": "Moenie hardloop nie",
   "dlOk": "Reg so",
-  "dlSheetTitle": "Aflaai het begin"
+  "dlSheetTitle": "Aflaai het begin",
+  "apkLead": "Android kan jou waarsku omdat die lêer nie van Google Play af kom nie. Dis normaal vir programme van ’n webwerf af.",
+  "apkStep1": "As die blaaier vra, tik “Laai in elk geval af”.",
+  "apkGroupInstall": "Wanneer jy installeer",
+  "apkStep2": "As installering geblokkeer word: “Instellings” → skakel “Laat toe van hierdie bron” aan → terug.",
+  "apkStep3": "As Play Protect jou waarsku: “Meer besonderhede” → “Installeer in elk geval”.",
+  "apkNote": "Skerms verskil effens tussen fone. Samsung: as niks gebeur nie, skakel Auto Blocker in die sekuriteitinstellings af. Xiaomi kan vra dat jy ’n paar sekondes wag.",
+  "apkMockHarm": "Hierdie lêer kan skadelik wees",
+  "apkMockDownload": "Laai in elk geval af",
+  "apkMockAllow": "Laat toe van hierdie bron",
+  "apkMockPpTitle": "Deur Play Protect geblokkeer",
+  "apkMockDetails": "Meer besonderhede",
+  "apkMockOk": "OK",
+  "apkMockInstallAnyway": "Installeer in elk geval"
 }

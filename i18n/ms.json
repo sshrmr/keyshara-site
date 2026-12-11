@@ -124,5 +124,18 @@
   "dlMockRun": "Jalankan juga",
   "dlMockDontRun": "Jangan jalankan",
   "dlOk": "Faham",
-  "dlSheetTitle": "Muat turun bermula"
+  "dlSheetTitle": "Muat turun bermula",
+  "apkLead": "Android mungkin memberi amaran kerana fail ini bukan daripada Google Play. Ini biasa bagi apl daripada laman web.",
+  "apkStep1": "Jika penyemak imbas bertanya, ketik “Muat turun juga”.",
+  "apkGroupInstall": "Semasa memasang",
+  "apkStep2": "Jika pemasangan disekat: “Tetapan” → hidupkan “Benarkan daripada sumber ini” → kembali.",
+  "apkStep3": "Jika Play Protect memberi amaran: “Butiran lanjut” → “Pasang juga”.",
+  "apkNote": "Skrin berbeza sedikit antara telefon. Samsung: jika tiada apa-apa berlaku, matikan Auto Blocker dalam tetapan keselamatan. Xiaomi mungkin meminta anda menunggu beberapa saat.",
+  "apkMockHarm": "Fail ini mungkin berbahaya",
+  "apkMockDownload": "Muat turun juga",
+  "apkMockAllow": "Benarkan daripada sumber ini",
+  "apkMockPpTitle": "Disekat oleh Play Protect",
+  "apkMockDetails": "Butiran lanjut",
+  "apkMockOk": "OK",
+  "apkMockInstallAnyway": "Pasang juga"
 }

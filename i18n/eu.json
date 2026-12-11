@@ -117,5 +117,18 @@
   "dlMockRun": "Exekutatu hala ere",
   "dlMockDontRun": "Ez exekutatu",
   "dlOk": "Ulertuta",
-  "dlSheetTitle": "Deskarga hasi da"
+  "dlSheetTitle": "Deskarga hasi da",
+  "apkLead": "Baliteke Android-ek abisua ematea, fitxategia ez delako Google Play-tik datorrena. Normala da webgune batetik deskargatutako aplikazioetan.",
+  "apkStep1": "Arakatzaileak galdetzen badu, sakatu «Deskargatu hala ere».",
+  "apkGroupInstall": "Instalatzean",
+  "apkStep2": "Instalazioa blokeatuta badago: «Ezarpenak» → aktibatu «Eman iturburu honetako baimena» → atzera.",
+  "apkStep3": "Play Protect-ek abisua ematen badu: «Xehetasun gehiago» → «Instalatu hala ere».",
+  "apkNote": "Pantailak apur bat desberdinak dira telefonoaren arabera. Samsung: ez bada ezer gertatzen, desaktibatu Auto Blocker segurtasun-ezarpenetan. Baliteke Xiaomi-k segundo batzuk itxaroteko eskatzea.",
+  "apkMockHarm": "Baliteke fitxategi hau kaltegarria izatea",
+  "apkMockDownload": "Deskargatu hala ere",
+  "apkMockAllow": "Eman iturburu honetako baimena",
+  "apkMockPpTitle": "Play Protect-ek blokeatu du",
+  "apkMockDetails": "Xehetasun gehiago",
+  "apkMockOk": "Ados",
+  "apkMockInstallAnyway": "Instalatu hala ere"
 }

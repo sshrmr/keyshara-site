@@ -118,5 +118,18 @@
   "dlMockRun": "Run anyway",
   "dlMockDontRun": "Don’t run",
   "dlOk": "Sige",
-  "dlSheetTitle": "Nagsimula na ang pag-download"
+  "dlSheetTitle": "Nagsimula na ang pag-download",
+  "apkLead": "Maaaring magbabala ang Android dahil hindi galing sa Google Play ang file. Normal ito para sa mga app mula sa website.",
+  "apkStep1": "Kung magtanong ang browser, i-tap ang “I-download pa rin”.",
+  "apkGroupInstall": "Kapag nag-i-install",
+  "apkStep2": "Kung naka-block ang pag-install: “Mga Setting” → i-on ang “Payagan mula sa source na ito” → bumalik.",
+  "apkStep3": "Kung magbabala ang Play Protect: “Higit pang detalye” → “I-install pa rin”.",
+  "apkNote": "Medyo magkakaiba ang mga screen sa bawat telepono. Samsung: kung walang nangyayari, i-off ang Auto Blocker sa mga setting ng seguridad. Maaaring hilingin ng Xiaomi na maghintay ka nang ilang segundo.",
+  "apkMockHarm": "Posibleng mapanganib ang file na ito",
+  "apkMockDownload": "I-download pa rin",
+  "apkMockAllow": "Payagan mula sa source na ito",
+  "apkMockPpTitle": "Na-block ng Play Protect",
+  "apkMockDetails": "Higit pang detalye",
+  "apkMockOk": "OK",
+  "apkMockInstallAnyway": "I-install pa rin"
 }

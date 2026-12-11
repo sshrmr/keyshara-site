@@ -119,5 +119,18 @@
   "dlMockRun": "Lanse l kanmenm",
   "dlMockDontRun": "Pa lanse l",
   "dlOk": "Mwen konprann",
-  "dlSheetTitle": "Telechajman an kòmanse"
+  "dlSheetTitle": "Telechajman an kòmanse",
+  "apkLead": "Android ka avèti w paske fichye a pa soti nan Google Play. Sa nòmal pou aplikasyon ki soti sou yon sit entènèt.",
+  "apkStep1": "Si navigatè a mande, tape “Telechaje l kanmenm”.",
+  "apkGroupInstall": "Lè w ap enstale",
+  "apkStep2": "Si enstalasyon an bloke: “Paramèt” → aktive “Pèmèt depi sous sa a” → retounen.",
+  "apkStep3": "Si Play Protect avèti w: “Plis detay” → “Enstale l kanmenm”.",
+  "apkNote": "Ekran yo diferan yon ti kras selon telefòn nan. Samsung: si anyen pa rive, dezaktive Auto Blocker nan paramèt sekirite yo. Xiaomi ka mande w tann kèk segonn.",
+  "apkMockHarm": "Fichye sa a ka danjere",
+  "apkMockDownload": "Telechaje l kanmenm",
+  "apkMockAllow": "Pèmèt depi sous sa a",
+  "apkMockPpTitle": "Play Protect bloke l",
+  "apkMockDetails": "Plis detay",
+  "apkMockOk": "OK",
+  "apkMockInstallAnyway": "Enstale l kanmenm"
 }

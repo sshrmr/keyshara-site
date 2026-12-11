@@ -119,5 +119,18 @@
   "dlMockRun": "Endesha hata hivyo",
   "dlMockDontRun": "Usiendeshe",
   "dlOk": "Nimeelewa",
-  "dlSheetTitle": "Upakuaji umeanza"
+  "dlSheetTitle": "Upakuaji umeanza",
+  "apkLead": "Android inaweza kukuonya kwa sababu faili halitoki Google Play. Hii ni kawaida kwa programu kutoka kwenye tovuti.",
+  "apkStep1": "Kivinjari kikiuliza, gusa “Pakua tu”.",
+  "apkGroupInstall": "Unaposakinisha",
+  "apkStep2": "Usakinishaji ukizuiwa: “Mipangilio” → washa “Ruhusu kutoka chanzo hiki” → rudi nyuma.",
+  "apkStep3": "Play Protect ikikuonya: “Maelezo zaidi” → “Sakinisha tu”.",
+  "apkNote": "Skrini hutofautiana kidogo kati ya simu. Samsung: ikiwa hakuna kinachotokea, zima Auto Blocker katika mipangilio ya usalama. Xiaomi inaweza kukuomba usubiri sekunde chache.",
+  "apkMockHarm": "Huenda faili hili likadhuru",
+  "apkMockDownload": "Pakua tu",
+  "apkMockAllow": "Ruhusu kutoka chanzo hiki",
+  "apkMockPpTitle": "Imezuiwa na Play Protect",
+  "apkMockDetails": "Maelezo zaidi",
+  "apkMockOk": "Sawa",
+  "apkMockInstallAnyway": "Sakinisha tu"
 }

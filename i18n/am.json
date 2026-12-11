@@ -118,5 +118,18 @@
   "dlMockRun": "ለማንኛውም አሂድ",
   "dlMockDontRun": "አታሂድ",
   "dlOk": "ገባኝ",
-  "dlSheetTitle": "ማውረዱ ተጀምሯል"
+  "dlSheetTitle": "ማውረዱ ተጀምሯል",
+  "apkLead": "ፋይሉ ከGoogle Play ስላልሆነ Android ሊያስጠነቅቅዎት ይችላል። ከድር ጣቢያ ለሚወርዱ መተግበሪያዎች ይህ የተለመደ ነው።",
+  "apkStep1": "አሳሹ ከጠየቀ «ለማንኛውም አውርድ» የሚለውን ይንኩ።",
+  "apkGroupInstall": "ሲጭኑ",
+  "apkStep2": "መጫን ከታገደ፦ «ቅንብሮች» → «ከዚህ ምንጭ ፍቀድ» የሚለውን ያብሩ → ይመለሱ።",
+  "apkStep3": "Play Protect ካስጠነቀቀ፦ «ተጨማሪ ዝርዝሮች» → «ለማንኛውም ጫን»።",
+  "apkNote": "ማያ ገጾች በስልኮች መካከል ትንሽ ይለያያሉ። Samsung፦ ምንም ካልተከሰተ በደህንነት ቅንብሮች ውስጥ Auto Blockerን ያጥፉ። Xiaomi ጥቂት ሰከንዶች እንዲጠብቁ ሊጠይቅ ይችላል።",
+  "apkMockHarm": "ይህ ፋይል ጎጂ ሊሆን ይችላል",
+  "apkMockDownload": "ለማንኛውም አውርድ",
+  "apkMockAllow": "ከዚህ ምንጭ ፍቀድ",
+  "apkMockPpTitle": "በPlay Protect ታግዷል",
+  "apkMockDetails": "ተጨማሪ ዝርዝሮች",
+  "apkMockOk": "እሺ",
+  "apkMockInstallAnyway": "ለማንኛውም ጫን"
 }

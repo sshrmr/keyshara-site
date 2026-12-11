@@ -132,5 +132,18 @@
   "dlMockRun": "Spustiť aj tak",
   "dlMockDontRun": "Nespustiť",
   "dlOk": "Rozumiem",
-  "dlSheetTitle": "Sťahovanie sa začalo"
+  "dlSheetTitle": "Sťahovanie sa začalo",
+  "apkLead": "Android vás môže upozorniť, pretože súbor nie je z Google Play. Pri aplikáciách z webu je to normálne.",
+  "apkStep1": "Ak sa prehliadač opýta, klepnite na „Napriek tomu stiahnuť“.",
+  "apkGroupInstall": "Pri inštalácii",
+  "apkStep2": "Ak je inštalácia zablokovaná: „Nastavenia“ → zapnite „Povoliť z tohto zdroja“ → späť.",
+  "apkStep3": "Ak vás Play Protect upozorní: „Ďalšie podrobnosti“ → „Napriek tomu inštalovať“.",
+  "apkNote": "Obrazovky sa medzi telefónmi trochu líšia. Samsung: ak sa nič nedeje, vypnite v nastaveniach zabezpečenia Auto Blocker. Xiaomi vás môže požiadať, aby ste niekoľko sekúnd počkali.",
+  "apkMockHarm": "Tento súbor môže byť škodlivý",
+  "apkMockDownload": "Napriek tomu stiahnuť",
+  "apkMockAllow": "Povoliť z tohto zdroja",
+  "apkMockPpTitle": "Zablokované službou Play Protect",
+  "apkMockDetails": "Ďalšie podrobnosti",
+  "apkMockOk": "OK",
+  "apkMockInstallAnyway": "Napriek tomu inštalovať"
 }

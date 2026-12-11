@@ -130,5 +130,18 @@
   "dlMockRun": "Trotzdem ausführen",
   "dlMockDontRun": "Nicht ausführen",
   "dlOk": "Verstanden",
-  "dlSheetTitle": "Download gestartet"
+  "dlSheetTitle": "Download gestartet",
+  "apkLead": "Android warnt Sie eventuell, weil die Datei nicht aus Google Play stammt. Bei Apps von einer Website ist das normal.",
+  "apkStep1": "Wenn der Browser fragt, tippen Sie auf „Trotzdem herunterladen“.",
+  "apkGroupInstall": "Bei der Installation",
+  "apkStep2": "Wenn die Installation blockiert ist: „Einstellungen“ → „Dieser Quelle vertrauen“ aktivieren → zurück.",
+  "apkStep3": "Wenn Play Protect warnt: „Weitere Details“ → „Trotzdem installieren“.",
+  "apkNote": "Die Bildschirme sehen je nach Handy etwas anders aus. Samsung: Wenn nichts passiert, schalten Sie Auto Blocker in den Sicherheitseinstellungen aus. Xiaomi bittet Sie eventuell, ein paar Sekunden zu warten.",
+  "apkMockHarm": "Diese Datei kann schädlich sein",
+  "apkMockDownload": "Trotzdem herunterladen",
+  "apkMockAllow": "Dieser Quelle vertrauen",
+  "apkMockPpTitle": "Von Play Protect blockiert",
+  "apkMockDetails": "Weitere Details",
+  "apkMockOk": "OK",
+  "apkMockInstallAnyway": "Trotzdem installieren"
 }

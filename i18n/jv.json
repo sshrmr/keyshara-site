@@ -113,5 +113,18 @@
   "dlMockRun": "Tetep jalanaké",
   "dlMockDontRun": "Aja dijalanaké",
   "dlOk": "Ngerti",
-  "dlSheetTitle": "Unduhan wis diwiwiti"
+  "dlSheetTitle": "Unduhan wis diwiwiti",
+  "apkLead": "Android bisa wae ngelingake amarga file iki ora saka Google Play. Iki lumrah kanggo aplikasi saka situs web.",
+  "apkStep1": "Yèn browser takon, tutul “Tetep download”.",
+  "apkGroupInstall": "Nalika nginstal",
+  "apkStep2": "Yèn nginstal diblokir: “Setélan” → urupna “Idinaké saka sumber iki” → bali.",
+  "apkStep3": "Yèn Play Protect ngelingake: “Rincian liyané” → “Tetep instal”.",
+  "apkNote": "Tampilan layar rada béda ing saben HP. Samsung: yèn ora ana apa-apa, patènana Auto Blocker ing setelan keamanan. Xiaomi bisa njaluk sampéyan ngenteni sawetara detik.",
+  "apkMockHarm": "File iki bisa mbebayani",
+  "apkMockDownload": "Tetep download",
+  "apkMockAllow": "Idinaké saka sumber iki",
+  "apkMockPpTitle": "Diblokir Play Protect",
+  "apkMockDetails": "Rincian liyané",
+  "apkMockOk": "OK",
+  "apkMockInstallAnyway": "Tetep instal"
 }

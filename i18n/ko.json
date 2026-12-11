@@ -123,5 +123,18 @@
   "dlMockRun": "실행",
   "dlMockDontRun": "실행 안 함",
   "dlOk": "확인",
-  "dlSheetTitle": "다운로드가 시작되었습니다"
+  "dlSheetTitle": "다운로드가 시작되었습니다",
+  "apkLead": "파일이 Google Play에서 받은 것이 아니므로 Android에서 경고할 수 있습니다. 웹사이트에서 받은 앱이라면 정상입니다.",
+  "apkStep1": "브라우저에서 물어보면 “무시하고 다운로드” 버튼을 탭하세요.",
+  "apkGroupInstall": "설치할 때",
+  "apkStep2": "설치가 차단되면: “설정” → “이 출처 허용” 사용 설정 → 뒤로",
+  "apkStep3": "Play Protect에서 경고하면: “세부정보 더보기” → “무시하고 설치”",
+  "apkNote": "화면은 휴대전화마다 조금씩 다릅니다. Samsung: 아무 반응이 없으면 보안 설정에서 “자동 차단”을 끄세요. Xiaomi에서는 몇 초 기다리라고 할 수 있습니다.",
+  "apkMockHarm": "이 파일은 유해할 수 있습니다",
+  "apkMockDownload": "무시하고 다운로드",
+  "apkMockAllow": "이 출처 허용",
+  "apkMockPpTitle": "Play Protect에서 차단함",
+  "apkMockDetails": "세부정보 더보기",
+  "apkMockOk": "확인",
+  "apkMockInstallAnyway": "무시하고 설치"
 }

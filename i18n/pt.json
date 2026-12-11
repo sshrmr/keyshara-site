@@ -131,5 +131,18 @@
   "dlMockRun": "Executar assim mesmo",
   "dlMockDontRun": "Não executar",
   "dlOk": "Entendi",
-  "dlSheetTitle": "O download começou"
+  "dlSheetTitle": "O download começou",
+  "apkLead": "O Android pode avisar porque o arquivo não é do Google Play. Isso é normal para apps baixados de um site.",
+  "apkStep1": "Se o navegador perguntar, toque em “Fazer o download mesmo assim”.",
+  "apkGroupInstall": "Ao instalar",
+  "apkStep2": "Se a instalação estiver bloqueada: “Configurações” → ative “Permitir desta fonte” → voltar.",
+  "apkStep3": "Se o Play Protect avisar: “Mais detalhes” → “Instalar mesmo assim”.",
+  "apkNote": "As telas variam um pouco de um celular para outro. Samsung: se nada acontecer, desative o “Bloqueador automático” nas configurações de segurança. A Xiaomi pode pedir que você aguarde alguns segundos.",
+  "apkMockHarm": "Este arquivo pode ser perigoso",
+  "apkMockDownload": "Fazer o download mesmo assim",
+  "apkMockAllow": "Permitir desta fonte",
+  "apkMockPpTitle": "Bloqueado pelo Play Protect",
+  "apkMockDetails": "Mais detalhes",
+  "apkMockOk": "OK",
+  "apkMockInstallAnyway": "Instalar mesmo assim"
 }
