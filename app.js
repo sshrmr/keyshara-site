@@ -27,7 +27,11 @@ const STORES = [
 const DIRECT = [
   { icon: 'i-android', top: null, name: 'Android', sub: '.apk', url: FILES + 'Keyshara.apk', hint: 'apkModal' },
   // hint — какое окно-подсказку показать после нажатия: предупреждения Android (#apkModal) или Windows (#dlModal).
-  { icon: 'i-windows', top: null, name: 'Windows', sub: '.exe', url: FILES + 'Keyshara-Setup.exe', hint: 'dlModal' },
+  // Windows — меню из двух вариантов: Microsoft Store или установщик с сайта.
+  { icon: 'i-windows', top: null, name: 'Windows', menu: [
+    { icon: 'i-store', key: 'winStore', url: 'https://apps.microsoft.com/detail/9NTXQT4LBZKJ', blank: true },
+    { icon: 'i-download', key: 'winExe', url: FILES + 'Keyshara-Setup.exe', hint: 'dlModal' },
+  ] },
 ];
 
 let T = {};
@@ -56,7 +60,42 @@ async function load(code) {
   render();
 }
 
+// Кнопка с выпадающим меню (Windows): под ней — список вариантов.
+function menuButton(b) {
+  const wrap = document.createElement('div');
+  wrap.className = 'store-wrap';
+  const btn = document.createElement('button');
+  btn.type = 'button';
+  btn.className = 'store';
+  btn.setAttribute('aria-haspopup', 'true');
+  btn.setAttribute('aria-expanded', 'false');
+  btn.innerHTML = `<svg><use href="#${b.icon}"/></svg><span><b></b></span><svg class="chev"><use href="#i-chev"/></svg>`;
+  btn.querySelector('b').textContent = b.name;
+  const menu = document.createElement('div');
+  menu.className = 'store-menu';
+  menu.hidden = true;
+  const show = (open) => { menu.hidden = !open; btn.setAttribute('aria-expanded', String(open)); wrap.classList.toggle('open', open); };
+  for (const m of b.menu) {
+    const a = document.createElement('a');
+    a.href = m.url;
+    if (m.blank) { a.target = '_blank'; a.rel = 'noopener'; }
+    a.innerHTML = `<svg><use href="#${m.icon}"/></svg><span></span>`;
+    a.querySelector('span').textContent = T[m.key];
+    a.addEventListener('click', () => {
+      show(false);
+      if (m.hint) setTimeout(() => { $('#' + m.hint).hidden = false; }, 400);
+    });
+    menu.append(a);
+  }
+  btn.addEventListener('click', (e) => { e.stopPropagation(); show(menu.hidden); });
+  document.addEventListener('click', (e) => { if (!wrap.contains(e.target)) show(false); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') show(false); });
+  wrap.append(btn, menu);
+  return wrap;
+}
+
 function storeButton(b) {
+  if (b.menu) return menuButton(b);
   const a = document.createElement(b.url ? 'a' : b.open ? 'button' : 'div');
   a.className = 'store' + (b.url || b.open ? '' : ' soon');
   if (b.open) { a.type = 'button'; a.addEventListener('click', () => { $('#' + b.open).hidden = false; }); }

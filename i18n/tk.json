@@ -162,5 +162,7 @@
   "iosNote": "7 günden soň programma açylmaýar: ony şol bir usulda täzeden gurnaň, tekstleriňiz saklanýar. Apple ID paroly diňe Sideloadly-de girizilýär.",
   "iosMockDevMode": "Işläp düzüji tertibi",
   "iosMockTrustQ": "Bu işläp düzüjä ynanmalymy?",
-  "iosMockTrust": "Ynan"
+  "iosMockTrust": "Ynan",
+  "winStore": "Microsoft Store-dan guruň",
+  "winExe": "Gurnaýjyny saýtdan ýükläň"
 }

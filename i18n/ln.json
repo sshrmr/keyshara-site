@@ -157,5 +157,7 @@
   "iosNote": "Nsima ya mikolo 7 apli ekofungwama lisusu te: tya yango lisusu ndenge moko, makomi na yo ekotikala. Mot de passe ya Apple ID ekomamaka kaka na Sideloadly.",
   "iosMockDevMode": "Mode ya Mosali",
   "iosMockTrustQ": "Kotyela mosali oyo motema?",
-  "iosMockTrust": "Kotyela motema"
+  "iosMockTrust": "Kotyela motema",
+  "winStore": "Kotia uta na Microsoft Store",
+  "winExe": "Kokita programɛ ya kotia uta na site"
 }

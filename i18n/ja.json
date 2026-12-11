@@ -144,5 +144,7 @@
   "iosNote": "7日後にアプリが開かなくなります。同じ方法でもう一度インストールしてください。テキストは残ります。Apple IDのパスワードを入力するのはSideloadlyだけです。",
   "iosMockDevMode": "デベロッパモード",
   "iosMockTrustQ": "このデベロッパを信頼しますか？",
-  "iosMockTrust": "信頼"
+  "iosMockTrust": "信頼",
+  "winStore": "Microsoft Store からインストール",
+  "winExe": "サイトからインストーラーをダウンロード"
 }

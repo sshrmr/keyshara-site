@@ -165,5 +165,7 @@
   "iosNote": "Pas 7 ditësh aplikacioni nuk hapet më: instalojeni përsëri në të njëjtën mënyrë, tekstet tuaja mbeten. Fjalëkalimi i Apple ID futet vetëm në Sideloadly.",
   "iosMockDevMode": "Modaliteti i zhvilluesit",
   "iosMockTrustQ": "Të besohet ky zhvillues?",
-  "iosMockTrust": "Beso"
+  "iosMockTrust": "Beso",
+  "winStore": "Instalo nga Microsoft Store",
+  "winExe": "Shkarko instaluesin nga faqja"
 }

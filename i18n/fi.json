@@ -164,5 +164,7 @@
   "iosNote": "7 päivän kuluttua appi lakkaa avautumasta: asenna se uudelleen samalla tavalla, tekstisi säilyvät. Apple ID:n salasana syötetään vain Sideloadlyyn.",
   "iosMockDevMode": "Kehittäjätila",
   "iosMockTrustQ": "Luotetaanko tähän kehittäjään?",
-  "iosMockTrust": "Luota"
+  "iosMockTrust": "Luota",
+  "winStore": "Asenna Microsoft Storesta",
+  "winExe": "Lataa asennusohjelma sivustolta"
 }

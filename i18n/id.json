@@ -155,5 +155,7 @@
   "iosNote": "Setelah 7 hari app tidak bisa dibuka lagi: instal ulang dengan cara yang sama, teks Anda tetap tersimpan. Kata sandi Apple ID hanya dimasukkan di Sideloadly.",
   "iosMockDevMode": "Mode Pengembang",
   "iosMockTrustQ": "Percayai pengembang ini?",
-  "iosMockTrust": "Percayai"
+  "iosMockTrust": "Percayai",
+  "winStore": "Instal dari Microsoft Store",
+  "winExe": "Unduh penginstal dari situs web"
 }

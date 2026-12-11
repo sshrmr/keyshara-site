@@ -170,5 +170,7 @@
   "iosNote": "Na 7 dagen opent de app niet meer: installeer hem op dezelfde manier opnieuw, je teksten blijven bewaard. Het wachtwoord van je Apple ID vul je alleen in Sideloadly in.",
   "iosMockDevMode": "Ontwikkelaarsmodus",
   "iosMockTrustQ": "Deze ontwikkelaar vertrouwen?",
-  "iosMockTrust": "Vertrouw"
+  "iosMockTrust": "Vertrouw",
+  "winStore": "Installeren via Microsoft Store",
+  "winExe": "Installatieprogramma downloaden van de website"
 }

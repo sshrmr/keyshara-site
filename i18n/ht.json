@@ -161,5 +161,7 @@
   "iosNote": "Apre 7 jou aplikasyon an p ap louvri ankò: enstale l ankò menm jan an, tèks ou yo rete. Ou antre modpas Apple ID ou sèlman nan Sideloadly.",
   "iosMockDevMode": "Mòd Devlopè",
   "iosMockTrustQ": "Fè devlopè sa a konfyans?",
-  "iosMockTrust": "Fè konfyans"
+  "iosMockTrust": "Fè konfyans",
+  "winStore": "Enstale nan Microsoft Store",
+  "winExe": "Telechaje enstalatè a sou sit la"
 }

@@ -168,5 +168,7 @@
   "iosNote": "Al cap de 7 dies l’app deixa d’obrir-se: torna-la a instal·lar de la mateixa manera, els teus textos es conserven. La contrasenya de l’Apple ID només s’introdueix a Sideloadly.",
   "iosMockDevMode": "Mode de desenvolupador",
   "iosMockTrustQ": "Vols confiar en aquest desenvolupador?",
-  "iosMockTrust": "Confiar"
+  "iosMockTrust": "Confiar",
+  "winStore": "Instal·la des de Microsoft Store",
+  "winExe": "Baixa l'instal·lador del web"
 }

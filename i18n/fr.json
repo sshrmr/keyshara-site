@@ -174,5 +174,7 @@
   "iosNote": "Au bout de 7 jours, l’app ne s’ouvre plus : réinstallez-la de la même façon, vos textes sont conservés. Le mot de passe de l’Apple ID n’est saisi que dans Sideloadly.",
   "iosMockDevMode": "Mode développeur",
   "iosMockTrustQ": "Faire confiance à ce développeur ?",
-  "iosMockTrust": "Faire confiance"
+  "iosMockTrust": "Faire confiance",
+  "winStore": "Installer depuis le Microsoft Store",
+  "winExe": "Télécharger le programme d'installation sur le site"
 }

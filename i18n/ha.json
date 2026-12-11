@@ -167,5 +167,7 @@
   "iosNote": "Bayan kwanaki 7 manhajar ba za ta buɗe ba: sake saka ta haka nan, rubutunku za su kasance. Ana shigar da kalmar sirrin Apple ID a Sideloadly kawai.",
   "iosMockDevMode": "Yanayin Mai Haɓakawa",
   "iosMockTrustQ": "Amince da wannan mai haɓakawa?",
-  "iosMockTrust": "Amince"
+  "iosMockTrust": "Amince",
+  "winStore": "Shigar daga Microsoft Store",
+  "winExe": "Sauke mai shigarwa daga shafin yanar gizo"
 }

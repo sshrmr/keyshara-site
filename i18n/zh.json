@@ -144,5 +144,7 @@
   "iosNote": "7 天后 App 将无法打开：按同样的方法重新安装即可，你的文本会保留。Apple ID 密码只在 Sideloadly 中输入。",
   "iosMockDevMode": "开发者模式",
   "iosMockTrustQ": "要信任此开发者吗？",
-  "iosMockTrust": "信任"
+  "iosMockTrust": "信任",
+  "winStore": "从 Microsoft Store 安装",
+  "winExe": "从网站下载安装程序"
 }

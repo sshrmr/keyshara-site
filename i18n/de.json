@@ -172,5 +172,7 @@
   "iosNote": "Nach 7 Tagen lässt sich die App nicht mehr öffnen: Installieren Sie sie einfach auf dieselbe Weise erneut, Ihre Texte bleiben erhalten. Ihr Apple-ID-Passwort geben Sie nur in Sideloadly ein.",
   "iosMockDevMode": "Entwicklermodus",
   "iosMockTrustQ": "Diesem Entwickler vertrauen?",
-  "iosMockTrust": "Vertrauen"
+  "iosMockTrust": "Vertrauen",
+  "winStore": "Aus dem Microsoft Store installieren",
+  "winExe": "Installer von der Website herunterladen"
 }

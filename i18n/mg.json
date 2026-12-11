@@ -165,5 +165,7 @@
   "iosNote": "Aorian’ny 7 andro dia tsy misokatra intsony ny app: apetraho indray amin’ny fomba mitovy, tsy ho very ny lahatsoratrao. Ao amin’ny Sideloadly ihany no ampidirana ny tenimiafin’ny Apple ID.",
   "iosMockDevMode": "Fomba Mpamorona",
   "iosMockTrustQ": "Hatoky ity mpamorona ity?",
-  "iosMockTrust": "Hatoky"
+  "iosMockTrust": "Hatoky",
+  "winStore": "Apetraho avy amin'ny Microsoft Store",
+  "winExe": "Ampidino avy amin'ny tranonkala ny mpametraka"
 }

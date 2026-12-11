@@ -155,5 +155,7 @@
   "iosNote": "Sawise 7 dina aplikasi ora bisa dibukak maneh: pasang maneh kanthi cara sing padha, teks sampeyan tetep ana. Sandhi Apple ID mung dilebokake ing Sideloadly.",
   "iosMockDevMode": "Mode Pangembang",
   "iosMockTrustQ": "Percaya pangembang iki?",
-  "iosMockTrust": "Percaya"
+  "iosMockTrust": "Percaya",
+  "winStore": "Instal saka Microsoft Store",
+  "winExe": "Undhuh installer saka situs web"
 }

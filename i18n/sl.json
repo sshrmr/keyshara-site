@@ -170,5 +170,7 @@
   "iosNote": "Po 7 dneh se aplikacija ne odpre več: znova jo namestite na enak način, vaša besedila ostanejo. Geslo za Apple ID vnesete samo v Sideloadly.",
   "iosMockDevMode": "Način za razvijalce",
   "iosMockTrustQ": "Ali zaupate temu razvijalcu?",
-  "iosMockTrust": "Zaupaj"
+  "iosMockTrust": "Zaupaj",
+  "winStore": "Namesti iz trgovine Microsoft Store",
+  "winExe": "Prenesi namestitveni program s spletnega mesta"
 }

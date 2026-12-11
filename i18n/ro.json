@@ -169,5 +169,7 @@
   "iosNote": "După 7 zile aplicația nu se mai deschide: instalați-o din nou la fel, textele dvs. rămân. Parola Apple ID se introduce doar în Sideloadly.",
   "iosMockDevMode": "Mod dezvoltator",
   "iosMockTrustQ": "Aveți încredere în acest dezvoltator?",
-  "iosMockTrust": "Am încredere"
+  "iosMockTrust": "Am încredere",
+  "winStore": "Instalează din Microsoft Store",
+  "winExe": "Descarcă programul de instalare de pe site"
 }

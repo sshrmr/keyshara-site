@@ -162,5 +162,7 @@
   "iosNote": "7 gün sonra uygulama açılmaz: aynı şekilde yeniden yükleyin, metinleriniz kalır. Apple ID parolanız yalnızca Sideloadly’ye girilir.",
   "iosMockDevMode": "Geliştirici Modu",
   "iosMockTrustQ": "Bu geliştiriciye güvenilsin mi?",
-  "iosMockTrust": "Güven"
+  "iosMockTrust": "Güven",
+  "winStore": "Microsoft Store'dan yükle",
+  "winExe": "Yükleyiciyi web sitesinden indir"
 }

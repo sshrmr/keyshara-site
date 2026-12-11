@@ -171,5 +171,7 @@
   "iosNote": "Po 7 dniach aplikacja przestaje się otwierać: zainstaluj ją ponownie w ten sam sposób, Twoje teksty zostaną. Hasło do Apple ID wpisujesz tylko w Sideloadly.",
   "iosMockDevMode": "Tryb dewelopera",
   "iosMockTrustQ": "Zaufać temu deweloperowi?",
-  "iosMockTrust": "Zaufaj"
+  "iosMockTrust": "Zaufaj",
+  "winStore": "Zainstaluj z Microsoft Store",
+  "winExe": "Pobierz instalator ze strony"
 }

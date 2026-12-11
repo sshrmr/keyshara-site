@@ -165,5 +165,7 @@
   "iosNote": "Po 7 dienų programa nebeatsidaro: įdiekite ją iš naujo tuo pačiu būdu, jūsų tekstai išliks. Apple ID slaptažodis įvedamas tik Sideloadly.",
   "iosMockDevMode": "Kūrėjo režimas",
   "iosMockTrustQ": "Pasitikėti šiuo kūrėju?",
-  "iosMockTrust": "Pasitikėti"
+  "iosMockTrust": "Pasitikėti",
+  "winStore": "Įdiegti iš Microsoft Store",
+  "winExe": "Atsisiųsti diegimo programą iš svetainės"
 }

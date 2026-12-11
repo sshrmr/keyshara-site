@@ -163,5 +163,7 @@
   "iosNote": "Lẹ́yìn ọjọ́ 7 áàpù kò ní ṣí mọ́: tún fi í sórí lọ́nà kan náà, àwọn ọ̀rọ̀ rẹ yóò wà. Inú Sideloadly nìkan ni a ti ń tẹ ọ̀rọ̀ aṣínà Apple ID.",
   "iosMockDevMode": "Ipò Olùgbéejáde",
   "iosMockTrustQ": "Gbẹ́kẹ̀lé olùgbéejáde yìí?",
-  "iosMockTrust": "Gbẹ́kẹ̀lé"
+  "iosMockTrust": "Gbẹ́kẹ̀lé",
+  "winStore": "Fi sori ẹrọ láti Microsoft Store",
+  "winExe": "Ṣe ìgbàsílẹ̀ ohun èlò ìfisori láti ojú òpó wẹ́ẹ̀bù"
 }

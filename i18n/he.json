@@ -168,5 +168,7 @@
   "iosNote": "אחרי 7 ימים האפליקציה מפסיקה להיפתח: התקינו אותה שוב באותה דרך, הטקסטים נשמרים. הסיסמה של ה‑Apple ID מוזנת רק ב‑Sideloadly.",
   "iosMockDevMode": "מצב מפתח",
   "iosMockTrustQ": "לסמוך על מפתח זה?",
-  "iosMockTrust": "סמוך"
+  "iosMockTrust": "סמוך",
+  "winStore": "התקנה מ-Microsoft Store",
+  "winExe": "הורדת תוכנת ההתקנה מהאתר"
 }

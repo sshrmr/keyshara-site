@@ -169,5 +169,7 @@
   "iosNote": "Ar ôl 7 diwrnod mae’r ap yn peidio ag agor: gosodwch ef eto yn yr un ffordd, mae eich testunau’n aros. Dim ond yn Sideloadly y rhoddir cyfrinair eich Apple ID.",
   "iosMockDevMode": "Modd Datblygwr",
   "iosMockTrustQ": "Ymddiried yn y datblygwr hwn?",
-  "iosMockTrust": "Ymddiried"
+  "iosMockTrust": "Ymddiried",
+  "winStore": "Gosod o Microsoft Store",
+  "winExe": "Lawrlwytho'r gosodwr o'r wefan"
 }

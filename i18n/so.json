@@ -165,5 +165,7 @@
   "iosNote": "7 maalmood kadib app-ku ma furmo: mar kale u rakib si isku mid ah, qoraalladaadu way sii jirayaan. Furaha sirta ah ee Apple ID waxaa lagu geliyaa Sideloadly oo keliya.",
   "iosMockDevMode": "Habka Horumariyaha",
   "iosMockTrustQ": "Ku kalsoonow horumariyahan?",
-  "iosMockTrust": "Ku kalsoonow"
+  "iosMockTrust": "Ku kalsoonow",
+  "winStore": "Ka rakib Microsoft Store",
+  "winExe": "Ka soo deji rakibaha bogga internetka"
 }

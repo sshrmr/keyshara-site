@@ -165,5 +165,7 @@
   "iosNote": "Efter 7 dagar slutar appen att öppnas: installera den igen på samma sätt, dina texter finns kvar. Lösenordet till ditt Apple-ID anges bara i Sideloadly.",
   "iosMockDevMode": "Utvecklarläge",
   "iosMockTrustQ": "Lita på den här utvecklaren?",
-  "iosMockTrust": "Lita på"
+  "iosMockTrust": "Lita på",
+  "winStore": "Installera från Microsoft Store",
+  "winExe": "Ladda ner installationsprogrammet från webbplatsen"
 }

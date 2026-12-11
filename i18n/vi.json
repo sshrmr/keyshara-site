@@ -171,5 +171,7 @@
   "iosNote": "Sau 7 ngày ứng dụng không mở được nữa: hãy cài lại theo cách tương tự, văn bản của bạn vẫn còn. Mật khẩu Apple ID chỉ được nhập trong Sideloadly.",
   "iosMockDevMode": "Chế độ nhà phát triển",
   "iosMockTrustQ": "Tin cậy nhà phát triển này?",
-  "iosMockTrust": "Tin cậy"
+  "iosMockTrust": "Tin cậy",
+  "winStore": "Cài đặt từ Microsoft Store",
+  "winExe": "Tải trình cài đặt từ trang web"
 }

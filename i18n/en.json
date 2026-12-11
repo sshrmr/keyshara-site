@@ -143,5 +143,7 @@
   "iosNote": "After 7 days the app stops opening: install it again the same way, your texts stay. Your Apple ID password is entered only in Sideloadly.",
   "iosMockDevMode": "Developer Mode",
   "iosMockTrustQ": "Trust this developer?",
-  "iosMockTrust": "Trust"
+  "iosMockTrust": "Trust",
+  "winStore": "Install from Microsoft Store",
+  "winExe": "Download the installer from the website"
 }

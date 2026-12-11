@@ -165,5 +165,7 @@
   "iosNote": "Ná 7 dae maak die program nie meer oop nie: installeer dit weer op dieselfde manier, jou tekste bly. Jou Apple ID-wagwoord word net in Sideloadly ingevoer.",
   "iosMockDevMode": "Ontwikkelaarmodus",
   "iosMockTrustQ": "Vertrou hierdie ontwikkelaar?",
-  "iosMockTrust": "Vertrou"
+  "iosMockTrust": "Vertrou",
+  "winStore": "Installeer uit Microsoft Store",
+  "winExe": "Laai die installeerder van die webwerf af"
 }

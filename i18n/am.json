@@ -160,5 +160,7 @@
   "iosNote": "ከ7 ቀናት በኋላ መተግበሪያው መከፈት ያቆማል፦ በተመሳሳይ መንገድ እንደገና ይጫኑት፣ ጽሑፎችዎ ይቀመጣሉ። የApple ID የይለፍ ቃልዎ የሚገባው በSideloadly ውስጥ ብቻ ነው።",
   "iosMockDevMode": "የገንቢ ሁነታ",
   "iosMockTrustQ": "ይህን ገንቢ ያምናሉ?",
-  "iosMockTrust": "እመን"
+  "iosMockTrust": "እመን",
+  "winStore": "ከ Microsoft Store ይጫኑ",
+  "winExe": "ጫኚውን ከድረ-ገጹ ያውርዱ"
 }

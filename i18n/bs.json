@@ -175,5 +175,7 @@
   "iosNote": "Nakon 7 dana aplikacija se prestaje otvarati: instalirajte je ponovo na isti način, vaši tekstovi ostaju. Lozinka za Apple ID unosi se samo u Sideloadly.",
   "iosMockDevMode": "Način rada za programere",
   "iosMockTrustQ": "Vjerovati ovom programeru?",
-  "iosMockTrust": "Vjeruj"
+  "iosMockTrust": "Vjeruj",
+  "winStore": "Instaliraj iz Microsoft Storea",
+  "winExe": "Preuzmi instalaciju sa stranice"
 }

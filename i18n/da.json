@@ -169,5 +169,7 @@
   "iosNote": "Efter 7 dage kan appen ikke længere åbnes: installer den igen på samme måde, dine tekster bevares. Adgangskoden til dit Apple ID indtastes kun i Sideloadly.",
   "iosMockDevMode": "Udviklertilstand",
   "iosMockTrustQ": "Stol på denne udvikler?",
-  "iosMockTrust": "Stol på"
+  "iosMockTrust": "Stol på",
+  "winStore": "Installér fra Microsoft Store",
+  "winExe": "Download installationsprogrammet fra webstedet"
 }

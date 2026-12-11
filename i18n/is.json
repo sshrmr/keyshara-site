@@ -164,5 +164,7 @@
   "iosNote": "Eftir 7 daga hættir appið að opnast: settu það aftur upp á sama hátt, textarnir þínir haldast. Lykilorð Apple ID er aðeins slegið inn í Sideloadly.",
   "iosMockDevMode": "Forritarahamur",
   "iosMockTrustQ": "Treysta þessum forritara?",
-  "iosMockTrust": "Treysta"
+  "iosMockTrust": "Treysta",
+  "winStore": "Setja upp úr Microsoft Store",
+  "winExe": "Sækja uppsetningarforritið af vefnum"
 }

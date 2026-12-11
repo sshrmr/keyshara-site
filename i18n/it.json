@@ -173,5 +173,7 @@
   "iosNote": "Dopo 7 giorni l’app smette di aprirsi: installala di nuovo allo stesso modo, i tuoi testi restano. La password dell’Apple ID si inserisce solo in Sideloadly.",
   "iosMockDevMode": "Modalità sviluppatore",
   "iosMockTrustQ": "Autorizzare questo sviluppatore?",
-  "iosMockTrust": "Autorizza"
+  "iosMockTrust": "Autorizza",
+  "winStore": "Installa da Microsoft Store",
+  "winExe": "Scarica il programma di installazione dal sito"
 }

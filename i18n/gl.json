@@ -173,5 +173,7 @@
   "iosNote": "Aos 7 días a app deixa de abrirse: instálaa de novo do mesmo xeito, os teus textos consérvanse. O contrasinal do Apple ID só se introduce en Sideloadly.",
   "iosMockDevMode": "Modo de programador",
   "iosMockTrustQ": "Confiar neste programador?",
-  "iosMockTrust": "Confiar"
+  "iosMockTrust": "Confiar",
+  "winStore": "Instalar desde Microsoft Store",
+  "winExe": "Descargar o instalador desde a web"
 }

@@ -165,5 +165,7 @@
   "iosNote": "7일이 지나면 앱이 열리지 않습니다. 같은 방법으로 다시 설치하면 텍스트는 그대로 남아 있습니다. Apple ID 암호는 Sideloadly에만 입력합니다.",
   "iosMockDevMode": "개발자 모드",
   "iosMockTrustQ": "이 개발자를 신뢰하겠습니까?",
-  "iosMockTrust": "신뢰"
+  "iosMockTrust": "신뢰",
+  "winStore": "Microsoft Store에서 설치",
+  "winExe": "웹사이트에서 설치 프로그램 다운로드"
 }

@@ -159,5 +159,7 @@
   "iosNote": "7 egunen buruan aplikazioa ez da irekiko: instalatu berriro modu berean, zure testuak gordeta geratzen dira. Apple IDaren pasahitza Sideloadlyn bakarrik idazten da.",
   "iosMockDevMode": "Garatzaile modua",
   "iosMockTrustQ": "Garatzaile honetaz fidatu?",
-  "iosMockTrust": "Fidatu"
+  "iosMockTrust": "Fidatu",
+  "winStore": "Instalatu Microsoft Storetik",
+  "winExe": "Deskargatu instalatzailea webgunetik"
 }

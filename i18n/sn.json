@@ -165,5 +165,7 @@
   "iosNote": "Mushure memazuva 7 app inorega kuvhurika: iise zvakare nenzira imwe chete, zvinyorwa zvako zvinoramba zviripo. Password yeApple ID inoiswa muSideloadly chete.",
   "iosMockDevMode": "Developer Mode",
   "iosMockTrustQ": "Vimba nemugadziri uyu?",
-  "iosMockTrust": "Vimba"
+  "iosMockTrust": "Vimba",
+  "winStore": "Isa kubva ku Microsoft Store",
+  "winExe": "Dhawunirodha chiisi kubva pawebhusaiti"
 }

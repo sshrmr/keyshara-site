@@ -166,5 +166,7 @@
   "iosNote": "Selepas 7 hari app tidak lagi dibuka: pasang semula dengan cara yang sama, teks anda kekal. Kata laluan Apple ID hanya dimasukkan dalam Sideloadly.",
   "iosMockDevMode": "Mod Pembangun",
   "iosMockTrustQ": "Percayai pembangun ini?",
-  "iosMockTrust": "Percaya"
+  "iosMockTrust": "Percaya",
+  "winStore": "Pasang dari Microsoft Store",
+  "winExe": "Muat turun pemasang dari laman web"
 }

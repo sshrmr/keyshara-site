@@ -165,5 +165,7 @@
   "iosNote": "Pēc 7 dienām lietotne vairs neatveras: instalējiet to vēlreiz tādā pašā veidā, jūsu teksti saglabājas. Apple ID paroli ievada tikai programmā Sideloadly.",
   "iosMockDevMode": "Izstrādātāja režīms",
   "iosMockTrustQ": "Uzticēties šim izstrādātājam?",
-  "iosMockTrust": "Uzticēties"
+  "iosMockTrust": "Uzticēties",
+  "winStore": "Instalēt no Microsoft Store",
+  "winExe": "Lejupielādēt instalētāju no vietnes"
 }

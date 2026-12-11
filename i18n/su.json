@@ -169,5 +169,7 @@
   "iosNote": "Saatos 7 dinten aplikasi teu tiasa dibuka deui: pasang deui ku cara anu sami, téks anjeun tetep aya. Sandi Apple ID ngan ukur diasupkeun dina Sideloadly.",
   "iosMockDevMode": "Mode Pamekar",
   "iosMockTrustQ": "Percanten ka pamekar ieu?",
-  "iosMockTrust": "Percanten"
+  "iosMockTrust": "Percanten",
+  "winStore": "Pasang tina Microsoft Store",
+  "winExe": "Undeur pamasang tina situs wéb"
 }

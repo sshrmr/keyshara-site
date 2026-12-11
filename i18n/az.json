@@ -160,5 +160,7 @@
   "iosNote": "7 gündən sonra tətbiq açılmır: onu eyni qaydada yenidən quraşdırın, mətnləriniz qalır. Apple ID parolunuz yalnız Sideloadly-də daxil edilir.",
   "iosMockDevMode": "Tərtibatçı Rejimi",
   "iosMockTrustQ": "Bu tərtibatçıya etibar edilsin?",
-  "iosMockTrust": "Etibar et"
+  "iosMockTrust": "Etibar et",
+  "winStore": "Microsoft Store-dan quraşdırın",
+  "winExe": "Quraşdırıcını saytdan endirin"
 }

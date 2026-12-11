@@ -165,5 +165,7 @@
   "iosNote": "بعد 7 أيام يتوقف التطبيق عن الفتح: ثبّته مرة أخرى بالطريقة نفسها، وستبقى نصوصك. تُدخل كلمة سر Apple ID في Sideloadly فقط.",
   "iosMockDevMode": "وضع المطور",
   "iosMockTrustQ": "هل تثق بهذا المطور؟",
-  "iosMockTrust": "ثقة"
+  "iosMockTrust": "ثقة",
+  "winStore": "التثبيت من Microsoft Store",
+  "winExe": "تنزيل برنامج التثبيت من الموقع"
 }

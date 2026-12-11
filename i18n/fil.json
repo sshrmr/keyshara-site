@@ -160,5 +160,7 @@
   "iosNote": "Pagkalipas ng 7 araw, hindi na magbubukas ang app: i-install ito ulit sa parehong paraan, mananatili ang mga text mo. Sa Sideloadly lang inilalagay ang password ng Apple ID mo.",
   "iosMockDevMode": "Developer Mode",
   "iosMockTrustQ": "Pagkatiwalaan ang developer na ito?",
-  "iosMockTrust": "Trust"
+  "iosMockTrust": "Trust",
+  "winStore": "I-install mula sa Microsoft Store",
+  "winExe": "I-download ang installer mula sa website"
 }

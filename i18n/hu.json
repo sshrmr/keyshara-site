@@ -169,5 +169,7 @@
   "iosNote": "7 nap után az app nem nyílik meg: telepítse újra ugyanígy, a szövegei megmaradnak. Az Apple ID jelszavát csak a Sideloadlyban kell megadni.",
   "iosMockDevMode": "Fejlesztői mód",
   "iosMockTrustQ": "Megbízik ebben a fejlesztőben?",
-  "iosMockTrust": "Megbízható"
+  "iosMockTrust": "Megbízható",
+  "winStore": "Telepítés a Microsoft Store-ból",
+  "winExe": "A telepítő letöltése a webhelyről"
 }
