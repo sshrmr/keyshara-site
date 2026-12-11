@@ -17,7 +17,7 @@
   document.documentElement.dataset.theme = localStorage.getItem('theme') ||
     (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
 </script>
-<link rel="stylesheet" href="style.css?v=51">
+<link rel="stylesheet" href="style.css?v=52">
 </head>
 <body>
 <!-- Значки (как в приложении — Material Icons). -->
@@ -259,6 +259,7 @@
   <div class="sheet glass-strong dl" role="dialog" aria-modal="true">
     <div class="sheet-head"><b data-t="dlSheetTitle"></b><button class="icon-btn" id="dlClose" type="button" aria-label="Close"><svg><use href="#i-close"/></svg></button></div>
     <p class="dl-lead" data-t="dlLead"></p>
+    <div class="dl-cols">
     <section class="dl-group glass-soft">
       <h3 class="dl-gh"><svg><use href="#i-download"/></svg><span data-t="dlGroupBrowser"></span></h3>
       <p data-t="dlStep1"></p>
@@ -285,9 +286,10 @@
     </section>
     <p class="dl-note" data-t="dlNote"></p>
     <button class="pill-btn dl-ok" id="dlOk" type="button" data-t="dlOk"></button>
+    </div>
   </div>
 </div>
 
-<script src="app.js?v=51"></script>
+<script src="app.js?v=52"></script>
 </body>
 </html>
