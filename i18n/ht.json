@@ -103,10 +103,12 @@
     "k"
   ],
   "dlLead": "Sa a se yon nouvo vèsyon Keyshara, kidonk Windows ka montre yon avètisman. Sa rive ak chak nouvo vèsyon jiskaske moun telechaje l anpil fwa.",
+  "dlGroupBrowser": "Nan navigatè a",
+  "dlGroupWindows": "Lè w louvri fichye a",
   "dlStep1": "Navigatè w la ka di moun pa souvan telechaje fichye a. Klike sou “···” → “Kenbe”.",
   "dlStep2": "Klike sou flèch ▾ ki sou bouton “Efase” la → “Kenbe l kanmenm”. Pa klike sou mo “Efase” la menm: sa efase fichye a.",
   "dlStep3": "Louvri fichye a. Si yon fenèt ble parèt: “Plis enfòmasyon” → “Lanse l kanmenm”.",
-  "dlNote": "Se konsa li parèt nan Microsoft Edge. Nan lòt navigatè, etap 1 ak 2 ka parèt diferan oswa pa parèt ditou.",
+  "dlNote": "Se konsa li parèt nan Microsoft Edge. Nan lòt navigatè, li ka parèt yon lòt jan oswa pa gen okenn avètisman ditou.",
   "dlMockWarn": "Moun pa souvan telechaje Keyshara-Setup.exe",
   "dlMockDelete": "Efase",
   "dlMockKeep": "Kenbe",

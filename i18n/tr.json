@@ -104,10 +104,12 @@
     "ama"
   ],
   "dlLead": "Bu, Keyshara’nın yeni bir sürümü; bu nedenle Windows bir uyarı gösterebilir. Bu durum her yeni sürümde, çok sayıda indirilene kadar yaşanır.",
+  "dlGroupBrowser": "Tarayıcıda",
+  "dlGroupWindows": "Dosyayı açarken",
   "dlStep1": "Tarayıcınız dosyanın genellikle indirilmediğini söyleyebilir. “···” → “Sakla” seçeneğine tıklayın.",
   "dlStep2": "“Sil” düğmesindeki ▾ okuna tıklayın → “Yine de sakla”. “Sil” sözcüğünün kendisine tıklamayın: dosya silinir.",
   "dlStep3": "Dosyayı açın. Mavi bir pencere görünürse: “Ek bilgi” → “Yine de çalıştır”.",
-  "dlNote": "Microsoft Edge’de böyle görünür. Diğer tarayıcılarda 1. ve 2. adımlar farklı görünebilir ya da hiç çıkmayabilir.",
+  "dlNote": "Microsoft Edge’de böyle görünür. Diğer tarayıcılarda farklı görünebilir veya hiç uyarı gösterilmeyebilir.",
   "dlMockWarn": "Keyshara-Setup.exe genellikle indirilmez",
   "dlMockDelete": "Sil",
   "dlMockKeep": "Sakla",

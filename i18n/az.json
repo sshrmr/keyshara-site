@@ -102,10 +102,12 @@
     "az"
   ],
   "dlLead": "Bu, Keyshara-nın yeni versiyasıdır, ona görə Windows xəbərdarlıq göstərə bilər. Bu, hər təzə versiya çox dəfə yüklənənə qədər olur.",
+  "dlGroupBrowser": "Brauzerdə",
+  "dlGroupWindows": "Faylı açanda",
   "dlStep1": "Brauzer faylın tez-tez endirilmədiyini bildirə bilər. “···” → “Saxla” üzərinə klikləyin.",
   "dlStep2": "“Sil” düyməsindəki ▾ oxuna klikləyin → “Hər halda saxla”. “Sil” sözünün özünə klikləməyin: fayl silinəcək.",
   "dlStep3": "Faylı açın. Mavi pəncərə görünsə: “Ətraflı məlumat” → “Hər halda işə sal”.",
-  "dlNote": "Microsoft Edge-də belə görünür. Digər brauzerlərdə 1 və 2-ci addımlar fərqli görünə və ya ümumiyyətlə çıxmaya bilər.",
+  "dlNote": "Microsoft Edge-də belə görünür. Digər brauzerlərdə fərqli görünə bilər və ya heç bir xəbərdarlıq olmaya bilər.",
   "dlMockWarn": "Keyshara-Setup.exe tez-tez endirilmir",
   "dlMockDelete": "Sil",
   "dlMockKeep": "Saxla",

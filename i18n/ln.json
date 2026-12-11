@@ -99,10 +99,12 @@
     "mwa"
   ],
   "dlLead": "Oyo ezali version ya sika ya Keyshara, yango wana Windows ekoki kolakisa likebisi. Esalemaka na version nyonso ya sika kino ekokitisama mbala mingi.",
+  "dlGroupBrowser": "Na navigatɛ́rɛ",
+  "dlGroupWindows": "Ntango ozali kofungola fisye",
   "dlStep1": "Navigateur na yo ekoki koloba ete bato bakitisaka fisye oyo mingi te. Fina “···” → “Kobomba”.",
   "dlStep2": "Fina flèche ▾ na butɔ “Kolongola” → “Bomba kaka”. Kofina liloba “Kolongola” yango moko te: ekolongola fisye.",
   "dlStep3": "Fungola fisye. Soki lininisa ya bule ebimi: “Makambo mosusu” → “Fungola kaka”.",
-  "dlNote": "Ezali boye na Microsoft Edge. Na ba navigateur mosusu, etape 1 mpe 2 ekoki komonana ndenge mosusu to kobima soki moke te.",
+  "dlNote": "Boye nde emonanaka na Microsoft Edge. Na ba navigatɛ́rɛ mosusu, ekoki komonana ndenge mosusu to likebisi ekoki kobima soki moke te.",
   "dlMockWarn": "Bato bakitisaka Keyshara-Setup.exe mingi te",
   "dlMockDelete": "Kolongola",
   "dlMockKeep": "Kobomba",

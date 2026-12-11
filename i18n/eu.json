@@ -101,10 +101,12 @@
     "zu"
   ],
   "dlLead": "Keyshara-ren bertsio berria da hau; beraz, Windows-ek abisu bat erakuts dezake. Bertsio berri guztiekin gertatzen da, askotan deskargatu arte.",
+  "dlGroupBrowser": "Nabigatzailean",
+  "dlGroupWindows": "Fitxategia irekitzean",
   "dlStep1": "Baliteke arakatzaileak esatea fitxategia ez dela askotan deskargatzen. Egin klik hemen: «···» → «Mantendu».",
   "dlStep2": "Egin klik «Ezabatu» botoiaren ▾ geziari → «Mantendu hala ere». Ez egin klik «Ezabatu» hitzean bertan: fitxategia ezabatzen du.",
   "dlStep3": "Ireki fitxategia. Leiho urdin bat agertzen bada: «Informazio gehiago» → «Exekutatu hala ere».",
-  "dlNote": "Horrela ikusten da Microsoft Edge-n. Beste arakatzaile batzuetan, 1. eta 2. urratsak desberdinak izan daitezke edo ez agertu.",
+  "dlNote": "Horrela ikusten da Microsoft Edge-n. Beste nabigatzaile batzuetan desberdina izan daiteke, edo ez da abisurik agertuko.",
   "dlMockWarn": "Keyshara-Setup.exe ez da askotan deskargatzen",
   "dlMockDelete": "Ezabatu",
   "dlMockKeep": "Mantendu",

@@ -114,10 +114,12 @@
     "vor"
   ],
   "dlLead": "Dies ist eine neue Version von Keyshara, daher zeigt Windows möglicherweise eine Warnung an. Das passiert bei jeder neuen Version, bis sie oft heruntergeladen wurde.",
+  "dlGroupBrowser": "Im Browser",
+  "dlGroupWindows": "Beim Öffnen der Datei",
   "dlStep1": "Ihr Browser meldet möglicherweise, dass die Datei nicht häufig heruntergeladen wird. Klicken Sie auf „···“ → „Beibehalten“.",
   "dlStep2": "Klicken Sie auf den Pfeil ▾ an der Schaltfläche „Löschen“ → „Trotzdem beibehalten“. Klicken Sie nicht auf das Wort „Löschen“ selbst: Damit wird die Datei gelöscht.",
   "dlStep3": "Öffnen Sie die Datei. Wenn ein blaues Fenster erscheint: „Weitere Informationen“ → „Trotzdem ausführen“.",
-  "dlNote": "So sieht es in Microsoft Edge aus. In anderen Browsern sehen die Schritte 1 und 2 möglicherweise anders aus oder erscheinen gar nicht.",
+  "dlNote": "So sieht es in Microsoft Edge aus. In anderen Browsern kann es anders aussehen oder es erscheint gar keine Warnung.",
   "dlMockWarn": "Keyshara-Setup.exe wird nicht häufig heruntergeladen",
   "dlMockDelete": "Löschen",
   "dlMockKeep": "Beibehalten",

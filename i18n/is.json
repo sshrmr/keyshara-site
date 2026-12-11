@@ -106,10 +106,12 @@
     "af"
   ],
   "dlLead": "Þetta er ný útgáfa af Keyshara, svo Windows gæti birt viðvörun. Þetta gerist með hverja nýja útgáfu þar til hún hefur verið sótt oft.",
+  "dlGroupBrowser": "Í vafranum",
+  "dlGroupWindows": "Þegar þú opnar skrána",
   "dlStep1": "Vafrinn gæti sagt að skráin sé ekki oft sótt. Smelltu á „···“ → „Halda“.",
   "dlStep2": "Smelltu á örina ▾ á hnappnum „Eyða“ → „Halda samt“. Ekki smella á sjálft orðið „Eyða“: þá er skránni eytt.",
   "dlStep3": "Opnaðu skrána. Ef blár gluggi birtist: „Frekari upplýsingar“ → „Keyra samt“.",
-  "dlNote": "Svona lítur þetta út í Microsoft Edge. Í öðrum vöfrum geta skref 1 og 2 litið öðruvísi út eða alls ekki birst.",
+  "dlNote": "Svona lítur þetta út í Microsoft Edge. Í öðrum vöfrum getur þetta litið öðruvísi út eða engin viðvörun birst.",
   "dlMockWarn": "Keyshara-Setup.exe er ekki oft sótt",
   "dlMockDelete": "Eyða",
   "dlMockKeep": "Halda",

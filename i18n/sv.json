@@ -107,10 +107,12 @@
     "ej"
   ],
   "dlLead": "Det här är en ny version av Keyshara, så Windows kan visa en varning. Det händer med varje ny version tills den har laddats ned många gånger.",
+  "dlGroupBrowser": "I webbläsaren",
+  "dlGroupWindows": "När du öppnar filen",
   "dlStep1": "Webbläsaren kan säga att filen inte laddas ned ofta. Klicka på ”···” → ”Behåll”.",
   "dlStep2": "Klicka på pilen ▾ på knappen ”Ta bort” → ”Behåll ändå”. Klicka inte på själva ordet ”Ta bort”: då tas filen bort.",
   "dlStep3": "Öppna filen. Om ett blått fönster visas: ”Mer information” → ”Kör ändå”.",
-  "dlNote": "Så här ser det ut i Microsoft Edge. I andra webbläsare kan steg 1 och 2 se annorlunda ut eller inte visas alls.",
+  "dlNote": "Så här ser det ut i Microsoft Edge. I andra webbläsare kan det se annorlunda ut, eller så visas ingen varning alls.",
   "dlMockWarn": "Keyshara-Setup.exe laddas inte ned ofta",
   "dlMockDelete": "Ta bort",
   "dlMockKeep": "Behåll",

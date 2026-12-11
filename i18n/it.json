@@ -115,10 +115,12 @@
     "uno"
   ],
   "dlLead": "Questa è una nuova versione di Keyshara, quindi Windows potrebbe mostrare un avviso. Succede con ogni nuova versione finché non è stata scaricata molte volte.",
+  "dlGroupBrowser": "Nel browser",
+  "dlGroupWindows": "All’apertura del file",
   "dlStep1": "Il browser potrebbe indicare che il file non viene scaricato comunemente. Fai clic su «···» → «Mantieni».",
   "dlStep2": "Fai clic sulla freccia ▾ del pulsante «Elimina» → «Mantieni comunque». Non fare clic sulla parola «Elimina»: eliminerebbe il file.",
   "dlStep3": "Apri il file. Se compare una finestra blu: «Ulteriori informazioni» → «Esegui comunque».",
-  "dlNote": "Ecco come appare in Microsoft Edge. In altri browser i passaggi 1 e 2 potrebbero essere diversi o non comparire affatto.",
+  "dlNote": "Ecco come appare in Microsoft Edge. In altri browser può apparire in modo diverso o non mostrare alcun avviso.",
   "dlMockWarn": "Keyshara-Setup.exe non viene scaricato comunemente",
   "dlMockDelete": "Elimina",
   "dlMockKeep": "Mantieni",

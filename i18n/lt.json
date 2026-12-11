@@ -107,10 +107,12 @@
     "kai"
   ],
   "dlLead": "Tai nauja Keyshara versija, todėl Windows gali parodyti įspėjimą. Taip nutinka su kiekviena nauja versija, kol ji nebūna atsisiųsta daug kartų.",
+  "dlGroupBrowser": "Naršyklėje",
+  "dlGroupWindows": "Atidarant failą",
   "dlStep1": "Naršyklė gali pranešti, kad failas nėra dažnai atsisiunčiamas. Spustelėkite „···“ → „Išsaugoti“.",
   "dlStep2": "Spustelėkite rodyklę ▾ ant mygtuko „Naikinti“ → „Vis tiek išsaugoti“. Nespauskite paties žodžio „Naikinti“: taip failas bus panaikintas.",
   "dlStep3": "Atidarykite failą. Jei pasirodys mėlynas langas: „Daugiau informacijos“ → „Vis tiek vykdyti“.",
-  "dlNote": "Taip tai atrodo Microsoft Edge. Kitose naršyklėse 1 ir 2 veiksmai gali atrodyti kitaip arba visai nepasirodyti.",
+  "dlNote": "Taip tai atrodo Microsoft Edge naršyklėje. Kitose naršyklėse tai gali atrodyti kitaip arba įspėjimo išvis nebus.",
   "dlMockWarn": "Keyshara-Setup.exe nėra dažnai atsisiunčiamas",
   "dlMockDelete": "Naikinti",
   "dlMockKeep": "Išsaugoti",

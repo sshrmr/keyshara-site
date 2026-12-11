@@ -117,10 +117,12 @@
     "te"
   ],
   "dlLead": "Ovo je nova verzija aplikacije Keyshara, pa Windows može prikazati upozorenje. To se dešava sa svakom novom verzijom dok ne bude preuzeta mnogo puta.",
+  "dlGroupBrowser": "U pregledniku",
+  "dlGroupWindows": "Kada otvorite datoteku",
   "dlStep1": "Preglednik može javiti da se datoteka ne preuzima često. Kliknite „···” → „Zadrži”.",
   "dlStep2": "Kliknite strelicu ▾ na dugmetu „Izbriši” → „Ipak zadrži”. Ne klikajte samu riječ „Izbriši”: time se datoteka briše.",
   "dlStep3": "Otvorite datoteku. Ako se pojavi plavi prozor: „Više informacija” → „Ipak pokreni”.",
-  "dlNote": "Ovako to izgleda u pregledniku Microsoft Edge. U drugim preglednicima koraci 1 i 2 mogu izgledati drugačije ili se uopće ne pojaviti.",
+  "dlNote": "Ovako to izgleda u Microsoft Edge. U drugim preglednicima može izgledati drugačije ili upozorenja uopće neće biti.",
   "dlMockWarn": "Keyshara-Setup.exe se ne preuzima često",
   "dlMockDelete": "Izbriši",
   "dlMockKeep": "Zadrži",

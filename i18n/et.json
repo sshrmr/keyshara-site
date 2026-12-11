@@ -101,10 +101,12 @@
     "ehk"
   ],
   "dlLead": "See on Keyshara uus versioon, seega võib Windows näidata hoiatust. Nii juhtub iga uue versiooniga, kuni seda on palju kordi alla laaditud.",
+  "dlGroupBrowser": "Brauseris",
+  "dlGroupWindows": "Faili avamisel",
   "dlStep1": "Brauser võib teatada, et faili laaditakse harva alla. Klõpsake „···“ → „Säilita“.",
   "dlStep2": "Klõpsake nupu „Kustuta“ noolt ▾ → „Säilita siiski“. Ärge klõpsake sõnal „Kustuta“ endal: see kustutab faili.",
   "dlStep3": "Avage fail. Kui ilmub sinine aken: „Rohkem teavet“ → „Käivita siiski“.",
-  "dlNote": "Nii näeb see välja Microsoft Edge’is. Teistes brauserites võivad sammud 1 ja 2 välja näha teisiti või üldse puududa.",
+  "dlNote": "Nii näeb see välja Microsoft Edge’is. Teistes brauserites võib see välja näha teisiti või hoiatust ei kuvata üldse.",
   "dlMockWarn": "Keyshara-Setup.exe faili laaditakse harva alla",
   "dlMockDelete": "Kustuta",
   "dlMockKeep": "Säilita",

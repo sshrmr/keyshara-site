@@ -112,10 +112,12 @@
     "ikke"
   ],
   "dlLead": "Dette er en ny versjon av Keyshara, så Windows kan vise en advarsel. Det skjer med hver nye versjon til den er lastet ned mange ganger.",
+  "dlGroupBrowser": "I nettleseren",
+  "dlGroupWindows": "Når du åpner filen",
   "dlStep1": "Nettleseren kan si at filen ikke lastes ned ofte. Klikk «···» → «Behold».",
   "dlStep2": "Klikk på pilen ▾ på knappen «Slett» → «Behold likevel». Ikke klikk på selve ordet «Slett»: da slettes filen.",
   "dlStep3": "Åpne filen. Hvis et blått vindu vises: «Mer informasjon» → «Kjør likevel».",
-  "dlNote": "Slik ser det ut i Microsoft Edge. I andre nettlesere kan trinn 1 og 2 se annerledes ut eller ikke vises i det hele tatt.",
+  "dlNote": "Slik ser det ut i Microsoft Edge. I andre nettlesere kan det se annerledes ut, eller det vises kanskje ingen advarsel i det hele tatt.",
   "dlMockWarn": "Keyshara-Setup.exe lastes ikke ned ofte",
   "dlMockDelete": "Slett",
   "dlMockKeep": "Behold",

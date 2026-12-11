@@ -109,10 +109,12 @@
     "idan"
   ],
   "dlLead": "Wannan sabon sigar Keyshara ce, don haka Windows na iya nuna gargaɗi. Hakan yana faruwa da kowace sabuwar siga har sai an sauke ta sau da yawa.",
+  "dlGroupBrowser": "A cikin burauza",
+  "dlGroupWindows": "Lokacin da ka buɗe fayil ɗin",
   "dlStep1": "Burauzarka na iya cewa ba a cika sauke fayil ɗin ba. Danna “···” → “Ajiye”.",
   "dlStep2": "Danna kibiyar ▾ a kan maɓallin “Goge” → “Ajiye duk da haka”. Kada ka danna kalmar “Goge” kanta: hakan zai goge fayil ɗin.",
   "dlStep3": "Buɗe fayil ɗin. Idan taga mai shuɗi ya bayyana: “Ƙarin bayani” → “Gudanar da ita duk da haka”.",
-  "dlNote": "Haka yake a Microsoft Edge. A wasu burauzoji, matakai na 1 da na 2 na iya bambanta ko kuma ba za su bayyana ba kwata-kwata.",
+  "dlNote": "Haka yake a Microsoft Edge. A wasu burauzoji yana iya bambanta ko kuma ba za a nuna gargaɗi ko kaɗan ba.",
   "dlMockWarn": "Ba a cika sauke Keyshara-Setup.exe ba",
   "dlMockDelete": "Goge",
   "dlMockKeep": "Ajiye",

@@ -386,10 +386,11 @@ h1, h2, h3, p, .stats span, .stats b { overflow-wrap: break-word; }
 .dl { max-width: 460px; gap: 12px; padding: 14px 18px 18px; overflow-y: auto; }
 .dl .sheet-head { padding: 4px 0 0 2px; }
 .dl-lead { margin: 0 2px; color: var(--muted); font-size: 15.5px; }
-.dl-step { display: flex; gap: 12px; align-items: flex-start; }
-.dl-step p { margin: 3px 0 10px; font-size: 15.5px; }
-.dl-step > div { flex: 1; min-width: 0; }
-.dl-n { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; background: rgba(124,92,224,.12); color: var(--accent); font-weight: 700; font-size: 14px; }
+.dl-group { display: flex; flex-direction: column; gap: 10px; padding: 14px; border-radius: 18px; }
+.dl-gh { display: flex; align-items: center; gap: 8px; margin: 0; font-size: 13px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--accent); }
+.dl-gh svg { width: 18px; height: 18px; fill: currentColor; }
+.dl-group > p { margin: 2px 0 0; font-size: 15.5px; }
+.dl-group > .mock { margin-bottom: 8px; }
 .mock { position: relative; display: flex; flex-direction: column; gap: 7px; padding: 14px; border-radius: 14px; background: #fff; border: 1px solid rgba(29,20,64,.1); }
 .mock .ln { display: block; height: 7px; border-radius: 4px; background: #d9d6e3; }
 .mock .w30 { width: 30%; } .mock .w40 { width: 40%; } .mock .w50 { width: 50%; } .mock .w60 { width: 60%; }

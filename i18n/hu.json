@@ -111,10 +111,12 @@
     "úgy"
   ],
   "dlLead": "Ez a Keyshara új verziója, ezért a Windows figyelmeztetést jeleníthet meg. Ez minden friss verzióval előfordul, amíg sokszor le nem töltötték.",
+  "dlGroupBrowser": "A böngészőben",
+  "dlGroupWindows": "A fájl megnyitásakor",
   "dlStep1": "A böngésző jelezheti, hogy a fájlt ritkán töltik le. Kattints ide: „···” → „Megtartás”.",
   "dlStep2": "Kattints a „Törlés” gomb ▾ nyilára → „Megtartás mindenképp”. Magára a „Törlés” szóra ne kattints: az törli a fájlt.",
   "dlStep3": "Nyisd meg a fájlt. Ha kék ablak jelenik meg: „További információ” → „Futtatás mindenképp”.",
-  "dlNote": "Így néz ki a Microsoft Edge-ben. Más böngészőkben az 1. és 2. lépés másképp nézhet ki, vagy meg sem jelenik.",
+  "dlNote": "Így néz ki a Microsoft Edge-ben. Más böngészőkben másképp nézhet ki, vagy egyáltalán nem jelenik meg figyelmeztetés.",
   "dlMockWarn": "A Keyshara-Setup.exe fájlt ritkán töltik le",
   "dlMockDelete": "Törlés",
   "dlMockKeep": "Megtartás",

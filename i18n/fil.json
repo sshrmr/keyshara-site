@@ -102,10 +102,12 @@
     "iyo"
   ],
   "dlLead": "Ito ay bagong bersyon ng Keyshara, kaya maaaring magpakita ang Windows ng babala. Nangyayari ito sa bawat bagong bersyon hanggang ma-download ito nang maraming beses.",
+  "dlGroupBrowser": "Sa browser",
+  "dlGroupWindows": "Kapag binuksan mo ang file",
   "dlStep1": "Maaaring sabihin ng browser mo na hindi karaniwang dina-download ang file. I-click ang “···” → “Keep”.",
   "dlStep2": "I-click ang ▾ na arrow sa button na “Delete” → “Keep anyway”. Huwag i-click ang mismong salitang “Delete”: buburahin nito ang file.",
   "dlStep3": "Buksan ang file. Kung may lumabas na asul na window: “More info” → “Run anyway”.",
-  "dlNote": "Ganito ang hitsura nito sa Microsoft Edge. Sa ibang browser, maaaring iba ang hitsura ng hakbang 1 at 2 o hindi talaga lumabas.",
+  "dlNote": "Ganito ang itsura nito sa Microsoft Edge. Maaaring iba ang itsura sa ibang browser o walang lumabas na babala.",
   "dlMockWarn": "Keyshara-Setup.exe isn’t commonly downloaded",
   "dlMockDelete": "Delete",
   "dlMockKeep": "Keep",

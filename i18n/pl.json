@@ -113,10 +113,12 @@
     "to"
   ],
   "dlLead": "To nowa wersja Keyshara, więc Windows może wyświetlić ostrzeżenie. Dzieje się tak z każdą świeżą wersją, dopóki nie zostanie pobrana wiele razy.",
+  "dlGroupBrowser": "W przeglądarce",
+  "dlGroupWindows": "Przy otwieraniu pliku",
   "dlStep1": "Przeglądarka może poinformować, że plik nie jest często pobierany. Kliknij „···” → „Zachowaj”.",
   "dlStep2": "Kliknij strzałkę ▾ na przycisku „Usuń” → „Zachowaj mimo to”. Nie klikaj samego słowa „Usuń”: to usunie plik.",
   "dlStep3": "Otwórz plik. Jeśli pojawi się niebieskie okno: „Więcej informacji” → „Uruchom mimo to”.",
-  "dlNote": "Tak to wygląda w Microsoft Edge. W innych przeglądarkach kroki 1 i 2 mogą wyglądać inaczej lub w ogóle się nie pojawić.",
+  "dlNote": "Tak to wygląda w Microsoft Edge. W innych przeglądarkach może to wyglądać inaczej albo ostrzeżenie w ogóle się nie pojawi.",
   "dlMockWarn": "Keyshara-Setup.exe nie jest często pobierany",
   "dlMockDelete": "Usuń",
   "dlMockKeep": "Zachowaj",

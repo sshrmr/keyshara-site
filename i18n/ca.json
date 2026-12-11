@@ -110,10 +110,12 @@
     "si"
   ],
   "dlLead": "Aquesta és una versió nova de Keyshara, així que Windows pot mostrar un avís. Passa amb cada versió nova fins que s’ha baixat moltes vegades.",
+  "dlGroupBrowser": "Al navegador",
+  "dlGroupWindows": "En obrir el fitxer",
   "dlStep1": "És possible que el navegador indiqui que el fitxer no se sol baixar. Fes clic a «···» → «Conserva».",
   "dlStep2": "Fes clic a la fletxa ▾ del botó «Suprimeix» → «Conserva igualment». No facis clic a la paraula «Suprimeix»: això suprimeix el fitxer.",
   "dlStep3": "Obre el fitxer. Si apareix una finestra blava: «Més informació» → «Executa igualment».",
-  "dlNote": "Així es veu al Microsoft Edge. En altres navegadors, els passos 1 i 2 poden ser diferents o no aparèixer.",
+  "dlNote": "Així és com es veu a Microsoft Edge. En altres navegadors pot tenir un aspecte diferent o no mostrar cap avís.",
   "dlMockWarn": "Keyshara-Setup.exe no se sol baixar",
   "dlMockDelete": "Suprimeix",
   "dlMockKeep": "Conserva",
