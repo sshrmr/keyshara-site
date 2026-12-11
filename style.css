@@ -431,6 +431,25 @@ h1, h2, h3, p, .stats span, .stats b { overflow-wrap: break-word; }
 .mk-sw { position: relative; flex: none; width: 34px; height: 20px; border-radius: 10px; background: #1a73e8; }
 .mk-sw i { position: absolute; right: 3px; top: 3px; width: 14px; height: 14px; border-radius: 50%; background: #fff; }
 .mk-and .mk-num { background: #1a73e8; color: #fff; }
+/* Mac: окно DMG, окно «не открыто» и строка в настройках. */
+.mk-mac-dmg { flex-direction: row; align-items: center; justify-content: center; gap: 18px; padding: 14px 14px 18px; background: linear-gradient(160deg,#fbf9ff,#e9e2ff); }
+.mk-mac-item { display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 11px; }
+.mk-mac-app { position: relative; display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 10px; background: #8D6FEC; }
+.mk-mac-app > svg:first-child { width: 26px; height: 26px; fill: none; stroke: #fff; stroke-width: 2; stroke-linecap: round; }
+.mk-mac-app .cur { right: -13px; bottom: -2px; }
+.mk-mac-folder svg { display: block; width: 44px; height: 36px; }
+.mk-mac-arrow { width: 46px; height: 12px; margin-bottom: 14px; background:
+  radial-gradient(circle, #7C5CE0 2px, transparent 2.5px) 0 50% / 8px 12px repeat-x; position: relative; }
+.mk-mac-arrow::after { content: ''; position: absolute; right: -4px; top: 1px; width: 8px; height: 8px; border: solid #7C5CE0; border-width: 2.5px 2.5px 0 0; transform: rotate(45deg); }
+.mk-mac-alert { align-items: center; text-align: center; gap: 6px; background: #f1eff5; }
+.mk-mac-alert .ln { align-self: center; }
+.mk-mac-btn { position: relative; display: inline-flex; align-items: center; justify-content: center; padding: 4px 12px; border-radius: 6px; background: #fff; border: 1px solid #d4d1dc; white-space: nowrap; }
+.mk-mac-alert .mk-mac-btn { align-self: stretch; }
+.mk-mac-blue { background: #0a84ff; border-color: #0a84ff; color: #fff; font-weight: 600; }
+.mk-mac-sec { font-size: 13px; }
+.mk-mac-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.mk-mac-row > span:first-child { flex: 1; min-width: 0; color: #4b4560; }
+
 /* Обводка «нажать сюда» — рамкой со скруглёнными углами (outline повторяет
    углы самой кнопки, у «▾» и «Подробнее» они острые). */
 .mock .hit { position: relative; }
@@ -498,13 +517,13 @@ body.top { background: #2b1d63; }
   .dl-ok { height: 38px; }
   .dl .mk-confirm .ln, .dl .mk-and .ln { display: none; }
   .dl .sheet-head { padding-top: 0; padding-bottom: 4px; }
-  #dlModal, #apkModal { padding: 6px 20px; }
+  #dlModal, #apkModal, #macModal { padding: 6px 20px; }
   .sheet.dl { max-height: calc(100vh - 12px); }
 }
 /* Телефон: окно выше, текст и картинки мельче — чтобы было видно, что ниже
    есть второй блок «При запуске». */
 @media (max-width: 859px) {
-  #dlModal, #apkModal { padding: 10px 12px; }
+  #dlModal, #apkModal, #macModal { padding: 10px 12px; }
   .sheet.dl { max-height: calc(100vh - 20px); max-height: calc(100dvh - 20px); gap: 10px; padding: 10px 14px 14px; }
   .dl .sheet-head { padding-bottom: 2px; font-size: 17px; }
   .dl-lead { font-size: 13.5px; line-height: 1.45; }

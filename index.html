@@ -17,7 +17,7 @@
   document.documentElement.dataset.theme = localStorage.getItem('theme') ||
     (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
 </script>
-<link rel="stylesheet" href="style.css?v=56">
+<link rel="stylesheet" href="style.css?v=57">
 </head>
 <body>
 <!-- Значки (как в приложении — Material Icons). -->
@@ -279,7 +279,7 @@
       <p data-t="dlStep3"></p>
         <div class="mock mk-ss" aria-hidden="true">
           <b class="mk-ss-title" data-t="dlMockSsTitle"></b>
-          <i class="ln w90"></i><i class="ln w60"></i>
+          <i class="ln w80"></i>
           <span class="mk-link hit"><span class="mk-num">1</span><span data-t="dlMockMore"></span></span>
           <div class="mk-btns"><span class="mk-b hit"><span class="mk-num">2</span><span data-t="dlMockRun"></span><svg class="cur" viewBox="0 0 14 20"><path d="M1 1v15.5l4-3.6 2.9 6.4 2.6-1.1-2.9-6.3H13z"/></svg></span><span class="mk-b" data-t="dlMockDontRun"></span></div>
         </div>
@@ -324,6 +324,41 @@
   </div>
 </div>
 
-<script src="app.js?v=56"></script>
+<div class="modal" id="macModal" hidden>
+  <div class="sheet glass-strong dl" role="dialog" aria-modal="true">
+    <div class="sheet-head"><b data-t="dlSheetTitle"></b><button class="icon-btn" id="macClose" type="button" aria-label="Close"><svg><use href="#i-close"/></svg></button></div>
+    <p class="dl-lead" data-t="macLead"></p>
+    <div class="dl-cols">
+    <section class="dl-group glass-soft">
+      <h3 class="dl-gh"><svg><use href="#i-download"/></svg><span data-t="macGroupInstall"></span></h3>
+      <p data-t="macStep1"></p>
+        <div class="mock mk-mac-dmg" aria-hidden="true">
+          <span class="mk-mac-item"><span class="mk-mac-app hit"><svg viewBox="0 0 24 24"><path d="M7 5v14M10.5 9.5a3.5 3.5 0 0 1 0 5M13.5 7.5a6.5 6.5 0 0 1 0 9M16.5 5.5a9.5 9.5 0 0 1 0 13"/></svg><svg class="cur" viewBox="0 0 14 20"><path d="M1 1v15.5l4-3.6 2.9 6.4 2.6-1.1-2.9-6.3H13z"/></svg></span><span>Keyshara</span></span>
+          <span class="mk-mac-arrow"></span>
+          <span class="mk-mac-item"><span class="mk-mac-folder"><svg viewBox="0 0 40 32"><path d="M2 6a3 3 0 0 1 3-3h10l4 4h16a3 3 0 0 1 3 3v17a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3z" fill="#5aa9f0"/><path d="M2 11h36v16a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3z" fill="#77bdf6"/><path d="M20 14.5l-5 9M20 14.5l5 9M16.8 20.5h6.4" stroke="#2f7fd0" stroke-width="1.8" stroke-linecap="round" fill="none"/></svg></span><span data-t="macMockApps"></span></span>
+        </div>
+      <p data-t="macStep2"></p>
+        <div class="mock mk-mac-alert" aria-hidden="true">
+          <b data-t="macMockNotOpened"></b>
+          <i class="ln w80"></i>
+          <span class="mk-mac-btn mk-mac-blue hit"><span data-t="macMockDone"></span><svg class="cur" viewBox="0 0 14 20"><path d="M1 1v15.5l4-3.6 2.9 6.4 2.6-1.1-2.9-6.3H13z"/></svg></span>
+          <span class="mk-mac-btn" data-t="macMockTrash"></span>
+        </div>
+    </section>
+    <section class="dl-group glass-soft">
+      <h3 class="dl-gh"><svg><use href="#i-apple"/></svg><span data-t="macGroupSettings"></span></h3>
+      <p data-t="macStep3"></p>
+        <div class="mock mk-mac-set" aria-hidden="true">
+          <b class="mk-mac-sec" data-t="macMockSecurity"></b>
+          <div class="mk-mac-row"><span data-t="macMockBlocked"></span><span class="mk-mac-btn hit"><span data-t="macMockOpenAnyway"></span><svg class="cur" viewBox="0 0 14 20"><path d="M1 1v15.5l4-3.6 2.9 6.4 2.6-1.1-2.9-6.3H13z"/></svg></span></div>
+        </div>
+      <p data-t="macStep4"></p>
+    </section>
+    <p class="dl-note" data-t="macNote"></p>
+    <button class="pill-btn dl-ok" id="macOk" type="button" data-t="dlOk"></button>
+    </div>
+  </div>
+</div>
+<script src="app.js?v=57"></script>
 </body>
 </html>

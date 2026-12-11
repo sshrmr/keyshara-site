@@ -311,8 +311,8 @@ $('#langBtn2').onclick = openLanguages;
 $('#langClose').onclick = closeLanguages;
 $('#langModal').onclick = (e) => { if (e.target.id === 'langModal') closeLanguages(); };
 $('#langSearch').oninput = (e) => fillLanguages(e.target.value);
-const closeDl = () => { $('#dlModal').hidden = true; $('#apkModal').hidden = true; };
-for (const id of ['dl', 'apk']) {
+const closeDl = () => { $('#dlModal').hidden = true; $('#apkModal').hidden = true; $('#macModal').hidden = true; };
+for (const id of ['dl', 'apk', 'mac']) {
   $(`#${id}Close`).onclick = closeDl;
   $(`#${id}Ok`).onclick = closeDl;
   $(`#${id}Modal`).onclick = (e) => { if (e.target.id === `${id}Modal`) closeDl(); };
