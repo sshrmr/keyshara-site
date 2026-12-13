@@ -40,7 +40,13 @@ let lang = 'en';
 
 const $ = (s) => document.querySelector(s);
 
+// У каждого языка свой адрес: английский — keyshara.com/, остальные — /ru/, /kk/…
+// (страницы собирает tools/build_langs.py, текст в них уже вписан — для поиска).
+const PAGE = document.documentElement.dataset.lang || null; // null — главная (английская)
+const pageUrl = (code) => (code === 'en' ? '/' : `/${code}/`) + location.hash;
+
 function pickLanguage() {
+  if (PAGE) return PAGE;
   const url = new URLSearchParams(location.search).get('lang');
   const saved = localStorage.getItem('lang');
   const wanted = [url, saved, ...(navigator.languages || [navigator.language])].filter(Boolean);
@@ -53,8 +59,8 @@ function pickLanguage() {
 }
 
 async function load(code) {
-  let res = await fetch(`i18n/${code}.json`, { cache: 'no-cache' }); // всегда свежие тексты
-  if (!res.ok && code !== 'en') { code = 'en'; res = await fetch('i18n/en.json', { cache: 'no-cache' }); }
+  let res = await fetch(`/i18n/${code}.json`, { cache: 'no-cache' }); // всегда свежие тексты
+  if (!res.ok && code !== 'en') { code = 'en'; res = await fetch('/i18n/en.json', { cache: 'no-cache' }); }
   T = await res.json();
   lang = code;
   render();
@@ -335,7 +341,7 @@ function fillLanguages(query) {
     b.onclick = () => {
       localStorage.setItem('lang', l[0]);
       closeLanguages();
-      load(l[0]);
+      if (l[0] !== lang) location.href = pageUrl(l[0]);
     };
     return b;
   };
@@ -399,7 +405,12 @@ showTheme();
 
 $('#year').textContent = new Date().getFullYear();
 
-fetch('i18n/languages.json', { cache: 'no-cache' })
+fetch('/i18n/languages.json', { cache: 'no-cache' })
   .then((r) => r.json())
   .then((list) => { languages = list; })
-  .finally(() => load(pickLanguage()));
+  .finally(() => {
+    const code = pickLanguage();
+    // Главная, а человеку нужен другой язык — на страницу этого языка.
+    if (!PAGE && code !== 'en') { location.replace(pageUrl(code)); return; }
+    load(code);
+  });

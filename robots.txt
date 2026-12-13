@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://keyshara.com/sitemap.xml
