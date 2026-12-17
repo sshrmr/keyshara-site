@@ -1,0 +1,10 @@
+{
+  "v": 1,
+  "default": {
+    "currency": "USD",
+    "monthly": "$2.99",
+    "yearly": "$19.99",
+    "lifetime": "$39.99"
+  },
+  "countries": {}
+}

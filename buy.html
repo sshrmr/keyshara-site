@@ -55,15 +55,22 @@
   const OPEN = false;
   const SANDBOX = new URLSearchParams(location.search).get('sandbox') === '1';
   const TOKEN = SANDBOX ? 'test_d94d1a6f05ca7edaecae27fb97e' : 'live_5c795b1dcea3dd8d08cd442dfba'; // публичные client-side token
+  // Цены для показа — из prices.json (тот же файл читают приложения), здесь
+  // только номера цен Paddle. Сумму к оплате считает Paddle по номеру цены.
+  // prices.json: "default" — цены по умолчанию, "countries" — по коду страны
+  // (ISO 3166, например "KZ") те же поля; добавлять страну, только когда
+  // в Paddle есть такие же цены для нее.
   const PLANS = SANDBOX ? {
-    monthly: { price: 'pri_01m9efpyg3jar8xp78kf30648b', amount: '$2.99' },
-    yearly: { price: 'pri_01m9efrvc5ae0p9zdgj2psec3q', amount: '$19.99' },
-    lifetime: { price: 'pri_01m9efspmf6jgr9psxhhcysc6x', amount: '$39.99' },
+    monthly: { price: 'pri_01m9efpyg3jar8xp78kf30648b' },
+    yearly: { price: 'pri_01m9efrvc5ae0p9zdgj2psec3q' },
+    lifetime: { price: 'pri_01m9efspmf6jgr9psxhhcysc6x' },
   } : {
-    monthly: { price: 'pri_01m9ekh229r3kv0n7qfrzaxen1', amount: '$2.99' },
-    yearly: { price: 'pri_01m9ekhvdr3yzw4yn861xg210d', amount: '$19.99' },
-    lifetime: { price: 'pri_01m9ekjf68tp3ty7zzf5z779pp', amount: '$39.99' },
+    monthly: { price: 'pri_01m9ekh229r3kv0n7qfrzaxen1' },
+    yearly: { price: 'pri_01m9ekhvdr3yzw4yn861xg210d' },
+    lifetime: { price: 'pri_01m9ekjf68tp3ty7zzf5z779pp' },
   };
+  // Запасные цены, если prices.json не загрузился.
+  const DEFAULT_PRICES = { monthly: '$2.99', yearly: '$19.99', lifetime: '$39.99' };
   const TEXT = {
     en: {
       monthly: 'Monthly subscription', yearly: 'Yearly subscription', lifetime: 'Lifetime, one payment',
@@ -103,6 +110,22 @@
   const pay = document.getElementById('pay');
   pay.textContent = t.pay;
 
+  // Цена для показа: страна из языка браузера (en-US → US), иначе default.
+  function showPrice() {
+    const el = document.getElementById('price');
+    el.textContent = DEFAULT_PRICES[kind] || '';
+    fetch('prices.json', { cache: 'no-cache' })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((p) => {
+        if (!p || typeof p !== 'object') return;
+        const country = ((navigator.language || '').split('-')[1] || '').toUpperCase();
+        const local = (p.countries || {})[country] || {};
+        const value = local[kind] || (p.default || {})[kind];
+        if (typeof value === 'string' && value) el.textContent = value;
+      })
+      .catch(() => {});
+  }
+
   let paid = false;
   function open() {
     msg.textContent = t.opening;
@@ -123,11 +146,11 @@
     msg.textContent = t.bad;
   } else if (!OPEN && !SANDBOX) {
     document.getElementById('plan').textContent = t[kind];
-    document.getElementById('price').textContent = plan.amount;
+    showPrice();
     msg.textContent = t.soon;
   } else {
     document.getElementById('plan').textContent = t[kind];
-    document.getElementById('price').textContent = plan.amount;
+    showPrice();
     try {
       if (SANDBOX) Paddle.Environment.set('sandbox');
       Paddle.Initialize({
