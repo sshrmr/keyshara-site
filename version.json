@@ -1,0 +1,36 @@
+{
+  "version": "0.2.0",
+  "page": "https://keyshara.com/",
+  "files": {
+    "windows": {
+      "url": "https://github.com/sshrmr/keyshara-site/releases/download/v0.1.0/Keyshara-Setup.exe",
+      "sha256": "40d46aaf2ea6a2de3a4b072b7b8dfabd011a40e114d65dea6558a5186e61f97d"
+    },
+    "android": {
+      "url": "https://github.com/sshrmr/keyshara-site/releases/download/v0.1.0/Keyshara.apk",
+      "sha256": "125d6d015d9c8c5616953bcd09f7b0d6e0555472e13b5510dc4dc8f60c04a7c5"
+    },
+    "macos": {
+      "url": "https://github.com/sshrmr/keyshara-site/releases/download/v0.1.0/Keyshara.dmg",
+      "sha256": "fc5b0cc8584a8c158f8735da9592bf77997d43cb161e03eb1c952a796a532e5e"
+    },
+    "ios": {
+      "url": "https://github.com/sshrmr/keyshara-site/releases/download/v0.1.0/Keyshara.ipa",
+      "sha256": "bd6d9014a2a067a75c6ed48fdacab51b671b4ad0465be0c9f737579f7006e610"
+    }
+  },
+  "stores": {
+    "windows": {
+      "url": "https://apps.microsoft.com/detail/9NTXQT4LBZKJ",
+      "version": "0.1.0"
+    },
+    "android": {
+      "url": "https://play.google.com/store/apps/details?id=app.keyshara.keyshara",
+      "version": ""
+    },
+    "ios": {
+      "url": "",
+      "version": ""
+    }
+  }
+}
