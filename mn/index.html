@@ -105,7 +105,7 @@
   document.documentElement.dataset.theme = localStorage.getItem('theme') ||
     (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
 </script>
-<link rel="stylesheet" href="/style.css?v=65">
+<link rel="stylesheet" href="/style.css?v=66">
 </head>
 <body>
 <!-- Значки (как в приложении — Material Icons). -->
@@ -173,8 +173,7 @@
         <span class="nm"><b>Key</b><small data-t="nameKeyMean">англ. түлхүүр</small></span>
         <i>+</i>
         <span class="nm"><b data-t="nameIshara">ишара</b><small data-t="nameIsharaMean">каз. тэмдэг, сануулга</small></span>
-        <i class="eq">=</i>
-        <span class="nm eq"><b>Keyshara</b></span>
+        <span class="eqg"><i>=</i><span class="nm"><b>Keyshara</b></span></span>
       </div>
       <div class="stores" data-stores="all"></div>
     </div>
@@ -493,6 +492,6 @@
     </div>
   </div>
 </div>
-<script src="/app.js?v=65"></script>
+<script src="/app.js?v=66"></script>
 </body>
 </html>

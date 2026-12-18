@@ -129,6 +129,7 @@ em { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-we
 .name b { font-size: 17px; }
 .name small { font-size: 12px; color: rgba(255,255,255,.7); }
 .name i { font-style: normal; font-size: 18px; color: var(--lav); }
+.name .eqg { display: inline-flex; align-items: center; gap: 12px; }
 .platforms { font-size: 14px; color: rgba(255,255,255,.6); margin: 18px 0 0; }
 
 /* Кнопки магазинов */
@@ -357,8 +358,9 @@ em { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-we
   .c2, .c3 { white-space: normal; max-width: 178px; line-height: 1.25; padding: 9px 14px; }
   .store { min-width: 0; flex: 1 1 150px; padding: 0 12px; gap: 8px; }
   .store b { font-size: 15px; }
-  .name .eq { display: none; }
-  .name { flex-wrap: nowrap; text-align: center; }
+  /* Узко: «= Keyshara» переносится целиком на вторую строку, по центру */
+  .name { justify-content: center; text-align: center; gap: 6px 10px; padding: 10px 14px; }
+  .name .eqg { gap: 10px; }
   .store svg { width: 22px; height: 22px; }
 }
 [dir="rtl"] .stats div { border-left: 0; border-right: 1px solid rgba(255,255,255,.18); }
